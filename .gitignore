@@ -9,3 +9,8 @@ datos/*.json
 __pycache__/
 *.pyc
 .venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+.ipynb_checkpoints/
+~$*
