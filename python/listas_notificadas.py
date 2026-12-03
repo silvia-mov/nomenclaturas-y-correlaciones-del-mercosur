@@ -165,9 +165,9 @@ with open(os.path.join(salida_csv, 'listas_resumen.csv'), 'w', newline='', encod
 
 # ---------- Excel ----------
 A = 'Arial'
-HF = Font(name=A, bold=True, color='FFFFFF'); HFILL = PatternFill('solid', fgColor='5E8F88')
+HF = Font(name=A, bold=True, color='FFFFFF'); HFILL = PatternFill('solid', fgColor='3C6E71')
 B = Font(name=A, size=10); BB = Font(name=A, size=10, bold=True)
-T = Font(name=A, size=14, bold=True, color='5E8F88'); SUB = Font(name=A, size=11, bold=True, color='774D78')
+T = Font(name=A, size=14, bold=True, color='3C6E71'); SUB = Font(name=A, size=11, bold=True, color='A4546B')
 
 
 def cab(ws, cols, anchos):

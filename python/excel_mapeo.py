@@ -22,10 +22,10 @@ def desc(v, c): return V[v]['codigos'].get(c, [''])[0]
 FINC = corto(FIN)
 
 A = 'Arial'
-HF = Font(name=A, bold=True, color='FFFFFF'); HFILL = PatternFill('solid', fgColor='5E8F88')
+HF = Font(name=A, bold=True, color='FFFFFF'); HFILL = PatternFill('solid', fgColor='3C6E71')
 B = Font(name=A, size=10); BB = Font(name=A, size=10, bold=True)
-T = Font(name=A, size=14, bold=True, color='5E8F88'); SUB = Font(name=A, size=11, bold=True, color='774D78')
-COLOR = {'se divide': 'B7D0CC', 'se fusiona': 'E6DAE7', 'complejo': 'AF8EB1', 'renumerado': '8DB2AC'}
+T = Font(name=A, size=14, bold=True, color='3C6E71'); SUB = Font(name=A, size=11, bold=True, color='A4546B')
+COLOR = {'se divide': 'DCE6E7', 'se fusiona': 'F2DDE1', 'complejo': 'D8A7B1', 'renumerado': '8FB8BA'}
 
 
 def header(ws, row, cols, widths=None):
