@@ -7,8 +7,8 @@ Las versiones de la NCM descargadas del sistema SAREM (2002–2026) y sus tablas
 encadenadas versión por versión, con el tipo de cambio de cada código y controles contra SAREM.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
-![Datos](https://img.shields.io/badge/datos-SAREM%20·%20MERCOSUR-0b6e4f)
-![Licencia](https://img.shields.io/badge/licencia-MIT-green)
+![Datos](https://img.shields.io/badge/datos-SAREM%20·%20MERCOSUR-3c6e71)
+![Licencia](https://img.shields.io/badge/licencia-MIT-284b63)
 [![DOI](https://zenodo.org/badge/github/1456510357.svg)](https://doi.org/10.5281/zenodo.24783030)
 
 [Listas de la nomenclatura (página)](https://silvia-mov.github.io/nomenclaturas-y-correlaciones-del-mercosur/listas.html) · [Estado](#estado) · [Para qué sirve](#para-qué-sirve) · [Cómo leer el mapeo](#cómo-leer-el-mapeo) · [Inicio rápido](#inicio-rápido) · [Originales](originales/LEEME.md) · [Datos](datos/LEEME.md)
