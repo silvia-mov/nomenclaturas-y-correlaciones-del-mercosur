@@ -139,6 +139,9 @@ small { font-size: max(12px, .75em); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); } }
 :root[data-theme="dark"] .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); }
 @media print { .anillo::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+.dw-embed { display: block; }
+@media screen { .dw-print { display: none; } }
+@media print { .dw-embed { display: none !important; } }
 </style>
 <script>(function(){try{var x=localStorage.getItem("tema");if(x==="light"||x==="dark")document.documentElement.setAttribute("data-theme",x);}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
@@ -203,7 +206,7 @@ small { font-size: max(12px, .75em); }
 
 <section id="cuantos">
   <h2>Cuántos códigos tuvo cada lista</h2>
-  <div class="card"><picture><source media="(prefers-color-scheme: dark)" srcset="img/listas_dark.png"><img src="img/listas_light.png" alt="Gráfico de líneas, 2018 a 2026: cantidad de códigos en las listas de bienes de capital, informática, excepciones y materias primas de Paraguay, con el tope de 649 de la lista de excepciones" style="width:100%;height:auto"></picture></div>
+  <div class="card"><iframe class="dw-embed" data-dw="https://datawrapper.dwcdn.net/sGat6/" title="Códigos de cada lista de Paraguay (gráfico interactivo)" aria-label="Gráfico interactivo" src="https://datawrapper.dwcdn.net/sGat6/" scrolling="no" frameborder="0" style="width:0;min-width:100% !important;border:none;" height="470" loading="lazy"></iframe><picture class="dw-print"><source media="(prefers-color-scheme: dark)" srcset="img/listas_dark.png"><img src="img/listas_light.png" alt="Gráfico de líneas, 2018 a 2026: cantidad de códigos en las listas de bienes de capital, informática, excepciones y materias primas de Paraguay, con el tope de 649 de la lista de excepciones" style="width:100%;height:auto"></picture></div>
   <p>Cantidad de códigos NCM de 8 dígitos en cada notificación de Paraguay al MERCOSUR.</p>
   <div class="card tw">
     <table>
@@ -469,6 +472,26 @@ small { font-size: max(12px, .75em); }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", armar); else armar();
   window.armarAnillos = armar;   // para las cifras que se dibujan después (por ejemplo, en «Consultá un dato»)
+})();
+</script>
+<script>
+/* Datawrapper: alto automático y modo claro/oscuro sincronizado con el botón de la página */
+(function () {
+  window.addEventListener("message", function (e) {
+    var h = e.data && e.data["datawrapper-height"]; if (!h) return;
+    document.querySelectorAll("iframe.dw-embed").forEach(function (f) { if (f.contentWindow === e.source) for (var k in h) f.style.height = h[k] + "px"; });
+  });
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function oscuro() { var t = document.documentElement.getAttribute("data-theme"); return t ? t === "dark" : mq.matches; }
+  function aplicar() {
+    var d = oscuro();
+    document.querySelectorAll("iframe.dw-embed").forEach(function (f) {
+      var u = f.getAttribute("data-dw") + "?dark=" + d; if (f.getAttribute("src") !== u) f.setAttribute("src", u);
+    });
+  }
+  new MutationObserver(aplicar).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  if (mq.addEventListener) mq.addEventListener("change", aplicar);
+  aplicar();
 })();
 </script>
 </body>

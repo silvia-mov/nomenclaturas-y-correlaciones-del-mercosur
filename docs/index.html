@@ -134,6 +134,9 @@ small { font-size: max(12px, .75em); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); } }
 :root[data-theme="dark"] .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); }
 @media print { .anillo::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+.dw-embed { display: block; }
+@media screen { .dw-print { display: none; } }
+@media print { .dw-embed { display: none !important; } }
 </style>
 <script data-goatcounter="https://silvia-mov.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>(function(){try{var x=localStorage.getItem("tema");if(x==="light"||x==="dark")document.documentElement.setAttribute("data-theme",x);}catch(e){}})();</script>
@@ -195,7 +198,8 @@ small { font-size: max(12px, .75em); }
     <div class="kpi"><div class="v">10.516</div><div class="l">códigos vigentes en noviembre de 2026</div></div>
   </div>
   <div class="card graf">
-    <picture>
+    <iframe class="dw-embed" data-dw="https://datawrapper.dwcdn.net/MY7ei/" title="Códigos NCM que cambian en cada versión (gráfico interactivo)" aria-label="Gráfico interactivo" src="https://datawrapper.dwcdn.net/MY7ei/" scrolling="no" frameborder="0" style="width:0;min-width:100% !important;border:none;" height="460" loading="lazy"></iframe>
+    <picture class="dw-print">
       <source media="(prefers-color-scheme: dark)" srcset="img/cambios_ncm_dark.png">
       <img src="img/cambios_ncm_light.png" alt="Gráfico de barras de los códigos NCM que cambian en cada versión, 2002 a 2026, con picos en las enmiendas de 2007, 2012, 2017 y 2022" loading="lazy">
     </picture>
@@ -390,6 +394,26 @@ small { font-size: max(12px, .75em); }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", armar); else armar();
   window.armarAnillos = armar;   // para las cifras que se dibujan después (por ejemplo, en «Consultá un dato»)
+})();
+</script>
+<script>
+/* Datawrapper: alto automático y modo claro/oscuro sincronizado con el botón de la página */
+(function () {
+  window.addEventListener("message", function (e) {
+    var h = e.data && e.data["datawrapper-height"]; if (!h) return;
+    document.querySelectorAll("iframe.dw-embed").forEach(function (f) { if (f.contentWindow === e.source) for (var k in h) f.style.height = h[k] + "px"; });
+  });
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function oscuro() { var t = document.documentElement.getAttribute("data-theme"); return t ? t === "dark" : mq.matches; }
+  function aplicar() {
+    var d = oscuro();
+    document.querySelectorAll("iframe.dw-embed").forEach(function (f) {
+      var u = f.getAttribute("data-dw") + "?dark=" + d; if (f.getAttribute("src") !== u) f.setAttribute("src", u);
+    });
+  }
+  new MutationObserver(aplicar).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  if (mq.addEventListener) mq.addEventListener("change", aplicar);
+  aplicar();
 })();
 </script>
 </body>
