@@ -1,0 +1,29 @@
+{
+  "title": "Nomenclatura Común del MERCOSUR: versiones y correlaciones, 2002–2026",
+  "upload_type": "dataset",
+  "description": "<p>Las versiones de la Nomenclatura Común del MERCOSUR (NCM) descargadas del sistema SAREM (enero de 2002 a noviembre de 2026) y sus tablas de correlación encadenadas versión por versión, para llevar cualquier código NCM a la NCM vigente, con el tipo de cambio de cada código y controles contra SAREM. Incluye las listas de Paraguay notificadas al MERCOSUR (BK, BIT, LNE y materias primas) de 2018 a 2026, en CSV y Excel, y el código en Python.</p><p>Fuente: SAREM, MERCOSUR.</p>",
+  "creators": [
+    {
+      "name": "Ortiz Valenzano, Silvia Mercedes",
+      "orcid": "0009-0003-2557-7826"
+    }
+  ],
+  "license": "mit",
+  "language": "spa",
+  "keywords": [
+    "Nomenclatura Común del MERCOSUR",
+    "NCM",
+    "Sistema Armonizado",
+    "tablas de correlación",
+    "MERCOSUR",
+    "Paraguay",
+    "datos abiertos"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://silvia-mov.github.io/nomenclaturas-y-correlaciones-del-mercosur/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

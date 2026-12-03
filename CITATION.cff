@@ -1,19 +1,20 @@
 cff-version: 1.2.0
 message: "Si usás este repositorio o sus datos, citalo así y citá también la fuente original (SAREM, MERCOSUR)."
-title: "Nomenclatura Común del MERCOSUR: versiones y correlaciones 2002–2026"
-abstract: "Versiones de la Nomenclatura Común del MERCOSUR (NCM) descargadas del sistema SAREM y sus tablas de correlación, encadenadas para llevar cualquier código de una versión a otra, con el tipo de cambio (igual, se divide, se fusiona, complejo) y controles contra las tablas directas de SAREM."
-type: software
+type: dataset
+title: "Nomenclatura Común del MERCOSUR: versiones y correlaciones, 2002–2026"
+abstract: "Las versiones de la Nomenclatura Común del MERCOSUR (NCM) descargadas del sistema SAREM (enero de 2002 a noviembre de 2026) y sus tablas de correlación encadenadas versión por versión, para llevar cualquier código NCM a la NCM vigente, con el tipo de cambio de cada código y controles contra SAREM. Incluye las listas de Paraguay notificadas al MERCOSUR (BK, BIT, LNE y materias primas) de 2018 a 2026, en CSV y Excel, y el código en Python."
 authors:
-  - alias: silvia-mov
-repository-code: "https://github.com/silvia-mov/nomenclaturas"
-url: "https://silvia-mov.github.io/nomenclaturas/"
+  - family-names: "Ortiz Valenzano"
+    given-names: "Silvia Mercedes"
+    orcid: "https://orcid.org/0009-0003-2557-7826"
 license: MIT
-date-released: "2026-11-19"
+repository-code: "https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur"
+url: "https://silvia-mov.github.io/nomenclaturas-y-correlaciones-del-mercosur/"
 keywords:
-  - Nomenclatura Común del MERCOSUR
-  - NCM
-  - Harmonized System
-  - correlation tables
-  - concordance
-  - MERCOSUR
-  - Paraguay
+  - "Nomenclatura Común del MERCOSUR"
+  - "NCM"
+  - "Sistema Armonizado"
+  - "tablas de correlación"
+  - "MERCOSUR"
+  - "Paraguay"
+  - "datos abiertos"
