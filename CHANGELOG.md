@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+- **Sección "Normas y regímenes con arancel especial"** en `docs/listas.html`: qué norma crea cada lista o
+  régimen (BK, BIT, LNE, materias primas, vehículos eléctricos, maquila, zonas francas, inversión, turismo de compras,
+  medicamentos, usados), a qué productos llega, línea de tiempo 1990–2032 y tabla de 39 normas con enlace al PDF.
+  `python/normas_regimenes.py` y `datos/listas/normas_regimenes.csv` / `.xlsx`.
 - **Página "Listas de la nomenclatura"** (`docs/listas.html`): qué son las listas BK, BIT, LNE y
   materias primas de Paraguay, cuántos códigos tuvo cada una de 2018 a 2026, un buscador por código
   (en qué listas estuvo, con qué arancel y a qué código de hoy corresponde) y descargas.
