@@ -245,7 +245,7 @@ a.nr-chip:hover {{ border-color: var(--link); }}
 .nr-chip.sin {{ color: var(--text2); border-style: dashed; }}
 .nr-flecha {{ height: 2px; background: var(--line); position: relative; }}
 .nr-flecha::after {{ content: ""; position: absolute; right: -1px; top: -4px; border: 5px solid transparent; border-left-color: var(--line); border-right: 0; }}
-.nr-reg {{ border-radius: 10px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); border-left: 5px solid var(--s3); font-size: 14px; line-height: 1.4; }}
+.nr-reg {{ border-radius: 10px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); font-size: 14px; line-height: 1.4; }}
 .nr-reg.lista {{ border-left-color: var(--s1); }}
 .nr-reg b {{ font-size: 15px; }}
 .nr-reg span {{ display: block; color: var(--text2); margin-top: 2px; }}
