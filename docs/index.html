@@ -137,6 +137,11 @@ small { font-size: max(12px, .75em); }
 .dw-embed { display: block; }
 @media screen { .dw-print { display: none; } }
 @media print { .dw-embed { display: none !important; } }
+.tcs { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:22px; margin-top:12px; }
+.tc h3 { margin:6px 0 2px; font-size:16px; } .tc p { margin:0; font-size:14.5px; text-align:left; hyphens:manual; -webkit-hyphens:manual; }
+.tc svg { display:block; } .tc-l { stroke:var(--text2); stroke-width:1.3; } .tc-v { fill:var(--s2); } .tc-n { fill:var(--s1); }
+.tc-ley { font-size:13px; color:var(--text2); margin-top:10px; } .tc-ley i { display:inline-block; width:14px; height:9px; border-radius:2px; margin:0 5px 0 0; }
+.tc-ley i.v { background:var(--s2); } .tc-ley i.n { background:var(--s1); margin-left:14px; }
 </style>
 <script data-goatcounter="https://silvia-mov.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>(function(){try{var x=localStorage.getItem("tema");if(x==="light"||x==="dark")document.documentElement.setAttribute("data-theme",x);}catch(e){}})();</script>
@@ -208,12 +213,13 @@ small { font-size: max(12px, .75em); }
 
 <section id="tipos">
   <h2>Cuatro tipos de cambio</h2>
-  <div class="grid2">
-    <div class="card"><h3>Renumerado</h3><p>El mismo producto pasa a tener otro número. Un código viejo, un código nuevo.</p></div>
-    <div class="card"><h3>Se divide</h3><p>Un código se abre en varios más detallados. El comercio del código viejo se reparte entre los nuevos.</p></div>
-    <div class="card"><h3>Se fusiona</h3><p>Varios códigos se juntan en uno solo.</p></div>
-    <div class="card"><h3>Complejo</h3><p>Partes de varios códigos viejos van a varios códigos nuevos. Hay que mirar la descripción para saber cuál corresponde.</p></div>
+  <div class="tcs">
+    <div class="tc"><svg viewBox="0 0 150 70" width="150" height="70" role="img" aria-label="un código viejo va a un código nuevo"><line x1="34" y1="35" x2="116" y2="35" class="tc-l"/><rect x="4" y="28" width="30" height="14" rx="3" class="tc-v"/><rect x="116" y="28" width="30" height="14" rx="3" class="tc-n"/></svg><h3>Renumerado</h3><p>El mismo producto pasa a tener otro número. Un código viejo, un código nuevo.</p></div>
+    <div class="tc"><svg viewBox="0 0 150 70" width="150" height="70" role="img" aria-label="un código viejo va a tres códigos nuevos"><line x1="34" y1="35" x2="116" y2="12" class="tc-l"/><line x1="34" y1="35" x2="116" y2="35" class="tc-l"/><line x1="34" y1="35" x2="116" y2="58" class="tc-l"/><rect x="4" y="28" width="30" height="14" rx="3" class="tc-v"/><rect x="116" y="5" width="30" height="14" rx="3" class="tc-n"/><rect x="116" y="28" width="30" height="14" rx="3" class="tc-n"/><rect x="116" y="51" width="30" height="14" rx="3" class="tc-n"/></svg><h3>Se divide</h3><p>Un código se abre en varios más detallados. El comercio del código viejo se reparte entre los nuevos.</p></div>
+    <div class="tc"><svg viewBox="0 0 150 70" width="150" height="70" role="img" aria-label="tres códigos viejos van a un código nuevo"><line x1="34" y1="12" x2="116" y2="35" class="tc-l"/><line x1="34" y1="35" x2="116" y2="35" class="tc-l"/><line x1="34" y1="58" x2="116" y2="35" class="tc-l"/><rect x="4" y="5" width="30" height="14" rx="3" class="tc-v"/><rect x="4" y="28" width="30" height="14" rx="3" class="tc-v"/><rect x="4" y="51" width="30" height="14" rx="3" class="tc-v"/><rect x="116" y="28" width="30" height="14" rx="3" class="tc-n"/></svg><h3>Se fusiona</h3><p>Varios códigos se juntan en uno solo.</p></div>
+    <div class="tc"><svg viewBox="0 0 150 70" width="150" height="70" role="img" aria-label="dos códigos viejos se reparten entre tres nuevos"><line x1="34" y1="12" x2="116" y2="12" class="tc-l"/><line x1="34" y1="12" x2="116" y2="35" class="tc-l"/><line x1="34" y1="58" x2="116" y2="35" class="tc-l"/><line x1="34" y1="58" x2="116" y2="58" class="tc-l"/><rect x="4" y="5" width="30" height="14" rx="3" class="tc-v"/><rect x="4" y="51" width="30" height="14" rx="3" class="tc-v"/><rect x="116" y="5" width="30" height="14" rx="3" class="tc-n"/><rect x="116" y="28" width="30" height="14" rx="3" class="tc-n"/><rect x="116" y="51" width="30" height="14" rx="3" class="tc-n"/></svg><h3>Complejo</h3><p>Partes de varios códigos viejos van a varios códigos nuevos. Hay que mirar la descripción para saber cuál corresponde.</p></div>
   </div>
+  <p class="tc-ley"><i class="v"></i>código viejo <i class="n"></i>código nuevo</p>
 </section>
 
 <section id="descargas">
