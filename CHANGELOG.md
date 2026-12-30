@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+- **Vínculos posibles de la NALADISA:** 1.665 destinos que no figuran en la tabla de la ALADI de 2017 a 2022, pero sí al seguir el código por
+  la NCM (SAREM y OMA). Van marcados en `datos/naladisa/` (columna `vinculo`), en `datos/preferencias_aladi/` (columna
+  `codigos_ncm_posibles` y signo `?`) y en el buscador. Los vínculos que ya estaban no cambian.
+- **Buscador de la NCM:** 401 descripciones mostraban marcas de formato (`<i>`, `<b>`, `<sub>`). Ya no aparecen.
 - **Sección NALADISA en la página** (`docs/index.html`): buscador de códigos NALADISA de las 8 versiones con su correspondencia en la
   NCM de noviembre 2026, versión que usa cada acuerdo y descargas. Datos: `python/web_naladisa.py` → `docs/datos/naladisa.json`.
 - **Preferencias de los acuerdos de la ALADI** (`python/preferencias_aladi.py`, `datos/preferencias_aladi/`): lo que Paraguay

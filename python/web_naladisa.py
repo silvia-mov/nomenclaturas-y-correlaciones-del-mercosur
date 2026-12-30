@@ -3,7 +3,8 @@
 Uso: python python/web_naladisa.py datos/naladisa docs/datos/naladisa.json
 
 Cada código tiene una lista de tramos [versiones, texto, destinos, nota]. Las versiones van como letras (a = 1983 ... h = 2022) y se
-juntan cuando el texto, los destinos y la nota son iguales. Un destino con "?" al final no se confirma por otra ruta.
+juntan cuando el texto, los destinos y la nota son iguales. Un destino con "?" al final no se confirma por otra ruta;
+con "*", es posible: no figura en la tabla de la ALADI.
 `p` tiene, con las mismas letras, el texto de cada partida (4 dígitos).
 """
 import csv, json, os, sys
@@ -23,7 +24,7 @@ destinos = defaultdict(list)
 for r in filas('naladisa_a_ncm_2026.csv'):
     d = destinos[r['version_naladisa'], r['codigo_naladisa']]
     if r['codigo_ncm']:
-        d.append(r['codigo_ncm'] + ('?' if r['confirmado_otra_ruta'] == 'no' else ''))
+        d.append(r['codigo_ncm'] + ('*' if r['vinculo'] == 'posible' else '?' if r['confirmado_otra_ruta'] == 'no' else ''))
 
 codigos, partidas = defaultdict(dict), defaultdict(dict)
 for r in filas('naladisa_codigos.csv'):

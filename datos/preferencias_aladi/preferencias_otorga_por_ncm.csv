@@ -1052,7 +1052,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 16024200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 16024900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 16025000,,,,,,,,,,,,,,100,100,100,100,100,100,100,hasta 40*,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-16029000,,,,,,,,,,,hasta 50*,,,100,100,100,100,100,100,hasta 100*,40 a 100*,100,hasta 100,0 a 100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+16029000,,,,,,,,,,,hasta 50*,,,100,100,100,100,100,100,hasta 100*,40 a 100*,100,hasta 100,0 a 100*,,,arancel 0*?,,,,,,,,,,,,,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido,excluido?,excluido?
 16030000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 16041100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 16041200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
@@ -1359,7 +1359,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 24041100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 24041200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 24041900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
-24049100,,,,,,,,,,,,,,100,100,100,100,100,100,ver observaciones*,40*,100,100,0*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+24049100,,,,,,,,,,,,,,100,100,100,100,100,100,ver observaciones*?,40*?,100,100,0*?,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 24049200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 24049900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 25010011,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,arancel 0*,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
@@ -1944,13 +1944,13 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 28441000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 28442000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 28443000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
-28444100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-28444200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+28444100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido,excluido?,excluido?
+28444200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido,excluido?,excluido?
 28444310,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 28444320,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 28444330,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 28444390,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
-28444400,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+28444400,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido,excluido?,excluido?
 28445000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 28451000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 28452000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
@@ -3649,19 +3649,19 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 30021214,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021215,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021216,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-30021219,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+30021219,,,,,,,,,,,10 a 100?,hasta 100*?,,100,100,100,100,100,100,100*,100,100,100?,100*,,,arancel 0*?,,,,,,,,,,,,,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido,excluido?,excluido?
 30021221,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021222,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021223,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021224,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-30021229,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+30021229,,,,,,,,,,,10 a 100?,hasta 100*?,,100,100,100,100,100,100,100*,100,100,100?,100*,,,arancel 0*?,,,,,,,,,,,,,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido,excluido?,excluido?
 30021231,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021232,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021233,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021234,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021235,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30021236,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-30021239,,,,,,,,,,,10 a 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+30021239,,,,,,,,,,,10 a 100?,hasta 100*?,,100,100,100,100,100,100,100*,100,100,100?,100*,,,arancel 0*?,,,,,,,,,,,,,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido?,excluido,excluido?,excluido?
 30021300,,,,,,,,,,,hasta 100*,hasta 100*,,100,100,100,100,100,100,100*,100,100,hasta 100,100*,,,arancel 0*,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 30021400,,,,,,,,,,,hasta 100*,hasta 100*,,100,100,100,100,100,100,100*,100,100,hasta 100,100*,,,arancel 0*,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 30021510,,,,,,,,,,,hasta 100*,hasta 100*,,100,100,100,100,100,100,100*,100,100,hasta 100,100*,,,arancel 0*,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
@@ -3694,10 +3694,10 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 30024270,,,,,,,,,,,hasta 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30024280,,,,,,,,,,,hasta 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 30024290,,,,,,,,,,,hasta 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-30024910,,,,,,,,,,,,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-30024920,,,,,,,,,,,,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-30024991,,,,,,,,,,,,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-30024992,,,,,,,,,,,,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+30024910,,,,,,,,,,,hasta 100?,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8?,24?,8?,12?,12?,12?,20?,8?,12?,no aplica?,12?,12?
+30024920,,,,,,,,,,,hasta 100?,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8?,24?,8?,12?,12?,12?,20?,8?,12?,no aplica?,12?,12?
+30024991,,,,,,,,,,,hasta 100?,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8?,24?,8?,12?,12?,12?,20?,8?,12?,no aplica?,12?,12?
+30024992,,,,,,,,,,,hasta 100?,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,8?,24?,8?,12?,12?,12?,20?,8?,12?,no aplica?,12?,12?
 30024994,,,,,,,,,,,hasta 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 30024999,,,,,,,,,,,hasta 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 30025100,,,,,,,,,,,hasta 100,,,100,100,100,100,100,100,100*,100,100,100,100*,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
@@ -4041,7 +4041,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 30069110,,,,,,,,,,,,,,100*,100*,100*,100,100*,100,46 a 100*,67*,46 a 100*,,46 a 100*,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 30069190,,,,,,,,,,,,,,100*,100*,100*,100,100*,100,46 a 100*,67*,46 a 100*,,46 a 100*,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 30069200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
-30069300,,,,,,,,,,,hasta 50*,hasta 100*,,100,100,100,100,100,100,hasta 100*,40 a 100*,100*,hasta 100,0 a 100*,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
+30069300,,,,,,,,,,,hasta 50*,hasta 100*,,100,100,100,100,100,100,hasta 100*,40 a 100*,100*,hasta 100,0 a 100*,,,arancel 0*?,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 31010000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 31021010,,,,,,,,,,,0*,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 31021090,,,,,,,,,,,0*,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
@@ -4596,7 +4596,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 38246000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 38248110,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 38248190,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
-38248210,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+38248210,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8?,24?,8?,12?,12?,12?,20?,8?,12?,no aplica?,12?,12?
 38248290,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 38248300,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 38248400,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
@@ -4605,7 +4605,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 38248700,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 38248810,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 38248820,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
-38248900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+38248900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8?,24?,8?,12?,12?,12?,20?,8?,12?,no aplica?,12?,12?
 38249100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 38249200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 38249911,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
@@ -5388,13 +5388,13 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 44187400,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,50,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 44187500,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,50 a 100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 44187900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,50 a 100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-44188100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-44188200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-44188300,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-44188900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+44188100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100?,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+44188200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100?,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+44188300,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100?,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+44188900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100?,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 44189100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,hasta 100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-44189200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
-44189900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+44189200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100?,100,hasta 100?,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
+44189900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100*,100,100?,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 44191100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 44191200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 44191900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
@@ -5625,7 +5625,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 48236100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 48236900,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido,excluido
 48237000,,,,,,,,,,,,,100*,100*,100*,100*,100,100,100,100,100,100,hasta 100*,100,100*,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
-48239010,,,,,,,,,,,,,100*,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+48239010,,,,,,,,,,,,,100*,100,100,100,100,100,100,100,100,100,,100,hasta 100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 48239020,,,,,,,,,,,hasta 10*,hasta 100*,100*,100*,100*,100*,100,100,100,100,100*,100,hasta 100*,100,100*,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 48239091,,,,,,,,,,,hasta 10*,hasta 100*,100*,100*,100*,100*,100,100,100,100,100*,100,hasta 100*,100,100*,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
 48239099,,,,,,,,,,,hasta 10*,hasta 100*,100*,100*,100*,100*,100,100,100,100,100*,100,hasta 100*,100,hasta 100*,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
@@ -6831,9 +6831,9 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 68138990,,,,,,,,,,,,,100*,100*,100*,100*,100,100,100,46*,67*,46*,,46*,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 68141000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 68149000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-68151100,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-68151200,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-68151300,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+68151100,,,,,,,,,,,,,hasta 100*?,100?,100?,100?,100,100,100,100,100,100,,100,hasta 100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+68151200,,,,,,,,,,,,,hasta 100*?,100?,100?,100?,100,100,100,100,100,100,,100,hasta 100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+68151300,,,,,,,,,,,,,hasta 100*?,100?,100?,100?,100,100,100,100,100,100,,100,hasta 100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 68151900,,,,,,,,,,,,,100*,100*,100*,100*,100,100,100,100,100,100,,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 68152000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 68159110,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
@@ -9181,19 +9181,19 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 85176253,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85176254,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85176255,,,,,,,,,,,hasta 40*,,,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176256,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176259,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176262,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176264,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176265,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176272,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176273,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176277,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176278,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176279,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176256,,,,,,,,,,,hasta 40*,,100*?,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176259,,,,,,,,,,,hasta 40*,,100*?,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176262,,,,,,,,,,,hasta 40*,,100*?,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176264,,,,,,,,,,,hasta 40*,,100*?,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176265,,,,,,,,,,,hasta 40*,,100*?,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176272,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176273,,,,,,,,,,,hasta 40*,,100*?,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176277,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176278,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176279,,,,,,,,,,,hasta 40*,,hasta 100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85176291,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85176294,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85176296,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85176296,,,,,,,,,,,hasta 40*,,100*?,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85176299,,,,,,,,,,,hasta 40*,,100*,100,100,100,100,100*,100,100,100,100*,hasta 100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85176900,,,,,,,,,,,10 a 40*,,,100,100,100,100,100*,100,100,100,100*,hasta 100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85177110,,,,,,,,,,,hasta 100*,,100*,100*,100*,100*,100,100*,100,69 a 100*,87 a 100*,69 a 100*,,69 a 100*,100*,,,,,,,,,,,,,,,hasta 8,hasta 24,hasta 8,hasta 12,hasta 12,hasta 12,hasta 20,hasta 8,hasta 12,excluido,hasta 12,hasta 12
@@ -9216,7 +9216,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 85193000,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85198110,,,,,,,,,,,,,hasta 100*,100*,100*,100*,100,100*,100,69 a 100*,87 a 100*,69 a 100*,,69 a 100*,hasta 100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85198120,,,,,,,,,,,,,,100*,100*,100*,100,100*,100,69 a 100*,87 a 100*,69 a 100*,hasta 100,69 a 100*,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85198190,,,,,,,,,,,,,,100*,100*,100*,100,100*,100,69 a 100*,87 a 100*,69 a 100*,hasta 100,69 a 100*,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85198190,,,,,,,,,,,,,hasta 100*?,100*,100*,100*,100,100*,100,69 a 100*,87 a 100*,69 a 100*,hasta 100,69 a 100*,hasta 100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85198900,,,,,,,,,,,,,,100*,100*,100*,100,100*,100,69 a 100*,87 a 100*,69 a 100*,,69 a 100*,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85211010,,,,,,,,,,,,,,100,100,100,100,100*,100,100,100,100,100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85211081,,,,,,,,,,,,,,100,100,100,100,100*,100,100,100,100,100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
@@ -9423,10 +9423,10 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 85393210,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85393220,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85393230,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85393911,,,,,,,,,,,,,100*,100*,100*,100*,100,100,100,100,100,100,,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85393912,,,,,,,,,,,,,100*,100*,100*,100*,100,100,100,100,100,100,,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85393913,,,,,,,,,,,,,100*,100*,100*,100*,100,100,100,100,100,100,,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85393919,,,,,,,,,,,,,100*,100*,100*,100*,100,100,100,100,100,100,,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85393911,,,,,,,,,,,,,100*?,100*,100*,100*,100,100,100,100,100,100,,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85393912,,,,,,,,,,,,,100*?,100*,100*,100*,100,100,100,100,100,100,,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85393913,,,,,,,,,,,,,100*?,100*,100*,100*,100,100,100,100,100,100,,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85393919,,,,,,,,,,,,,100*?,100*,100*,100*,100,100,100,100,100,100,,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85393990,,,,,,,,,,,,,hasta 100*,100*,100*,100*,100,100,100,100,100,100,,100,hasta 100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85394110,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85394190,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
@@ -9520,7 +9520,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 85432000,,,,,,,,,,,,,100*,100,100,100,100,100,100,69*,87 a 100*,69 a 100*,,69*,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85433010,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85433090,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85434000,,,,,,,,,,,,,100*,100,100,100,100,100,100,100,100,100,100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85434000,,,,,,,,,,,,,100*?,100,100,100,100,100,100,100,100,100,100,100,100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85437011,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85437012,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85437013,,,,,,,,,,,,,hasta 100*,100,100,100,100,100,100,100,100,100,100,100,hasta 100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
@@ -9537,7 +9537,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 85437039,,,,,,,,,,,,,100*,100,100,100,100,100,100,100,100,100,100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85437040,,,,,,,,,,,,,100*,100,100,100,100,100,100,100,100,100,100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85437050,,,,,,,,,,,,,100*,100,100,100,100,100,100,100,100,100,100,100,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-85437091,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+85437091,,,,,,,,,,,,,hasta 100*?,100,100,100,100,100,100,100,100,100,100,100,hasta 100*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85437092,,,,,,,,,,,,,,100,100,100,100,100,100,100,100,100,,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85437099,,,,,,,,,,,,,hasta 100*,100,100,100,100,100,100,100,100,100,100,100,hasta 100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 85439010,,,,,,,,,,,,,,100*,100*,100*,100,100,100,100,100,100,hasta 100,100,,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
@@ -9713,7 +9713,7 @@ codigo_ncm,AAP_AG_2 Argentina,AAP_AG_2 Bolivia,AAP_AG_2 Brasil,AAP_AG_2 Chile,AA
 87082995,,,,,,,,,,,,60 a 100*,100*,100*,100*,100*,100,100*,100,46*,67 a 100*,46 a 100*,,46*,25 a 100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 87082999,,,,,,,,,,,,60 a 100*,100*,100*,100*,100*,100,100*,100,46*,67 a 100*,46 a 100*,,46*,25 a 100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 87083011,,,,,,,,,,,,60 a 100*,100*,ver observaciones*,ver observaciones*,ver observaciones*,100,100*,100,69*,87 a 100*,69 a 100*,,69*,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
-87083019,,,,,,,,,,,,60 a 100*,100*,ver observaciones*,ver observaciones*,ver observaciones*,100,100,100,46*,67*,46*,,46*,25*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
+87083019,,,,,,,,,,,,60 a 100*,100*,ver observaciones*,ver observaciones*,ver observaciones*,100,100?,100,46*?,67*?,46*?,,46*?,25*?,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 87083090,,,,,,,,,,,,60 a 100*,100*,ver observaciones*,ver observaciones*,ver observaciones*,100,100,100,46*,67*,46*,,46*,25*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 87084011,,,,,,,,,,,,60 a 100*,100*,ver observaciones*,ver observaciones*,ver observaciones*,100,100,100,69*,87 a 100*,69 a 100*,,69*,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12
 87084019,,,,,,,,,,,,60 a 100*,100*,ver observaciones*,ver observaciones*,ver observaciones*,100,100,100,69*,87 a 100*,69 a 100*,,69*,100*,,,,,,,,,,,,,,,8,24,8,12,12,12,20,8,12,no aplica,12,12

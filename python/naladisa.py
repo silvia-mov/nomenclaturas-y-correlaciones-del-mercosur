@@ -177,6 +177,16 @@ for i, a in enumerate(ANIOS):
             rel = seguir(rel, PASO[ANIOS[j], ANIOS[j + 1]])
     FINAL[a] = (n22, rutas)
 
+# Destinos posibles: no salen de la tabla de la ALADI de 2017 a 2022, pero sí de todas las otras rutas, que cruzan ese paso por la NCM
+# (SAREM y OMA). No se listan los códigos que la enmienda de 2022 creó con una parte de muchísimos códigos (unos 10.900 vínculos por
+# versión): pantallas planas (85.24 y 8529.90.50), residuos electrónicos (85.49), 8541.51, 8541.59 y 9021.10.91.
+NUEVOS_2022 = ('8524', '8549', '854151', '854159', '85299050', '90211091')
+POSIBLES = {a: {} for a in ANIOS}
+for a, (_, rutas) in FINAL.items():
+    otras = [r for r in rutas if r != '2022']
+    for o in COD[a] if otras else ():
+        POSIBLES[a][o] = {d for d in set.intersection(*(rutas[r][o] for r in otras)) - rutas['2022'][o] if not d.startswith(NUEVOS_2022)}
+
 if __name__ == '__main__':
     # códigos
     datos = []
@@ -253,10 +263,15 @@ if __name__ == '__main__':
                 conf = '' if not otras else 'sí' if any(d in rutas[r][o] for r in otras) else 'no'
                 c['vinc'] += 1
                 c['conf ' + conf] += 1
-                datos.append([a, o, d, FIN, len(ds), len(n22[o]), conf])
+                datos.append([a, o, d, FIN, len(ds), len(n22[o]), conf, 'ALADI'])
+            for d in sorted(POSIBLES[a].get(o, ())):
+                c['posibles'] += 1
+                datos.append([a, o, d, FIN, len(ds), len(n22[o]), '', 'posible'])
+            c['con posibles'] += bool(POSIBLES[a].get(o))
             if not ds:
-                datos.append([a, o, '', FIN, 0, len(n22[o]), ''])
-        res.append([a, len(COD[a]), c['n22_uno'], c['uno'], c['2 a 5'], c['mas'], c['sin'], c['vinc'], c['conf no']])
+                datos.append([a, o, '', FIN, 0, len(n22[o]), '', ''])
+        res.append([a, len(COD[a]), c['n22_uno'], c['uno'], c['2 a 5'], c['mas'], c['sin'], c['vinc'], c['conf no'],
+                    c['posibles'], c['con posibles']])
         print(res[-1])
         for r in rutas:
             if r != '2022':
@@ -266,7 +281,8 @@ if __name__ == '__main__':
                       'solo ruta', len(B - A), 'códigos con el mismo resultado', sum(principal[o] == rutas[r][o] for o in COD[a]),
                       'sin nada en común', sum(bool(principal[o]) and not principal[o] & rutas[r][o] for o in COD[a]))
     escribir('naladisa_a_ncm_2026.csv', ['version_naladisa', 'codigo_naladisa', 'codigo_ncm', 'version_ncm', 'n_destinos',
-                                         'n_destinos_2022', 'confirmado_otra_ruta'], datos)
+                                         'n_destinos_2022', 'confirmado_otra_ruta', 'vinculo'], datos)
     escribir('naladisa_resumen.csv', ['version_naladisa', 'total', 'un_destino_2022', 'un_destino_final',
-                                      'de_2_a_5_destinos', 'mas_de_5_destinos', 'sin_destino', 'vinculos', 'vinculos_sin_confirmar'], res)
+                                      'de_2_a_5_destinos', 'mas_de_5_destinos', 'sin_destino', 'vinculos', 'vinculos_sin_confirmar',
+                                      'vinculos_posibles', 'total_con_posibles'], res)
     print('filas de las tablas que no se usan (códigos especiales, S/C o restos):', dict(ESPECIALES))

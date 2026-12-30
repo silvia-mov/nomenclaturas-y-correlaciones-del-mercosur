@@ -38,7 +38,8 @@ Columnas, controles y casos particulares: `datos/LEEME.md`. Originales y carpeta
 
 - **Tablas** (`python/naladisa.py` → `datos/naladisa/`): 8 versiones (NALADI 1983 y NALADISA 1993, 1996, 2002, 2007, 2012, 2017
   y 2022), los 7 pasos entre versiones seguidas y cada código llevado a la NCM de noviembre 2026. El puente con la NCM sale de
-  SICONA 2012, 2017 y 2022. Lo que no se confirma por otra ruta está marcado.
+  SICONA 2012, 2017 y 2022. Lo que no se confirma por otra ruta está marcado. La tabla de la ALADI de 2017 a 2022 está incompleta: los
+  destinos que faltan van como "posible" (columna `vinculo`), salvo los códigos nuevos de 2022 (85.24, 85.49…), que solo tienen nota.
 - **Preferencias de Paraguay** (`python/preferencias_aladi.py` → `datos/preferencias_aladi/`): lo que recibe y lo que otorga en
   17 acuerdos (304.168 registros), con sus códigos de la NCM de noviembre 2026. Una tabla por acuerdo y dos por código de la NCM.
   - El ACE 36 que Paraguay otorga, capítulos 31 a 40, sale del consolidado de Bolivia, porque falta en el de Paraguay. Es igual
@@ -74,6 +75,10 @@ Columnas, controles y casos particulares: `datos/LEEME.md`. Originales y carpeta
 
 - **NALADISA 2002, 4823.12.00 y 4823.19.00 (están en el ACE 62, Cuba):** sin destino en la NCM vigente. La tabla de SAREM lleva
   los mismos códigos de la NCM a 4811.41 y 4811.49, pero no se confirmó por otra ruta. Falta decidir si se ponen como dudosos.
+
+- **ACE 18, azúcar 1701.99.00:** el consolidado (NALADISA 1996) lo da como exceptuado y el archivo por acuerdo (NALADISA 2022) le
+  pone 100 %. Verificar en el texto del acuerdo.
+- **NALADISA contra la OMA a 6 dígitos:** falta ese cruce. Los archivos están en la release «OMA» del repositorio privado `varios`.
 
 ## Ideas guardadas (NO empezar sin pedido)
 

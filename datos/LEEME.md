@@ -43,7 +43,8 @@ Columnas de `naladisa_a_ncm_2026.csv`:
 | `codigo_ncm`, `version_ncm` | Código de destino en la NCM vigente. Vacío si no tiene destino |
 | `n_destinos` | Cuántos códigos de la NCM vigente tiene. Si es más de 1, la correspondencia es parcial |
 | `n_destinos_2022` | Cuántos códigos de la NALADISA 2022 tiene |
-| `confirmado_otra_ruta` | "sí" si se llega al mismo destino por el puente de 2012 o el de 2017; "no" si solo por el de 2022. Vacío en la versión 2022, que tiene una sola ruta |
+| `vinculo` | "ALADI" si sale de las tablas de la ALADI; "posible" si no figura en la de 2017 a 2022, pero sí en todas las otras rutas (ver abajo). Los posibles no se cuentan en `n_destinos` |
+| `confirmado_otra_ruta` | "sí" si se llega al mismo destino por el puente de 2012 o el de 2017; "no" si solo por el de 2022. Vacío en la versión 2022, que tiene una sola ruta, y en los posibles |
 
 **Controles.**
 
@@ -52,6 +53,19 @@ Columnas de `naladisa_a_ncm_2026.csv`:
    NALADISA a Paraguay dicen lo mismo en los capítulos 01 a 90 (0 diferencias). Los capítulos 91 a 97 de ese año salen de la segunda.
 3. Los 10.516 códigos de la NCM de noviembre 2026 se alcanzan desde la NALADISA, y ningún destino queda fuera de ella.
 4. Entre el 97,8 % y el 98,9 % de los vínculos de cada versión se confirma por otra ruta (puente de 2012 o de 2017).
+
+5. La tabla del MERCOSUR en SICONA dice casi lo mismo que la de Paraguay: en 2022, 11.437 de 11.490 vínculos son iguales. Con la del
+   MERCOSUR no se agrega ningún destino y saldrían entre 53 y 117 por versión.
+6. Los códigos NCM que citan las observaciones del ACE 18: en NALADISA 2022, 657 de 666 citas coinciden; en NALADISA 1996, 740 de las
+   790 que se pueden controlar (en 527 de ellas solo faltan códigos nuevos de 2022), 43 coinciden en parte y 7 no.
+
+**Vínculos posibles.** La tabla de la ALADI de 2017 a 2022 trae menos vínculos que las de SAREM y la OMA para la misma enmienda. Los
+destinos que faltan y aparecen en todas las otras rutas (puentes de 2012 y 2017, seguidos por la NCM) están marcados como "posible": entre
+164 y 396 por versión, 1.665 en total. Por ejemplo, la ALADI lleva 6815.10.00 solo a 6815.19.00, y por la NCM también va a 6815.11.00,
+6815.12.00 y 6815.13.00.
+
+No se listan unos 10.900 vínculos por versión hacia códigos que la enmienda de 2022 creó con una parte de muchísimos otros: 85.24 y
+8529.90.50 (pantallas planas), 85.49 (residuos electrónicos), 8541.51, 8541.59 y 9021.10.91.
 
 **Casos dudosos o particulares** (en la columna `nota` cuando corresponde). No se completó ningún vínculo por cuenta propia.
 
@@ -91,6 +105,7 @@ Columnas de `por_acuerdo/`:
 | `arancel_residual` | Arancel acordado, en %, en los acuerdos que no usan porcentaje de rebaja |
 | `n_destinos`, `codigos_ncm_2026` | Cuántos y cuáles códigos de la NCM vigente le corresponden. Si hay más de 1, la correspondencia es parcial |
 | `destinos_sin_confirmar` | Cuántos de esos destinos no se confirman por otra ruta (ver la sección NALADISA) |
+| `codigos_ncm_posibles` | Códigos de la NCM que no figuran en la tabla de la ALADI de 2017 a 2022 y son posibles (ver la sección NALADISA). No se cuentan en `n_destinos` |
 | `observaciones` | Texto de la ALADI, sin interpretar: cronogramas, cupos, productos incluidos o excluidos |
 
 Cómo leer las tablas por NCM:
@@ -98,6 +113,7 @@ Cómo leer las tablas por NCM:
 - `100`: todos los códigos de NALADISA que llegan a ese código tienen 100 %. `20 a 100`: varían.
 - `hasta 100`: alguno de esos códigos no tiene preferencia en el acuerdo. `arancel 0`: acuerdos con arancel residual.
 - `*`: hay observaciones que pueden limitar el producto, el cupo o las condiciones. Hay que leerlas en `por_acuerdo/`.
+- `?`: hay vínculos posibles que pueden cambiar ese valor. `hasta 100?` puede ser un valor que sale solo de ellos.
 - Vacío: no figura en ese acuerdo.
 
 **Controles.** Todos los códigos figuran en los textos de su versión. Las preferencias coinciden con los archivos por acuerdo de la
@@ -110,6 +126,8 @@ que están en uno solo. Se usa el consolidado.
 - **ACE 36 (Bolivia), lo que Paraguay otorga:** el archivo de los capítulos 31 a 40 no trae este acuerdo. Esos 699 códigos se toman del
   consolidado de Bolivia, de lo que recibe del MERCOSUR, que en los demás capítulos es idéntico (5.892 registros, 0 diferencias).
 - **ACE 18:** el consolidado está en NALADISA 1996. La ALADI tiene otro archivo de este acuerdo en NALADISA 2022, que no se usa aquí.
+  Llevados los dos a la NCM vigente, coinciden 8.196 de los 8.322 códigos con un solo origen en ambos. Casi todas las diferencias son por
+  el aviso del sector automotor. En el azúcar, 1701.99.00 figura exceptuado en el consolidado y con 100 % en el otro archivo.
 - **ACE 62:** 4823.12.00 y 4823.19.00 no tienen destino (ver la sección NALADISA).
 - **AR.PAR 4, lo que Paraguay otorga a Perú:** la fuente trae un porcentaje y la nota "Preferencia no aplicable a Perú". Se pone "no aplica".
 - Los textos de la ALADI a veces unen o cortan palabras al final de un renglón. Se copian como están.

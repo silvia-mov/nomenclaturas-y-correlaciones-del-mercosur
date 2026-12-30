@@ -228,9 +228,14 @@ small { font-size: max(12px, .75em); }
     </tbody></table></div>
     <p class="note">Fuente: ALADI, consolidado de preferencias de Paraguay (consulta: 30/12/2026). Nota: es la versión que usa el consolidado. Los protocolos de cada acuerdo pueden usar otra.</p>
   </details>
+  <details><summary>¿Puede faltar algún código de la NCM?</summary>
+    <p>Sí, en dos casos. La tabla de la ALADI que une la NALADISA 2017 con la 2022 trae menos vínculos que las de SAREM y la OMA para esa misma enmienda.</p>
+    <p><b>Códigos posibles.</b> Cuando un código de la NCM no figura en la tabla de la ALADI, pero aparece al seguir el producto por la NCM, el buscador lo muestra aparte, como "posible". Por ejemplo, las fibras de carbono (6815.11.00) desde el 6815.10.00.</p>
+    <p><b>Partidas nuevas de 2022 que no se listan.</b> La enmienda creó códigos que reciben una parte de muchísimos otros: las pantallas planas (partida 85.24 y 8529.90.50), los desperdicios y desechos eléctricos y electrónicos (partida 85.49), los códigos 8541.51 y 8541.59, y el 9021.10.91. Son unos 10.900 vínculos por versión y no se agregaron. Si el producto es alguno de esos, hay que mirar también esas partidas.</p>
+  </details>
   <h3>Cuántos códigos de la NCM le corresponden a cada código NALADISA</h3>
   <div class="tw"><table class="cant"><thead><tr><th>Versión</th><th>Códigos</th><th>A 1 código</th><th>De 2 a 5</th><th>Más de 5</th><th>Sin destino</th></tr></thead><tbody><tr><td>1983 (NALADI)</td><td>6.652</td><td>2.093</td><td>2.364</td><td>1.959</td><td>236</td></tr><tr><td>1993</td><td>6.933</td><td>4.228</td><td>2.042</td><td>663</td><td>0</td></tr><tr><td>1996</td><td>6.524</td><td>4.190</td><td>1.825</td><td>509</td><td>0</td></tr><tr><td>2002</td><td>6.550</td><td>4.384</td><td>1.759</td><td>405</td><td>2</td></tr><tr><td>2007</td><td>6.659</td><td>4.602</td><td>1.739</td><td>318</td><td>0</td></tr><tr><td>2012</td><td>6.810</td><td>4.824</td><td>1.694</td><td>292</td><td>0</td></tr><tr><td>2017</td><td>6.890</td><td>5.080</td><td>1.557</td><td>253</td><td>0</td></tr><tr><td>2022</td><td>7.100</td><td>5.433</td><td>1.457</td><td>210</td><td>0</td></tr></tbody></table></div>
-  <p class="note">Fuente: ALADI, Acceso a Mercados (textos de las 8 versiones, correlaciones entre versiones y tablas de Paraguay de 2012, 2017 y 2022; consulta: 30/12/2026) y SAREM. Elaboración propia. Nota: cada código se siguió versión por versión hasta la NALADISA 2022 y de ahí a la NCM. "Sin destino" quiere decir que la tabla de la ALADI no trae su correspondencia; en 1983, la mayoría parecen títulos de grupo.</p>
+  <p class="note">Fuente: ALADI, Acceso a Mercados (textos de las 8 versiones, correlaciones entre versiones y tablas de Paraguay de 2012, 2017 y 2022; consulta: 30/12/2026) y SAREM. Elaboración propia. Nota: cada código se siguió versión por versión hasta la NALADISA 2022 y de ahí a la NCM. "Sin destino" quiere decir que la tabla de la ALADI no trae su correspondencia; en 1983, la mayoría parecen títulos de grupo. La tabla no cuenta los códigos "posibles".</p>
   <h3>Descargas de NALADISA</h3>
   <div class="dl">
     <div class="card"><h3>NALADISA a la NCM</h3><p>Cada código de las 8 versiones y sus códigos de noviembre de 2026.</p><div class="btns"><a class="btn primary" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_a_ncm_2026.xlsx">Tabla (Excel)</a><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_a_ncm_2026.csv">Tabla (CSV)</a></div></div>
@@ -315,7 +320,7 @@ small { font-size: max(12px, .75em); }
   const MES = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
   const ver = v => { const m = /NCM_(\d{4})(?:_(\d+))?/.exec(v || ""); return !m ? v : (m[2] ? MES[+m[2]] + " " + m[1] : m[1]); };
   const pto = c => c.length === 8 ? c.slice(0,4) + "." + c.slice(4,6) + "." + c.slice(6) : c;
-  const esc = s => String(s ?? "").replace(/[&<>"]/g, x => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]));
+  const esc = s => String(s ?? "").replace(/<\/?[a-z]+[^>]*>/gi, "").replace(/[&<>"]/g, x => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]));
   const r = document.getElementById("r"), q = document.getElementById("q");
   let D = null;
   // Enlace compartible: ...?codigo=85252022 busca ese código al abrir la página
@@ -351,7 +356,7 @@ small { font-size: max(12px, .75em); }
     const cods = [...new Set(document.getElementById("lote-txt").value.split(/[\s,;]+/).map(x => x.replace(/\D/g, "")).filter(x => x.length === 8))];
     if (!cods.length) { out.textContent = "No encontré códigos de 8 dígitos."; return; }
     const filas = [["codigo_ingresado", "situacion", "valido_desde", "valido_hasta", "tipo_cambio", "codigo_2026", "descripcion_2026", "aec_2026"]];
-    const cel = x => '"' + String(x ?? "").trim().replace(/"/g, '""') + '"';
+    const cel = x => '"' + String(x ?? "").replace(/<\/?[a-z]+[^>]*>/gi, "").trim().replace(/"/g, '""') + '"';
     let ok = 0, no = 0;
     for (const c of cods) {
       const ventanas = D.c[c] ? (Array.isArray(D.c[c][0]) ? D.c[c] : [D.c[c]]) : [];
@@ -399,12 +404,15 @@ small { font-size: max(12px, .75em); }
     for (const t of N.c[c]) { if (ver1 && !t[0].includes(ver1)) continue; const k = t[2] + "|" + (t[3] || ""), x = g.get(k) || { v: "", t: t }; x.v = [...(x.v + (ver1 || t[0]))].sort().join(""); x.t = t; g.set(k, x); }
     if (!g.size) { nr.innerHTML = "<p>El código <b>" + pto(c) + "</b> no figura en los textos" + de + ". Figura en: " + lista([...N.c[c].map(t => t[0]).join("")].sort()) + ".</p>"; return; }
     nr.innerHTML = [...g.values()].sort((x, y) => x.v < y.v ? -1 : 1).map(x => {
-      const ds = x.t[2].split(" ").filter(Boolean), ult = x.v[x.v.length - 1], pa = (N.p[c.slice(0, 4)] || []).find(y => y[0].includes(ult));
+      const to = x.t[2].split(" ").filter(Boolean), ds = to.filter(d => d[8] !== "*"), po = to.filter(d => d[8] === "*").map(d => d.slice(0, 8)), ult = x.v[x.v.length - 1], pa = (N.p[c.slice(0, 4)] || []).find(y => y[0].includes(ult));
       let h = "<div class='bloque'><p><b>" + pto(c) + "</b> en la <b>" + nombre(x.v) + "</b>: " + esc(x.t[1]) + "</p>" + (pa ? "<p class='chica'>Partida " + c.slice(0, 4) + ": " + esc(pa[1]) + "</p>" : "");
       if (!ds.length) return h + "<p>No tiene correspondencia con la NCM de hoy en las tablas usadas.</p><p class='chica'>Nota: " + esc(x.t[3] || "") + ".</p></div>";
       h += "<p>" + (ds.length === 1 ? "Hoy corresponde a:" : "Hoy corresponde a uno o más de estos " + ds.length + " códigos (depende del producto):") + "</p>" + tablaN(ds.slice(0, 20));
       if (ds.length > 20) h += "<details><summary>Ver los otros " + (ds.length - 20) + " códigos</summary>" + tablaN(ds.slice(20)) + "</details>";
       if (ds.some(d => d.length > 8)) h += "<p class='chica'>\"Sin confirmar\": el vínculo sale de la tabla de 2022 y no se pudo confirmar con las de 2012 o 2017.</p>";
+      if (po.length) h += "<p>También es <b>posible</b> que corresponda a " + (po.length === 1 ? "este código" : "alguno de estos " + po.length + " códigos") + ":</p>" + tablaN(po.slice(0, 20)) +
+        (po.length > 20 ? "<details><summary>Ver los otros " + (po.length - 20) + " códigos</summary>" + tablaN(po.slice(20)) + "</details>" : "") +
+        "<p class='chica'>\"Posible\": no figura en la tabla de la ALADI de 2017 a 2022, pero sí al seguir el código por la NCM, con las tablas de SAREM y de la OMA.</p>";
       return h + "</div>";
     }).join("");
   }

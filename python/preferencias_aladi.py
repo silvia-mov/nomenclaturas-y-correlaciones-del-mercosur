@@ -79,8 +79,13 @@ def escribir(nombre, cab, filas):
 
 # ---- NALADISA -> NCM vigente
 DEST, SIN_CONF, ORIGEN = defaultdict(set), Counter(), defaultdict(set)
+POSIBLE, ORIGEN_POSIBLE = defaultdict(set), defaultdict(set)      # vínculos que no figuran en la tabla de la ALADI
 for r in csv.DictReader(open(os.path.join(naladisa, 'naladisa_a_ncm_2026.csv'), encoding='utf-8')):
     k = r['version_naladisa'], r['codigo_naladisa']
+    if r['vinculo'] == 'posible':
+        POSIBLE[k].add(r['codigo_ncm'])
+        ORIGEN_POSIBLE[r['version_naladisa'], r['codigo_ncm']].add(r['codigo_naladisa'])
+        continue
     DEST[k] |= {r['codigo_ncm']} - {''}
     SIN_CONF[k] += r['confirmado_otra_ruta'] == 'no'
     if r['codigo_ncm']:
@@ -103,11 +108,12 @@ for sentido, carpeta in SENTIDO.items():
 
 # ---- Una tabla por acuerdo
 CAB = ['sentido', 'socio', 'version_naladisa', 'codigo_naladisa', 'descripcion', 'nivel', 'estado', 'preferencia_porcentual',
-       'arancel_residual', 'n_destinos', 'codigos_ncm_2026', 'destinos_sin_confirmar', 'observaciones']
+       'arancel_residual', 'n_destinos', 'codigos_ncm_2026', 'destinos_sin_confirmar', 'codigos_ncm_posibles', 'observaciones']
 por = defaultdict(list)
 for x in REG:
     k = x['version_naladisa'], x['codigo_naladisa']
     x['n_destinos'], x['codigos_ncm_2026'], x['destinos_sin_confirmar'] = len(DEST[k]), ' '.join(sorted(DEST[k])), SIN_CONF[k]
+    x['codigos_ncm_posibles'] = ' '.join(sorted(POSIBLE[k]))
     por[corto(x['acuerdo'])].append(x)
 for ac, L in sorted(por.items()):
     L.sort(key=lambda x: (x['sentido'] != 'recibe', x['socio'], x['codigo_naladisa'], x['nivel']))
@@ -156,9 +162,11 @@ for sentido in SENTIDO:
     for c in NCM:
         fila = [c]
         for k in cols:
-            o = ORIGEN[k[3], c]
-            regs = [x for cn in o for x in idx[k].get(cn, ())]
-            fila.append(celda(regs, any(cn not in idx[k] for cn in o)) if regs else '')
+            o, p = ORIGEN[k[3], c], ORIGEN_POSIBLE.get((k[3], c), set())
+            valor = [celda(regs, any(cn not in idx[k] for cn in g)) if regs else ''
+                     for g in (o, o | p) for regs in [[x for cn in g for x in idx[k].get(cn, ())]]]
+            # "?": los vínculos posibles cambian el valor. Si no había ninguno, se muestra el que dan los posibles
+            fila.append(valor[0] if valor[0] == valor[1] else (valor[0] or valor[1]) + '?')
         filas.append(fila)
     escribir(f'preferencias_{sentido}_por_ncm.csv', ['codigo_ncm'] + [f'{k[0]} {k[2]}' + (f' ({k[3]})' if sum(q[0] == k[0] and q[2] == k[2] for q in cols) > 1 else '')
                                                                       for k in cols], filas)
