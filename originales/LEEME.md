@@ -48,6 +48,27 @@ pegada) y "8549,29" (con coma).
 
 Según la propia OMA, estas tablas son una guía y no tienen valor legal.
 
+## NALADISA (ALADI)
+
+Bajados del sitio de Acceso a Mercados de la ALADI (consulta: 30/12/2026). Se publican en la release `naladisa`:
+
+- Textos de las versiones: <https://aam.aladi.org/accesoamercados/textosnomenclaturasaladi/>
+- SICONA, correlaciones entre la nomenclatura de los países y la NALADISA: <https://aam.aladi.org/accesoamercados/nom_correl_sicona/>
+- Correlaciones entre versiones, consulta "NALADI/SA vs NALADI/SA":
+  <https://accesoamercados.aladi.org:8443/PLGNJavaEnvironment/com.plgn.mainnaladisascorrelaciones>
+
+```
+originales/naladisa/
+├── nomenclaturas/    naladi_1983.xlsx, naladisa_1993.xlsx, ... naladisa_2022.xlsx (8 archivos)
+├── correlaciones/    1983_1993.xlsx, 1993_1996.xlsx, ... 2017_2022.xlsx (7 archivos de la consulta, renombrados)
+├── sicona_2012/      Paraguay (PAR), capítulos 01 a 97 (10 archivos)
+├── sicona_2017/      Paraguay (PAR), capítulos 01 a 97 (10 archivos)
+└── sicona_2022/      Paraguay (PAR), NALADISA (NAL) y MERCOSUR (NCM)
+```
+
+El archivo 1983 a 1993 trae también los pasos por 1991 y 1992, que no se usan. En SICONA 2022 no está el archivo de
+Paraguay de los capítulos 91 a 97: esos vínculos salen del archivo de NALADISA.
+
 ## Formato
 
 - **Versiones** (`NCM_AAAA_M.xlsx`): título, fecha de generación, y una fila por código (capítulo,

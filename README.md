@@ -49,6 +49,33 @@ python python/web_listas.py datos/listas/listas_notificadas.csv datos/versiones.
 
 Las notificaciones vienen de las releases `mercosur_listas` del repositorio `varios` (privado).
 
+## NALADISA (ALADI)
+
+La nomenclatura de la **ALADI**, en la que están escritas muchas preferencias de sus acuerdos, llevada a la NCM de
+noviembre 2026: versiones 1983 (NALADI), 1993, 1996, 2002, 2007, 2012, 2017 y 2022. El camino es NALADISA de origen →
+NALADISA 2022 → NCM de enero 2022 → NCM de noviembre 2026.
+
+| Versión | Códigos | Llegan a 1 código de la NCM | De 2 a 5 | Más de 5 | Sin destino |
+|---|---|---|---|---|---|
+| 1983 | 6.652 | 2.093 | 2.364 | 1.959 | 236 |
+| 1993 | 6.933 | 4.228 | 2.042 | 663 | 0 |
+| 1996 | 6.524 | 4.190 | 1.825 | 509 | 0 |
+| 2002 | 6.550 | 4.384 | 1.759 | 405 | 2 |
+| 2007 | 6.659 | 4.602 | 1.739 | 318 | 0 |
+| 2012 | 6.810 | 4.824 | 1.694 | 292 | 0 |
+| 2017 | 6.890 | 5.080 | 1.557 | 253 | 0 |
+| 2022 | 7.100 | 5.433 | 1.457 | 210 | 0 |
+
+- Datos en CSV y Excel, con sus columnas, controles y casos dudosos: [`datos/naladisa/`](datos/LEEME.md#naladisa-datosnaladisa).
+- Si un código llega a varios destinos, la correspondencia es parcial: hay que mirar la descripción. En 1983 la
+  estructura era otra (NCCA, anterior al Sistema Armonizado) y es donde más códigos se abren.
+- **Fuente: ALADI, Acceso a Mercados** (textos, correlaciones entre nomenclaturas y SICONA). Este repositorio no está
+  asociado a la ALADI. Las tablas **no tienen valor legal**.
+
+```bash
+python python/naladisa.py originales/naladisa datos/mapeo_2002_2026.csv datos/versiones.csv datos/naladisa
+```
+
 ## Para qué sirve
 
 1. Llevar un código NCM de cualquier año a la versión que se necesite.
@@ -181,7 +208,7 @@ a juntar: julio y setiembre 2016 tienen los mismos códigos.
 
 ## Inicio rápido
 
-Se necesita Python 3.10+ con `openpyxl`, y `pdftotext` (poppler) para la tabla de la OMA. Primero
+Se necesita Python 3.10+ con `openpyxl` (y `xlrd` para la NALADISA), y `pdftotext` (poppler) para la tabla de la OMA. Primero
 se bajan los zip de las releases y los PDF de la OMA, y se guardan en `originales/` (ver
 [originales/LEEME.md](originales/LEEME.md)).
 

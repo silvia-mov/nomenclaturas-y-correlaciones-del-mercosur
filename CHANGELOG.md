@@ -2,6 +2,10 @@
 
 ## Sin publicar
 
+- **NALADISA, 1983 – 2022** (`python/naladisa.py`, `datos/naladisa/`): las 8 versiones de la nomenclatura de la ALADI
+  (1983, 1993, 1996, 2002, 2007, 2012, 2017 y 2022), sus 7 pasos entre versiones seguidas, el puente con la NCM de
+  Paraguay (SICONA 2012, 2017 y 2022) y cada código llevado a la NCM de noviembre 2026. CSV y Excel. Controles y
+  casos dudosos en `datos/LEEME.md`.
 - **Sección "Normas y regímenes con arancel especial"** en `docs/listas.html`: qué norma crea cada lista o
   régimen (BK, BIT, LNE, materias primas, vehículos eléctricos, maquila, zonas francas, inversión, turismo de compras,
   medicamentos, usados), a qué productos llega, línea de tiempo 1990–2032 y tabla de 39 normas con enlace al PDF.
