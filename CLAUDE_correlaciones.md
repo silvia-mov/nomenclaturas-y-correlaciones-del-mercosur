@@ -61,6 +61,11 @@ Plan propuesto. No empezar sin su «listo», y avanzar un paso por mensaje:
 - Uso real de los acuerdos (DNIT, VUE): `comercio-exterior-paraguay-acuerdos`.
 - Listas BK, BIT, LNE y materias primas: `docs/listas.html` de este mismo repositorio, en su propio chat.
 
+## Para revisar más tarde (NO empezar sin pedido)
+
+- **NALADISA 2002, 4823.12.00 y 4823.19.00 (están en el ACE 62, Cuba):** sin destino en la NCM vigente. La tabla de SAREM lleva
+  los mismos códigos de la NCM a 4811.41 y 4811.49, pero no se confirmó por otra ruta. Falta decidir si se ponen como dudosos.
+
 ## Ideas guardadas (NO empezar sin pedido)
 
 - Completar los aranceles residuales y traducir los códigos de las listas de preferencias a la NCM 2024/2026
