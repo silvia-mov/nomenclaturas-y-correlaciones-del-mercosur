@@ -28,7 +28,7 @@ Página: https://silvia-mov.github.io/nomenclaturas-y-correlaciones-del-mercosur
 - **Actualización mensual:** cuando SAREM publica una versión nueva de la NCM y su tabla, se agrega un paso más a la cadena.
   Si no cambian los códigos, alcanza con registrarlo, como pasó con noviembre 2026.
 
-## NALADISA (ALADI): datos listos, falta la página
+## NALADISA (ALADI): datos y página listos, falta la release
 
 La NALADISA es la nomenclatura de la **ALADI**, basada en el Sistema Armonizado. Sirve para leer las preferencias de los
 acuerdos de la ALADI (ACE 35, 36, 58, 59, 62, 72…), que muchas veces están escritas en NALADISA y no en NCM.
@@ -46,11 +46,14 @@ Columnas, controles y casos particulares: `datos/LEEME.md`. Originales y carpeta
   - Lo que cada país otorga a Paraguay coincide con lo que Paraguay recibe, salvo 38 códigos del AR.PAR 4 en el archivo de
     Uruguay (capítulos 11 y 20). Se usa el de Paraguay.
 
-**Falta (un paso por mensaje, con su «listo»):**
+- **Página:** sección `#naladisa` de `docs/index.html` (buscador, versión de cada acuerdo, resumen y descargas). Datos:
+  `python/web_naladisa.py` → `docs/datos/naladisa.json`. Enlace directo a un código: `?naladisa=01011100&version=1996#naladisa`.
+  Las preferencias de los acuerdos no están en la página.
 
-1. **Release `naladisa`** con los originales. La sube ella desde su PC: zip general, matrices de empalme y 13 zips de preferencias,
+**Falta (con su «listo»):**
+
+- **Release `naladisa`** con los originales. La sube ella desde su PC: zip general, matrices de empalme y 13 zips de preferencias,
    uno por país. No están en el repositorio.
-2. **Página:** una sección o pestaña NALADISA en la misma página (buscador por código, descargas CSV + Excel), con fuente y nota.
 
 **A tener en cuenta:**
 
