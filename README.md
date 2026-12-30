@@ -74,6 +74,7 @@ NALADISA 2022 → NCM de enero 2022 → NCM de noviembre 2026.
 
 ```bash
 python python/naladisa.py originales/ALADI datos/mapeo_2002_2026.csv datos/versiones.csv datos/naladisa
+python python/web_naladisa.py datos/naladisa docs/datos/naladisa.json   # datos del buscador de la página
 python python/preferencias_aladi.py originales/ALADI/4_preferencias_de_acuerdos datos/naladisa datos/preferencias_aladi
 ```
 

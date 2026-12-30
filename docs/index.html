@@ -71,6 +71,13 @@ th { color: var(--text2); font-weight: 600; }
 .consulta h2 { margin-top: 0; }
 .consulta .elegir { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 6px 0 14px; }
 .consulta input { font: inherit; font-size: 18px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); width: 14ch; font-variant-numeric: tabular-nums; }
+.consulta select { font: inherit; font-size: 16px; padding: 9px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); }
+table.izq th, table.izq td { text-align: left; white-space: normal; vertical-align: top; } table.izq td:first-child { white-space: nowrap; }
+.sinconf { display: inline-block; padding: 0 8px; border: 1px solid var(--line); border-radius: 99px; font-size: 12.5px; color: var(--text2); white-space: nowrap; }
+#naladisa .respuesta details { margin-bottom: 12px; }
+@media (max-width: 700px) { #naladisa .consulta { padding: 18px 12px; } #naladisa .respuesta { padding: 16px 12px; } #naladisa th, #naladisa td { padding: 7px 4px; font-size: 13px; }
+  #naladisa .respuesta p, #naladisa td { hyphens: manual; -webkit-hyphens: manual; } #naladisa .respuesta p { text-align: left; } #naladisa .cant th, #naladisa .cant td:first-child { white-space: normal; } }
+.respuesta .bloque + .bloque { border-top: 1px solid var(--line); padding-top: 14px; }
 .consulta button { font: inherit; font-weight: 600; padding: 9px 16px; border-radius: 8px; border: 0; background: var(--btn); color: var(--btntext); cursor: pointer; }
 .ejemplos { font-size: 14px; color: var(--text2); }
 .ejemplos a { cursor: pointer; }
@@ -149,7 +156,7 @@ small { font-size: max(12px, .75em); }
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
-<div class="aviso-top">Proyecto independiente. No representa ni cuenta con el respaldo de la Secretaría del MERCOSUR, de la Organización Mundial de Aduanas ni de ningún gobierno.</div>
+<div class="aviso-top">Proyecto independiente. No representa ni cuenta con el respaldo de la Secretaría del MERCOSUR, de la ALADI, de la Organización Mundial de Aduanas ni de ningún gobierno.</div>
 
 <header>
   <div class="wrap">
@@ -158,6 +165,7 @@ small { font-size: max(12px, .75em); }
     <p class="lead">Los códigos de la NCM cambian con el tiempo: se dividen, se juntan o cambian de número. Escribí un código de cualquier versión desde enero de 2002 y te decimos a qué código de noviembre de 2026 corresponde, y por qué.</p>
     <div class="btns">
       <a class="btn primary" href="#buscar">Buscar un código</a>
+      <a class="btn" href="#naladisa">Códigos NALADISA</a>
       <a class="btn" href="listas.html">Listas de la nomenclatura</a>
       <a class="btn" href="#descargas">Descargas</a>
       <a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur">Ver el proyecto</a>
@@ -169,6 +177,7 @@ small { font-size: max(12px, .75em); }
 <nav class="toc" aria-label="Contenido">
   <a href="#buscar">Buscar un código</a>
   <a href="#lote">Muchos códigos</a>
+  <a href="#naladisa">NALADISA</a>
   <a href="#cuanto">Cuánto cambia</a>
   <a href="#tipos">Tipos de cambio</a>
   <a href="#descargas">Descargas</a>
@@ -192,6 +201,43 @@ small { font-size: max(12px, .75em); }
     <div class="btns" style="margin-top:10px"><button class="btn primary" id="lote-ir" type="button">Traducir y descargar</button></div>
     <p class="note" id="lote-res" aria-live="polite"></p>
   </div>
+</section>
+
+<section id="naladisa">
+  <h2>De la NALADISA a la NCM de hoy</h2>
+  <p>La NALADISA es la nomenclatura de la Asociación Latinoamericana de Integración (ALADI). También se basa en el Sistema Armonizado, pero sus últimos dos dígitos no son los de la NCM. Muchas preferencias de los acuerdos de la ALADI están escritas en NALADISA, y cada acuerdo usa una versión distinta. Acá se busca un código de cualquiera de sus versiones, desde 1983, y se ve a qué códigos de la NCM de noviembre de 2026 corresponde.</p>
+  <div class="consulta" style="margin-top:16px">
+    <h3 style="margin-top:0">Buscar un código NALADISA</h3>
+    <form class="elegir" id="nf">
+      <label class="sr" for="nq">Código NALADISA</label><input id="nq" inputmode="numeric" placeholder="0101.11.00" autocomplete="off">
+      <label class="sr" for="nv">Versión de la NALADISA</label><select id="nv"><option value="">Todas las versiones</option><option value="a">1983 (NALADI)</option><option value="b">1993</option><option value="c">1996</option><option value="d">2002</option><option value="e">2007</option><option value="f">2012</option><option value="g">2017</option><option value="h">2022</option></select>
+      <button>Buscar</button>
+    </form>
+    <p class="ejemplos" id="nej">Ejemplos: <a data-c="01011100">0101.11.00</a> · <a data-c="85171200">8517.12.00</a> (celulares) · <a data-c="0101101">0101101</a> (1983, 7 dígitos) · <a data-c="0201">0201</a></p>
+    <div class="respuesta" id="nr" aria-live="polite">Escribí un código y tocá Buscar. Si sabés en qué versión está el acuerdo, elegila.</div>
+  </div>
+  <details><summary>¿En qué versión está cada acuerdo?</summary>
+    <div class="tw"><table class="izq"><thead><tr><th>Versión</th><th>Acuerdos en los que participa Paraguay</th></tr></thead><tbody>
+      <tr><td>NALADI 1983</td><td>AR.PAR&nbsp;4 (preferencia arancelaria regional)</td></tr>
+      <tr><td>NALADISA 1993</td><td>AAP.R&nbsp;38 (México), AR.AM&nbsp;3 (México)</td></tr>
+      <tr><td>NALADISA 1996</td><td>ACE&nbsp;13 (Argentina), ACE&nbsp;18 (Argentina, Brasil y Uruguay), ACE&nbsp;36 (Bolivia), ACE&nbsp;58 (Perú), ACE&nbsp;59 (Colombia, Ecuador y Venezuela), ACE&nbsp;72 (Colombia), AAP.AG&nbsp;2, AR.AM&nbsp;1, AR.AM&nbsp;2, AR.AM&nbsp;3 (los demás países), AR.CEYC&nbsp;7</td></tr>
+      <tr><td>NALADISA 2002</td><td>ACE&nbsp;62 (Cuba)</td></tr>
+      <tr><td>NALADISA 2007</td><td>AR.AM&nbsp;3 (Panamá)</td></tr>
+      <tr><td>NALADISA 2012</td><td>ACE&nbsp;35 (Chile)</td></tr>
+      <tr><td>NALADISA 2017</td><td>ACE&nbsp;13&nbsp;A (Argentina), ACE&nbsp;74 (Brasil)</td></tr>
+    </tbody></table></div>
+    <p class="note">Fuente: ALADI, consolidado de preferencias de Paraguay (consulta: 30/12/2026). Nota: es la versión que usa el consolidado. Los protocolos de cada acuerdo pueden usar otra.</p>
+  </details>
+  <h3>Cuántos códigos de la NCM le corresponden a cada código NALADISA</h3>
+  <div class="tw"><table class="cant"><thead><tr><th>Versión</th><th>Códigos</th><th>A 1 código</th><th>De 2 a 5</th><th>Más de 5</th><th>Sin destino</th></tr></thead><tbody><tr><td>1983 (NALADI)</td><td>6.652</td><td>2.093</td><td>2.364</td><td>1.959</td><td>236</td></tr><tr><td>1993</td><td>6.933</td><td>4.228</td><td>2.042</td><td>663</td><td>0</td></tr><tr><td>1996</td><td>6.524</td><td>4.190</td><td>1.825</td><td>509</td><td>0</td></tr><tr><td>2002</td><td>6.550</td><td>4.384</td><td>1.759</td><td>405</td><td>2</td></tr><tr><td>2007</td><td>6.659</td><td>4.602</td><td>1.739</td><td>318</td><td>0</td></tr><tr><td>2012</td><td>6.810</td><td>4.824</td><td>1.694</td><td>292</td><td>0</td></tr><tr><td>2017</td><td>6.890</td><td>5.080</td><td>1.557</td><td>253</td><td>0</td></tr><tr><td>2022</td><td>7.100</td><td>5.433</td><td>1.457</td><td>210</td><td>0</td></tr></tbody></table></div>
+  <p class="note">Fuente: ALADI, Acceso a Mercados (textos de las 8 versiones, correlaciones entre versiones y tablas de Paraguay de 2012, 2017 y 2022; consulta: 30/12/2026) y SAREM. Elaboración propia. Nota: cada código se siguió versión por versión hasta la NALADISA 2022 y de ahí a la NCM. "Sin destino" quiere decir que la tabla de la ALADI no trae su correspondencia; en 1983, la mayoría parecen títulos de grupo.</p>
+  <h3>Descargas de NALADISA</h3>
+  <div class="dl">
+    <div class="card"><h3>NALADISA a la NCM</h3><p>Cada código de las 8 versiones y sus códigos de noviembre de 2026.</p><div class="btns"><a class="btn primary" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_a_ncm_2026.xlsx">Tabla (Excel)</a><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_a_ncm_2026.csv">Tabla (CSV)</a></div></div>
+    <div class="card"><h3>Cambios entre versiones</h3><p>Los vínculos entre cada versión de la NALADISA y la siguiente, con el tipo de cambio.</p><div class="btns"><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_pasos.xlsx">Cambios (Excel)</a><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_pasos.csv">Cambios (CSV)</a></div></div>
+    <div class="card"><h3>Textos y puente con la NCM</h3><p>Las descripciones de las 8 versiones y los vínculos de 2012, 2017 y 2022 con la NCM.</p><div class="btns"><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_codigos.xlsx">Textos (Excel)</a><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/naladisa_codigos.csv">Textos (CSV)</a><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/puente_ncm_naladisa.xlsx">Puente (Excel)</a><a class="btn" href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur/raw/main/datos/naladisa/puente_ncm_naladisa.csv">Puente (CSV)</a></div></div>
+  </div>
+  <p class="note">Estas tablas no tienen valor legal: la preferencia de un producto se rige por el texto del acuerdo y sus protocolos.</p>
 </section>
 
 <section id="cuanto">
@@ -257,8 +303,8 @@ small { font-size: max(12px, .75em); }
 <footer>
   <div class="wrap">
     <p>Proyecto: <a href="https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur">Nomenclatura Común del MERCOSUR: versiones y correlaciones</a> · <a href="listas.html">Listas de la nomenclatura</a> · <a href="https://silvia-mov.github.io/">Página principal</a></p>
-    <p>Última actualización: 20 de noviembre de 2026 (NCM de noviembre de 2026).</p>
-    <p>Fuente: sistema SAREM de la Secretaría del MERCOSUR; tablas de correlación de la Organización Mundial de Aduanas. Elaboración propia. Código bajo licencia MIT.</p>
+    <p>Última actualización: 30 de diciembre de 2026 (NCM de noviembre de 2026).</p>
+    <p>Fuente: sistema SAREM de la Secretaría del MERCOSUR; tablas de correlación de la Organización Mundial de Aduanas; nomenclaturas y correlaciones de la ALADI. Elaboración propia. Código bajo licencia MIT.</p>
     <p class="cita">Cómo citar: Ortiz Valenzano, S. M. (2026). <i>Nomenclatura Común del MERCOSUR: versiones y correlaciones, 2002–2026</i>. Zenodo. <a href="https://doi.org/10.5281/zenodo.24783030">https://doi.org/10.5281/zenodo.24783030</a></p>
     <p class="banderas"><a href="https://info.flagcounter.com/orzl" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="https://s05.flagcounter.com/count2/orzl/bg_1D1A1B/txt_F6F1F1/border_3D3738/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/"><img src="https://s05.flagcounter.com/count2/orzl/bg_FCF9F9/txt_3A3536/border_E8DFE0/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Visitas por país (Flag Counter)" loading="lazy" style="max-width:100%;height:auto;border:0"></picture></a></p>
   </div>
@@ -323,7 +369,53 @@ small { font-size: max(12px, .75em); }
   });
   document.getElementById("f").addEventListener("submit", e => { e.preventDefault(); buscar(q.value);
     const c = q.value.replace(/\D/g, ""); if (c) history.replaceState(null, "", "?codigo=" + c + "#buscar"); });
-  document.querySelectorAll(".ejemplos a").forEach(a => a.addEventListener("click", () => { q.value = a.dataset.c; buscar(a.dataset.c); }));
+  document.querySelectorAll("#buscar .ejemplos a").forEach(a => a.addEventListener("click", () => { q.value = a.dataset.c; buscar(a.dataset.c); }));
+  // ---------- NALADISA: los datos se cargan recién en la primera búsqueda
+  const NV = { a: "1983", b: "1993", c: "1996", d: "2002", e: "2007", f: "2012", g: "2017", h: "2022" };
+  const nr = document.getElementById("nr"), nq = document.getElementById("nq"), nv = document.getElementById("nv");
+  let carga = null;
+  const cargar = () => carga || (carga = Promise.all([fetch("datos/naladisa.json"), fetch("datos/buscador.json")])
+    .then(xs => Promise.all(xs.map(x => { if (!x.ok) throw 0; return x.json(); }))).then(([n, b]) => { D = D || b; return n; })
+    .catch(e => { carga = null; throw e; }));
+  const lista = ls => { const a = [...ls].map(l => NV[l]); return a.length > 1 ? a.slice(0, -1).join(", ") + " y " + a[a.length - 1] : a[0]; };
+  const nombre = ls => (ls === "a" ? "NALADI " : "NALADISA ") + lista(ls);
+  const filaN = d => { const c = d.slice(0, 8), v = D.v[c] || []; return "<tr><td><b>" + pto(c) + "</b></td><td style='text-align:left;white-space:normal'>" + esc((v[0] || "–").trim()) +
+    (d.length > 8 ? " <span class='sinconf'>sin confirmar</span>" : "") + "</td><td>" + (v[1] != null ? esc(String(v[1]).replace(".", ",")) + "%" : "–") + "</td></tr>"; };
+  const tablaN = ds => "<div class='tw'><table><thead><tr><th>Código 2026</th><th style='text-align:left'>Descripción</th><th>AEC</th></tr></thead><tbody>" + ds.map(filaN).join("") + "</tbody></table></div>";
+  function buscarN(N, txt, ver1) {
+    const c = (txt || "").replace(/\D/g, "");
+    if (c.length < 4 || c.length > 8) { nr.innerHTML = "<p>Escribí un código de 8 dígitos (7 en la versión de 1983), o sus primeros 4 a 6 dígitos.</p>"; return; }
+    const de = ver1 ? " de la " + nombre(ver1) : " de la NALADISA";
+    if (!N.c[c]) {
+      const l = Object.keys(N.c).filter(k => k.startsWith(c)).map(k => [k, N.c[k].filter(t => !ver1 || t[0].includes(ver1))]).filter(x => x[1].length);
+      if (!l.length) { nr.innerHTML = "<p>No encontré el código <b>" + pto(c) + "</b> en los textos" + de + ".</p>"; return; }
+      nr.innerHTML = "<p>Códigos" + de + " que empiezan con <b>" + c + "</b>" + (l.length > 40 ? " (primeros 40 de " + l.length + ")" : "") + ". Tocá uno para ver su correspondencia.</p><div class='tw'><table><thead><tr><th>Código</th><th style='text-align:left'>Descripción</th><th style='text-align:left'>Versiones</th></tr></thead><tbody>" +
+        l.slice(0, 40).map(([k, ts]) => "<tr><td><a href='#naladisa' data-n='" + k + "'>" + pto(k) + "</a></td><td style='text-align:left;white-space:normal'>" + esc(ts[ts.length - 1][1]) + "</td><td style='text-align:left;white-space:normal'>" +
+          [...ts.map(t => t[0]).join("")].sort().map(x => NV[x]).join(", ") + "</td></tr>").join("") + "</tbody></table></div>";
+      return;
+    }
+    // se juntan las versiones que tienen los mismos destinos
+    const g = new Map();
+    for (const t of N.c[c]) { if (ver1 && !t[0].includes(ver1)) continue; const k = t[2] + "|" + (t[3] || ""), x = g.get(k) || { v: "", t: t }; x.v = [...(x.v + (ver1 || t[0]))].sort().join(""); x.t = t; g.set(k, x); }
+    if (!g.size) { nr.innerHTML = "<p>El código <b>" + pto(c) + "</b> no figura en los textos" + de + ". Figura en: " + lista([...N.c[c].map(t => t[0]).join("")].sort()) + ".</p>"; return; }
+    nr.innerHTML = [...g.values()].sort((x, y) => x.v < y.v ? -1 : 1).map(x => {
+      const ds = x.t[2].split(" ").filter(Boolean), ult = x.v[x.v.length - 1], pa = (N.p[c.slice(0, 4)] || []).find(y => y[0].includes(ult));
+      let h = "<div class='bloque'><p><b>" + pto(c) + "</b> en la <b>" + nombre(x.v) + "</b>: " + esc(x.t[1]) + "</p>" + (pa ? "<p class='chica'>Partida " + c.slice(0, 4) + ": " + esc(pa[1]) + "</p>" : "");
+      if (!ds.length) return h + "<p>No tiene correspondencia con la NCM de hoy en las tablas usadas.</p><p class='chica'>Nota: " + esc(x.t[3] || "") + ".</p></div>";
+      h += "<p>" + (ds.length === 1 ? "Hoy corresponde a:" : "Hoy corresponde a uno o más de estos " + ds.length + " códigos (depende del producto):") + "</p>" + tablaN(ds.slice(0, 20));
+      if (ds.length > 20) h += "<details><summary>Ver los otros " + (ds.length - 20) + " códigos</summary>" + tablaN(ds.slice(20)) + "</details>";
+      if (ds.some(d => d.length > 8)) h += "<p class='chica'>\"Sin confirmar\": el vínculo sale de la tabla de 2022 y no se pudo confirmar con las de 2012 o 2017.</p>";
+      return h + "</div>";
+    }).join("");
+  }
+  const irN = (c, v) => { nq.value = c; nv.value = v || ""; nr.textContent = "Cargando los datos…"; return cargar().then(N => buscarN(N, c, nv.value)).catch(() => { nr.textContent = "No se pudieron cargar los datos. Probá de nuevo."; }); };
+  document.getElementById("nf").addEventListener("submit", e => { e.preventDefault(); irN(nq.value, nv.value);
+    const c = nq.value.replace(/\D/g, ""); if (c) history.replaceState(null, "", "?naladisa=" + c + (nv.value ? "&version=" + NV[nv.value] : "") + "#naladisa"); });
+  document.querySelectorAll("#nej a").forEach(a => a.addEventListener("click", () => irN(a.dataset.c)));
+  nr.addEventListener("click", e => { const a = e.target.closest("a[data-n]"); if (a) { e.preventDefault(); irN(a.dataset.n, nv.value); } });
+  // Enlace compartible: ...?naladisa=01011100&version=1996
+  const pn = new URLSearchParams(location.search);
+  if (pn.get("naladisa")) irN(pn.get("naladisa"), Object.keys(NV).find(k => NV[k] === pn.get("version")));
 })();
 </script>
 <script>

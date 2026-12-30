@@ -2,6 +2,8 @@
 
 ## Sin publicar
 
+- **Sección NALADISA en la página** (`docs/index.html`): buscador de códigos NALADISA de las 8 versiones con su correspondencia en la
+  NCM de noviembre 2026, versión que usa cada acuerdo y descargas. Datos: `python/web_naladisa.py` → `docs/datos/naladisa.json`.
 - **Preferencias de los acuerdos de la ALADI** (`python/preferencias_aladi.py`, `datos/preferencias_aladi/`): lo que Paraguay
   recibe y otorga en 17 acuerdos, con cada código de NALADISA llevado a la NCM de noviembre 2026. Una tabla por acuerdo y dos
   tablas por código de la NCM, en CSV y Excel. `python/naladisa.py` lee los originales desde `originales/ALADI/`.
