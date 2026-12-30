@@ -28,31 +28,37 @@ Página: https://silvia-mov.github.io/nomenclaturas-y-correlaciones-del-mercosur
 - **Actualización mensual:** cuando SAREM publica una versión nueva de la NCM y su tabla, se agrega un paso más a la cadena.
   Si no cambian los códigos, alcanza con registrarlo, como pasó con noviembre 2026.
 
-## Nuevo en este chat: NALADISA (pedido del 25/12/2026)
+## NALADISA (ALADI): datos listos, falta la página
 
 La NALADISA es la nomenclatura de la **ALADI**, basada en el Sistema Armonizado. Sirve para leer las preferencias de los
 acuerdos de la ALADI (ACE 35, 36, 58, 59, 62, 72…), que muchas veces están escritas en NALADISA y no en NCM.
+Columnas, controles y casos particulares: `datos/LEEME.md`. Originales y carpetas: `originales/LEEME.md`.
 
-Plan propuesto. No empezar sin su «listo», y avanzar un paso por mensaje:
+**Hecho (30/12/2026, en `main`):**
 
-1. **Inventario de fuentes.**
-   - Qué versiones publica la ALADI: NALADISA 93, 96, 2002, 2007, 2012, 2017 y 2022, según las enmiendas del SA.
-   - Si hay tablas de correlación oficiales entre versiones de NALADISA y entre NALADISA y NCM.
-   - Dónde están (sitio de la ALADI) y si se pueden bajar desde la nube. Si un sitio bloquea la nube, lo baja Cowork en
-     la PC de Silvia o ella a mano; nunca saltear la protección.
-   - Anotar cada fuente con su dirección y fecha de consulta.
-2. **Originales a releases.** Ella sube los archivos a una release nueva (por ejemplo `naladisa`). En el código va solo
-   lo que se lee de ellos.
-3. **Leer y encadenar.** Usar la misma lógica que para la NCM:
-   - versiones → tablas entre versiones seguidas → cadena → tipo de cambio;
-   - controles: cada código que desaparece tiene destino y cada código que aparece tiene origen;
-   - en los pasos de enmienda, revisar con la OMA, que ya está en `originales/oma/` o en la release «OMA» del repositorio
-     privado `varios`.
-4. **Puente NALADISA ↔ NCM.** Usar la tabla oficial si existe. Si no existe, comparar a 6 dígitos (las dos siguen al SA)
-   y marcar los casos de 8 dígitos que no se pueden asegurar. Nunca inventar una correspondencia: lo dudoso se marca como
-   dudoso.
-5. **Página.** Agregar una sección o pestaña NALADISA en la misma página (buscador por código, tipos de cambio, descargas
-   CSV + Excel), con fuente y nota, y una línea en el README y en el CHANGELOG.
+- **Tablas** (`python/naladisa.py` → `datos/naladisa/`): 8 versiones (NALADI 1983 y NALADISA 1993, 1996, 2002, 2007, 2012, 2017
+  y 2022), los 7 pasos entre versiones seguidas y cada código llevado a la NCM de noviembre 2026. El puente con la NCM sale de
+  SICONA 2012, 2017 y 2022. Lo que no se confirma por otra ruta está marcado.
+- **Preferencias de Paraguay** (`python/preferencias_aladi.py` → `datos/preferencias_aladi/`): lo que recibe y lo que otorga en
+  17 acuerdos (304.168 registros), con sus códigos de la NCM de noviembre 2026. Una tabla por acuerdo y dos por código de la NCM.
+  - El ACE 36 que Paraguay otorga, capítulos 31 a 40, sale del consolidado de Bolivia, porque falta en el de Paraguay. Es igual
+    en los archivos de Argentina y de Brasil (708 registros).
+  - Lo que cada país otorga a Paraguay coincide con lo que Paraguay recibe, salvo 38 códigos del AR.PAR 4 en el archivo de
+    Uruguay (capítulos 11 y 20). Se usa el de Paraguay.
+
+**Falta (un paso por mensaje, con su «listo»):**
+
+1. **Release `naladisa`** con los originales. La sube ella desde su PC: zip general, matrices de empalme y 13 zips de preferencias,
+   uno por país. No están en el repositorio.
+2. **Página:** una sección o pestaña NALADISA en la misma página (buscador por código, descargas CSV + Excel), con fuente y nota.
+
+**A tener en cuenta:**
+
+- `www2.aladi.org`, donde están los `.xls` del consolidado, corta la conexión de la nube: los baja ella. `aam.aladi.org` sí abre.
+- Los consolidados de los otros 12 países ya están bajados y revisados, sin traducir. Antes de usarlos hay que ajustar el
+  programa: en algunas hojas de Argentina, Brasil, Cuba y Venezuela el código está guardado como número y esas filas se saltean.
+  Fallas de la fuente: Uruguay (otorga) no trae el ACE 36 en los capítulos 31 a 40 y repite registros de otros acuerdos, y a
+  Cuba (recibe) le faltan 143 códigos del ACE 62.
 
 ## Relación con otras páginas
 
@@ -68,7 +74,10 @@ Plan propuesto. No empezar sin su «listo», y avanzar un paso por mensaje:
 
 ## Ideas guardadas (NO empezar sin pedido)
 
-- Completar los aranceles residuales y traducir los códigos de las listas de preferencias a la NCM 2024/2026
+- Traducir a la NCM las preferencias de los otros 12 países de la ALADI.
+- Sumar las versiones 1991 y 1992 de la NALADISA (la tabla de la ALADI las trae).
+- Sumar los aranceles consolidados de la OMC.
+- Completar los aranceles residuales de Paraguay
   (planillas ARANCELES_RESIDUALES_PARAGUAY y TABLAS_DE_CORRELACIONES 2002–2024; usar la versión «_2», porque la otra tiene
   cortado de NCM_2002_01 a NCM_2002_07).
 - Si se consiguen las actas del Comité Técnico N.° 1 del MERCOSUR, ajustar las notas de los vínculos SAREM–OMA.
