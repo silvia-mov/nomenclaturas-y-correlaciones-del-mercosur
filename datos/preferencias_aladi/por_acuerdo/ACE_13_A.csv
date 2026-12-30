@@ -1,0 +1,893 @@
+sentido,socio,version_naladisa,codigo_naladisa,descripcion,nivel,estado,preferencia_porcentual,arancel_residual,n_destinos,codigos_ncm_2026,destinos_sin_confirmar,observaciones
+recibe,Argentina,2017,38151200,Con metal precioso o sus compuestos como sustanciaactiva,1,preferencia,100,,3,38151210 38151220 38151290,0,NCM: 38151210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | En colmena cerámica o metálica para conversión catalítica de gases de escape de vehículos
+recibe,Argentina,2017,39173200,"Los demás, sin reforzar ni combinar con otras materias, sin accesorios",1,preferencia,100,,8,39173210 39173221 39173229 39173230 39173240 39173251 39173259 39173290,0,NCM: 39173210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De copolímeros de etileno Solamente cortado o conformados en las dimensionesfinales para utilización en vehículos o autopartes
+recibe,Argentina,2017,39173200,"Los demás, sin reforzar ni combinar con otras materias, sin accesorios",2,preferencia,100,,8,39173210 39173221 39173229 39173230 39173240 39173251 39173259 39173290,0,NCM: 39173229 39173230 39173290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,39173300,"Los demás, sin reforzar ni combinar con otras materias, con accesorios",1,preferencia,100,,1,39173300,0,NCM: 39173300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,39173900,Los demás,1,preferencia,100,,1,39173900,0,NCM: 39173900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,39174000,Accesorios,1,preferencia,100,,2,39174010 39174090,0,NCM: 39174090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto de los tipos utilizados enlíneas de sangre para hemodiálisis. Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,39199000,Las demás,1,preferencia,100,,3,39199010 39199020 39199090,0,NCM: 39199010 39199020 39199090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,39233000,"Bombonas (damajuanas), botellas, frascos yartículos similares",1,preferencia,100,,2,39233010 39233090,0,NCM: 39233000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,39235000,"Tapones, tapas, cápsulas y demás dispositivos decierre",1,preferencia,100,,1,39235000,0,NCM: 39235000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,39263000,"Guarniciones para muebles, carrocerías o similares",1,preferencia,100,,1,39263000,0,NCM: 39263000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,39269000,Las demás,1,preferencia,100,,9,39269010 39269021 39269022 39269030 39269040 39269050 39269061 39269069 39269090,0,NCM: 39269010 39269021 39269090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40069010,"Placas, hojas y tiras, con trabajos distintos del simple trabajo de superficie o cortadas en formadistinta de la cuadrada o rectangular",1,preferencia,100,,1,40069000,0,NCM: 40069000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40069020,Tubos,1,preferencia,100,,1,40069000,0,NCM: 40069000
+recibe,Argentina,2017,40069090,Los demás,1,preferencia,100,,1,40069000,0,NCM: 40069000
+recibe,Argentina,2017,40091100,Sin accesorios,1,preferencia,100,,1,40091100,0,NCM: 40091100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40091200,Con accesorios,1,preferencia,100,,2,40091210 40091290,0,NCM: 40091210 40091290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40092100,Sin accesorios,1,preferencia,100,,2,40092110 40092190,0,NCM: 40092110 40092190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40092200,Con accesorios,1,preferencia,100,,2,40092210 40092290,0,NCM: 40092210 40092290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40093100,Sin accesorios,1,preferencia,100,,1,40093100,0,NCM: 40093100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40093200,Con accesorios,1,preferencia,100,,2,40093210 40093290,0,NCM: 40093210 40093290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40094100,Sin accesorios,1,preferencia,100,,1,40094100,0,NCM: 40094100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40094200,Con accesorios,1,preferencia,100,,2,40094210 40094290,0,NCM: 40094210 40094290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,40103100,"Correas de transmisión sin fin, estriadas, de sección trapezoidal, de circunferencia exterior superior a 60 cm pero inferior o igual a 180 cm",1,preferencia,100,,1,40103100,0,NCM: 40103100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40103200,"Correas de transmisión sin fin, sin estriar, de sección trapezoidal, de circunferencia exterior superior a 60 cm pero inferior o igual a 180 cm",1,preferencia,100,,1,40103200,0,NCM: 40103200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40103300,"Correas de transmisión sin fin, estriadas, de sección trapezoidal, de circunferencia exterior superior a 180 cm pero inferior o igual a 240 cm",1,preferencia,100,,1,40103300,0,NCM: 40103300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40103400,"Correas de transmisión sin fin, sin estriar, de sección trapezoidal, de circunferencia exterior superior a 180 cm pero inferior o igual a 240 cm",1,preferencia,100,,1,40103400,0,NCM: 40103400 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40103500,"Correas de transmisión sin fin, con muescas (sincrónicas), de circunferencia exterior superiora 60 cm pero inferior o igual a 150 cm",1,preferencia,100,,1,40103500,0,NCM: 40103500 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40103600,"Correas de transmisión sin fin, con muescas (sincrónicas), de circunferencia exterior superiora 150 cm pero inferior o igual a 198 cm",1,preferencia,100,,1,40103600,0,NCM: 40103600 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40103900,Las demás,1,preferencia,100,,1,40103900,0,NCM: 40103900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40111000,De los tipos utilizados en automóviles de turismo (incluidos los del tipo familiar («break» o «station wagon») y los de carreras),1,preferencia,100,,1,40111000,0,NCM: 40111000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40112000,De los tipos utilizados en autobuses o camiones,1,preferencia,100,,2,40112010 40112090,0,NCM: 40112010 40112090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40117000,De los tipos utilizados en vehículos y máquinas agrícolas o forestales,1,preferencia,100,,2,40117010 40117090,0,NCM: 40117010 40117090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40118000,"De los tipos utilizados en vehículos y máquinas para la construcción, minería o mantenimiento industrial",1,preferencia,100,,3,40118010 40118020 40118090,0,"NCM: 40118090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, de los tipos utilizados en vehículos y máquinas para laconstrucciónminería o mantenimiento industrial"
+recibe,Argentina,2017,40129010,Protectores («flaps»),1,preferencia,100,,1,40129010,0,NCM: 40129010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40129090,Los demás,1,preferencia,100,,1,40129090,0,NCM: 40129090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40131000,"De los tipos utilizados en automóviles de turismo (incluidos los del tipo familiar («break» o «station wagon») y los de carreras), en autobuses o camiones",1,preferencia,100,,2,40131010 40131090,0,NCM: 40131010 40131090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40139000,Las demás,1,preferencia,100,,1,40139000,0,NCM: 40139000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,40161000,De caucho celular,1,preferencia,100,,2,40161010 40161090,0,"NCM: 40161010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Exclusivamente, partes de vehículos automóviles o tractores y de máquinas o aparatos, no domésticos, de los Capítulos 84, 85 ó 90"
+recibe,Argentina,2017,40169100,Revestimientos para el suelo y alfombras,1,preferencia,100,,1,40169100,0,NCM: 40169100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,40169300,Juntas o empaquetaduras,1,preferencia,100,,1,40169300,0,NCM: 40169300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,40169900,Las demás,1,preferencia,100,,2,40169910 40169990,0,"NCM: 40169990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Las demás, solamente de los tipos utilizados en vehículos automotores."
+recibe,Argentina,2017,42050010,Correas o bandas de transmisión,1,preferencia,100,,1,42050000,0,NCM: 42050000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,42050090,Las demás,1,preferencia,100,,1,42050000,0,NCM: 42050000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,45039010,"Juntas, discos, arandelas, manguitos y demásartículos de estanqueidad",1,preferencia,100,,1,45039000,0,NCM: 45039000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,45039090,Las demás,1,preferencia,100,,1,45039000,0,NCM: 45039000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,45049010,Tapones,1,preferencia,100,,1,45049000,0,NCM: 45049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,45049020,"Juntas, discos, arandelas, manguitos y demásartículos de estanqueidad",1,preferencia,100,,1,45049000,0,NCM: 45049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,45049090,Las demás,1,preferencia,100,,1,45049000,0,NCM: 45049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,48054000,Papel y cartón filtro,1,preferencia,100,,2,48054010 48054090,0,"NCM: 48054090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, papel o cartón filtro"
+recibe,Argentina,2017,48232000,Papel y cartón filtro,1,preferencia,100,,3,48232010 48232091 48232099,0,"NCM: 48232099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, papel o cartón filtro"
+recibe,Argentina,2017,48237010,Juntas,1,preferencia,100,,1,48237000,0,NCM: 48237000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,48237090,Los demás,1,preferencia,100,,1,48237000,0,NCM: 48237000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,48239010,Juntas,1,preferencia,100,,1,48239099,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,48239020,Cartones para mecanismos Jacquard y similares,1,preferencia,100,,1,48239010,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,48239030,"Patrones, modelos y plantillas",1,preferencia,100,,1,48239099,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,48239090,Los demás,1,preferencia,100,,3,48239020 48239091 48239099,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,49111090,Los demás,1,preferencia,100,,2,49111010 49111090,0,"NCM: 49111090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, papeles y cartones alquitranadosembetunados o asfaltados"
+recibe,Argentina,2017,57042000,"De superficie superior a 0,3 m2 pero inferior o igual a 1 m²",1,preferencia,100,,1,57042000,0,NCM: 57042000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,57049000,Los demás,1,preferencia,100,,1,57049000,0,NCM: 57049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,59119090,Los demás,1,preferencia,100,,1,59119000,0,NCM: 59119000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,68129911,Amianto en fibras trabajado,1,preferencia,100,,1,68129920,0,NCM: 68129920 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,68129912,Mezclas a base de amianto o a base de amianto y decarbonato de magnesio,1,preferencia,100,,1,68129930,0,NCM: 68129930 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Mezclas a base de amianto o a base de amianto y carbonato de magnesio Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,68129920,Hilados,1,preferencia,100,,1,68129990,0,NCM: 68129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,68129930,"Cuerdas y cordones, incluso trenzados",1,preferencia,100,,1,68129990,0,NCM: 68129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,68129940,"Tejidos, incluso de punto",1,preferencia,100,,1,68129990,0,NCM: 68129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,68129990,Los demás,1,preferencia,100,,2,68129910 68129990,0,NCM: 6812991068129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,68132000,Que contengan amianto (asbesto),1,preferencia,100,,1,68132000,0,NCM: 68132000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,68138100,Guarniciones para frenos,1,preferencia,100,,2,68138110 68138190,0,NCM: 68138110 68138190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,68138910,Guarniciones para embragues,1,preferencia,100,,2,68138910 68138990,1,NCM: 68138910 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,68138990,Las demás,1,preferencia,100,,1,68138990,0,NCM: 68138990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,68151000,"Manufacturas de grafito o de otros carbonos, para usos distintos de los eléctricos",1,preferencia,100,,1,68151900,0,NCM: 68151090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Exclusivamente para partes de inyección electrónica.
+recibe,Argentina,2017,69091990,Los demás,1,preferencia,100,,4,69091910 69091920 69091930 69091990,0,NCM: 69091990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto crisoles
+recibe,Argentina,2017,70071110,Curvo,1,preferencia,100,,1,70071100,0,NCM: 70071100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,70071190,Los demás,1,preferencia,100,,1,70071100,0,NCM: 70071100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,70072110,Curvo,1,preferencia,100,,1,70072100,0,NCM: 70072100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,70072190,Los demás,1,preferencia,100,,1,70072100,0,NCM: 70072100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,70091000,Espejos retrovisores para vehículos,1,preferencia,100,,1,70091000,0,NCM: 70091000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,70099100,Sin enmarcar,1,preferencia,100,,1,70099100,0,NCM: 70099100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,70140000,"Vidrio para señalización y elementos de óptica de vidrio (excepto los de la partida 70.15), sin trabajar ópticamente.",1,preferencia,100,,1,70140000,0,NCM: 70140000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73043100,Estirados o laminados en frío,1,preferencia,100,,2,73043110 73043190,0,NCM: 73043110 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Exclusivamente tubos sin revestir Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,73043900,Los demás,1,preferencia,100,,3,73043910 73043920 73043990,0,NCM: 73043910 73043920 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,73045100,Estirados o laminados en frío,1,preferencia,100,,3,73045111 73045119 73045190,0,NCM: 73045111 73045119 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,73045900,Los demás,1,preferencia,100,,2,73045910 73045990,0,NCM: 73045910 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Tubos con un diámetro exterior de 229 mmo inferiorSolamente cortado o conformados en las dimensiones finalespara utilización en vehículos o autopartes
+recibe,Argentina,2017,73049000,Los demás,1,preferencia,100,,3,73049011 73049019 73049090,0,NCM: 73049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,73063000,"Los demás, soldados, de sección circular, dehierro o acero sin alear",1,preferencia,100,,2,73063010 73063090,0,NCM: 73063000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,73065000,"Los demás, soldados, de sección circular, de losdemás aceros aleados",1,preferencia,100,,1,73065000,0,NCM: 73065000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,73071100,De fundición no maleable,1,preferencia,100,,1,73071100,0,NCM: 73071100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,73071900,Los demás,1,preferencia,100,,3,73071910 73071920 73071990,0,NCM: 73071920 73071990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De fundición maleable Solamente cortado o conformados en las dimensiones finalespara utilización en vehículos o autopartes
+recibe,Argentina,2017,73072100,Bridas,1,preferencia,100,,1,73072100,0,NCM: 73072100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73072200,"Codos, curvas y manguitos, roscados",1,preferencia,100,,1,73072200,0,NCM: 73072200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73079100,Bridas,1,preferencia,100,,1,73079100,0,NCM: 73079100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73079200,"Codos, curvas y manguitos, roscados",1,preferencia,100,,1,73079200,0,NCM: 73079200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73079300,Accesorios para soldar a tope,1,preferencia,100,,1,73079300,0,NCM: 73079300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73079900,Los demás,1,preferencia,100,,1,73079900,0,NCM: 73079900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73110000,"Recipientes para gas comprimido o licuado, de fundición, hierro o acero.",1,preferencia,100,,1,73110000,0,NCM: 73110000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73121000,Cables,1,preferencia,100,,2,73121010 73121090,0,"NCM: 73121090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Cables, excepto de alambre de acero revestido con bronce o latón"
+recibe,Argentina,2017,73151100,Cadenas de rodillos,1,preferencia,100,,2,73151110 73151190,0,NCM: 73151100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73151210,Para transmisión,1,preferencia,100,,1,73151210,0,NCM: 73151210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73151290,Las demás,1,preferencia,100,,1,73151290,0,NCM: 73151290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73151900,Partes,1,preferencia,100,,1,73151900,0,NCM: 73151900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73152000,Cadenas antideslizantes,1,preferencia,100,,1,73152000,0,NCM: 73152000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73170000,"Puntas, clavos, chinchetas (chinches), grapas apuntadas, onduladas o biseladas, y artículos similares, de fundición, hierro o acero, inclusocon cabeza de otras materias, excepto de cabeza decobre.",1,preferencia,100,,7,73170010 73170020 73170030 73170090 90211020 90211099 90212900,1,"NCM: 73170020 73170090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Puntas,clavos,chinchetas (chinches) grapas yartículos similaresde fundiciónhierro o aceroincluso concabeza de otras materiasexcepto decabeza de cobre."
+recibe,Argentina,2017,73181300,"Escarpias y armellas, roscadas",1,preferencia,100,,1,73181300,0,NCM: 73181300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73181400,Tornillos taladradores,1,preferencia,100,,4,73181400 90211020 90211099 90212900,1,NCM: 73181400 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73181500,"Los demás tornillos y pernos, incluso con sus tuercas y arandelas",1,preferencia,100,,4,73181500 90211020 90211099 90212900,1,NCM: 73181500 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73181600,Tuercas,1,preferencia,100,,4,73181600 90211020 90211099 90212900,1,NCM: 73181600 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73181900,Los demás,1,preferencia,100,,4,73181900 90211020 90211099 90212900,1,NCM: 73181900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73182100,Arandelas de muelle (resorte) y las demás deseguridad,1,preferencia,100,,1,73182100,0,NCM: 73182100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73182200,Las demás arandelas,1,preferencia,100,,4,73182200 90211020 90211099 90212900,1,NCM: 73182200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73182300,Remaches,1,preferencia,100,,1,73182300,0,NCM: 73182300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73182400,"Pasadores, clavijas y chavetas",1,preferencia,100,,4,73182400 90211020 90211099 90212900,1,NCM: 73182400 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73182900,Los demás,1,preferencia,100,,4,73182900 90211020 90211099 90212900,1,NCM: 73182900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73201000,Ballestas y sus hojas,1,preferencia,100,,1,73201000,0,NCM: 73201000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73202000,Muelles (resortes) helicoidales,1,preferencia,100,,2,73202010 73202090,0,NCM: 73202010 73202090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73209000,Los demás,1,preferencia,100,,1,73209000,0,NCM: 73209000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73251000,De fundición no maleable,1,preferencia,100,,1,73251000,0,NCM: 73251000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73259900,Las demás,1,preferencia,100,,2,73259910 73259990,0,NCM: 73259910 73259990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73261900,Las demás,1,preferencia,100,,1,73261900,0,NCM: 73261900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73262000,Manufacturas de alambre de hierro o acero,1,preferencia,100,,1,73262000,0,NCM: 73262000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,73269000,Las demás,1,preferencia,100,,3,73269010 73269020 73269090,0,NCM: 73269010 73269090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74111000,De cobre refinado,1,preferencia,100,,2,74111010 74111090,0,NCM: 74111010 74111090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,74112100,A base de cobre-cinc (latón),1,preferencia,100,,2,74112110 74112190,0,NCM: 7411211074112190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,74112200,A base de cobre-níquel (cuproníquel) o de cobre-níquel-cinc (alpaca),1,preferencia,100,,2,74112210 74112290,0,NCM: 74112210 74112290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,74112900,Los demás,1,preferencia,100,,2,74112910 74112990,0,NCM: 74112910 74112990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,74121000,De cobre refinado,1,preferencia,100,,1,74121000,0,NCM: 74121000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74122000,De aleaciones de cobre,1,preferencia,100,,1,74122000,0,NCM: 74122000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74152100,Arandelas (incluidas las arandelas de muelle(resorte)),1,preferencia,100,,1,74152100,0,NCM: 74152100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74152910,Remaches,1,preferencia,100,,1,74152900,0,NCM: 74152900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74152990,Los demás,1,preferencia,100,,1,74152900,0,NCM: 74152900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74153310,Tornillos para madera,1,preferencia,100,,1,74153300,0,NCM: 74153300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74153390,Los demás,1,preferencia,100,,1,74153300,0,NCM: 74153300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74153900,Los demás,1,preferencia,100,,1,74153900,0,NCM: 74153900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74199910,Muelles (resortes),1,preferencia,100,,1,74198030,0,NCM: 74199930 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,74199990,Las demás,1,preferencia,100,,2,74198040 74198090,0,NCM: 74199990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,76081000,De aluminio sin alear,1,preferencia,100,,1,76081000,0,NCM: 76081000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,76082000,De aleaciones de aluminio,1,preferencia,100,,2,76082010 76082090,0,NCM: 76082010 76082090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,76090000,"Accesorios de tubería (por ejemplo: empalmes(racores), codos, manguitos) de aluminio.",1,preferencia,100,,1,76090000,0,NCM: 76090000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,76130000,"Recipientes para gas comprimido o licuado, de aluminio.",1,preferencia,100,,1,76130000,0,NCM: 76130000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,76161000,"Puntas, clavos, grapas apuntadas, tornillos,pernos, tuercas, escarpias roscadas, remaches,pasadores, clavijas, chavetas, arandelas yartículos similares",1,preferencia,100,,1,76161000,0,NCM: 76161000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,76169900,Las demás,1,preferencia,100,,1,76169900,0,NCM: 76169900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83012000,Cerraduras de los tipos utilizados en vehículos automóviles,1,preferencia,100,,1,83012000,0,NCM: 83012000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83015000,"Cierres y monturas cierre, con cerraduraincorporada",1,preferencia,100,,1,83015000,0,NCM: 83015000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83016000,Partes,1,preferencia,100,,1,83016000,0,NCM: 83016000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83017000,Llaves presentadas aisladamente,1,preferencia,100,,1,83017000,0,NCM: 83017000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83021000,Bisagras de cualquier clase (incluidos los perniosy demás goznes),1,preferencia,100,,1,83021000,0,NCM: 83021000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83023000,"Las demás guarniciones, herrajes y artículossimilares, para vehículos automóviles",1,preferencia,100,,1,83023000,0,NCM: 83023000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83071000,De hierro o acero,1,preferencia,100,,2,83071010 83071090,0,NCM: 83071090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,83079000,De los demás metales comunes,1,preferencia,100,,1,83079000,0,NCM: 83079000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+recibe,Argentina,2017,83081000,"Corchetes, ganchos y anillos para ojetes",1,preferencia,100,,1,83081000,0,NCM: 83081000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83082000,Remaches tubulares o con espiga hendida,1,preferencia,100,,1,83082000,0,NCM: 83082000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83099000,Los demás,1,preferencia,100,,1,83099000,0,NCM: 83099000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,83100000,"Placas indicadoras, placas rótulo, placas dedirecciones y placas similares, cifras, letras ysignos diversos, de metal común, excepto los de lapartida 94.05.",1,preferencia,100,,1,83100000,0,NCM: 83100000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84073300,De cilindrada superior a 250 cm3 pero inferior oigual a 1000 cm3,1,preferencia,100,,2,84073310 84073390,0,NCM: 84073390 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto monocilíndricos
+recibe,Argentina,2017,84073400,De cilindrada superior a 1.000 cm3,1,preferencia,100,,2,84073410 84073490,0,NCM: 84073490 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto monocilíndricos
+recibe,Argentina,2017,84079000,Los demás motores,1,preferencia,100,,1,84079000,0,NCM: 84079000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84082000,Motores de los tipos utilizados para la propulsiónde vehículos del Capítulo 87,1,preferencia,100,,4,84082010 84082020 84082030 84082090,0,NCM: 8408201084082020 8408203084082090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84089000,Los demás motores,1,preferencia,100,,2,84089010 84089090,0,NCM: 84089090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás
+recibe,Argentina,2017,84099100,"Identificables como destinadas, exclusiva o principalmente, a los motores de émbolo (pistón)de encendido por chispa",1,preferencia,100,,12,84099111 84099112 84099113 84099114 84099115 84099116 84099117 84099118 84099120 84099130 84099140 84099190,0,NCM: 8409911184099112 8409911384099114 84099115 840991168409911784099118 8409912084099130 8409914084099190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84099900,Las demás,1,preferencia,100,,17,84099912 84099914 84099915 84099917 84099921 84099929 84099930 84099941 84099949 84099951 84099959 84099961 84099969 84099971 84099979 84099991 84099999,0,NCM: 84099912 84099914 84099915 8409991784099929 84099930 84099949 84099959 84099969 84099979 84099991 84099999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84122100,Con movimiento rectilíneo (cilindros),1,preferencia,100,,2,84122110 84122190,0,NCM: 84122110 84122190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84122900,Los demás,1,preferencia,100,,1,84122900,0,NCM: 84122900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84123100,Con movimiento rectilíneo (cilindros),1,preferencia,100,,2,84123110 84123190,0,NCM: 84123110 84123190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84129000,Partes,1,preferencia,100,,3,84129010 84129080 84129090,0,NCM: 84129080 84129090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84131900,Las demás,1,preferencia,100,,1,84131900,0,NCM: 84131900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84132000,"Bombas manuales, excepto las de las subpartidas 8413.11 u 8413.19",1,preferencia,100,,1,84132000,0,NCM: 84132000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84133000,"Bombas de carburante, aceite o refrigerante, para motores de encendido por chispa o compresión",1,preferencia,100,,4,84133010 84133020 84133030 84133090,0,NCM: 841330108413302084133030 84133090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84135000,Las demás bombas volumétricas alternativas,1,preferencia,100,,2,84135010 84135090,0,NCM: 84135090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84136000,Las demás bombas volumétricas rotativas,1,preferencia,100,,3,84136011 84136019 84136090,0,NCM: 84136011 84136019 84136090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84137000,Las demás bombas centrífugas,1,preferencia,100,,3,84137010 84137080 84137090,0,NCM: 8413701084137090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84138100,Bombas,1,preferencia,100,,1,84138100,0,NCM: 84138100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84139100,De bombas,1,preferencia,100,,2,84139110 84139190,0,"NCM: 84139190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto, varillas de bombeode los tipos utilizados para extracción de petróleo"
+recibe,Argentina,2017,84139200,De elevadores de líquidos,1,preferencia,100,,1,84139200,0,NCM: 84139200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84141000,Bombas de vacío,1,preferencia,100,,1,84141000,0,NCM: 84141000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84143000,Compresores de los tipos utilizados en los equiposfrigoríficos,1,preferencia,100,,4,84143011 84143019 84143091 84143099,0,NCM: 8414301184143091 84143099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84145900,Los demás,1,preferencia,100,,2,84145910 84145990,0,NCM: 84145990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84148000,Los demás,1,preferencia,100,,14,84147000 84148011 84148012 84148013 84148019 84148021 84148022 84148029 84148031 84148032 84148033 84148038 84148039 84148090,0,"NCM: 84148019 84148021 84148022 84148033 84148039 84148090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto,microventiladores con área de carcaza inferior a 90 cm2"
+recibe,Argentina,2017,84149000,Partes,1,preferencia,100,,8,84149010 84149020 84149031 84149032 84149033 84149034 84149039 84149040,0,NCM: 84149010 84149020 84149031 84149033 84149034 84149039 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84152000,De los tipos utilizados en vehículos automóvilespara sus ocupantes,1,preferencia,100,,2,84152010 84152090,0,NCM: 84152010 84152090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84158200,"Los demás, con equipo de enfriamiento",1,preferencia,100,,2,84158210 84158290,0,NCM: 84158210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Con capacidad inferior o igual a 30.000 frigorías/h
+recibe,Argentina,2017,84159000,Partes,1,preferencia,100,,3,84159010 84159020 84159090,0,NCM: 84159090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84186900,Los demás,1,preferencia,100,,7,84186910 84186920 84186931 84186932 84186940 84186991 84186999,0,NCM: 84186940 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Grupos frigoríficos de compresión con capacidad inferior o igual a 30.000 frigorías/h
+recibe,Argentina,2017,84189900,Las demás,1,preferencia,100,,1,84189900,0,NCM: 84189900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84195000,Intercambiadores de calor,1,preferencia,100,,5,84195010 84195021 84195022 84195029 84195090,0,NCM: 84195090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84198990,Los demás,1,preferencia,100,,2,84198940 84198999,0,NCM: 84198940 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Evaporadores
+recibe,Argentina,2017,84212300,Para filtrar lubricantes o carburantes en los motores de encendido por chispa o compresión,1,preferencia,100,,1,84212300,0,NCM: 84212300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84212900,Los demás,1,preferencia,100,,5,84212911 84212919 84212920 84212930 84212990,0,NCM: 84212990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84213100,Filtros de entrada de aire para motores deencendido por chispa o compresión,1,preferencia,100,,1,84213100,0,NCM: 84213100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84213900,Los demás,1,preferencia,100,,5,84147000 84213200 84213910 84213930 84213990,0,NCM: 84213920 84213990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84219900,Las demás,1,preferencia,100,,12,84149010 84149020 84149031 84149032 84149033 84149034 84149039 84149040 84219910 84219920 84219991 84219999,7,NCM: 8421991084219999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84244900,Los demás,1,preferencia,100,,1,84244900,0,"NCM: 84244900 | LISTA 1, literali"
+recibe,Argentina,2017,84248990,Los demás,1,preferencia,100,,2,84248920 84248990,0,NCM: 84248990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84249000,Partes,1,preferencia,100,,2,84249010 84249090,0,NCM: 84249090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84254200,Los demás gatos hidráulicos,1,preferencia,100,,1,84254200,0,NCM: 84254200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84254900,Los demás,1,preferencia,100,,2,84254910 84254990,0,NCM: 84254910 84254990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84269100,Concebidos para montarlos sobre vehículos decarretera,1,preferencia,100,,1,84269100,0,NCM: 84269100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84291100,De orugas,1,preferencia,100,,2,84291110 84291190,0,"NCM: 84291190 | LISTA 1, literali"
+recibe,Argentina,2017,84291900,Las demás,1,preferencia,100,,2,84291910 84291990,0,"NCM: 84291990 | LISTA 1, literali"
+recibe,Argentina,2017,84292000,Niveladoras,1,preferencia,100,,2,84292010 84292090,0,"NCM: 84292090 | LISTA 1, literali"
+recibe,Argentina,2017,84293000,Traíllas («scrapers»),1,preferencia,100,,1,84293000,0,"NCM: 84293000 | LISTA 1, literali"
+recibe,Argentina,2017,84294000,Compactadoras y apisonadoras (aplanadoras),1,preferencia,100,,1,84294000,0,"NCM: 84294000 | LISTA 1, literali"
+recibe,Argentina,2017,84295100,Cargadoras y palas cargadoras de carga frontal,1,preferencia,100,,7,84295111 84295119 84295121 84295129 84295191 84295192 84295199,0,"NCM: 84295119 84295129 84295199 | LISTA 1, literali"
+recibe,Argentina,2017,84295200,Máquinas cuya superestructura pueda girar 360°,1,preferencia,100,,5,84295211 84295212 84295219 84295220 84295290,0,"NCM: 84295219 | LISTA 1, literali"
+recibe,Argentina,2017,84295900,Las demás,1,preferencia,100,,1,84295900,0,"NCM: 84295900 | LISTA 1, literali"
+recibe,Argentina,2017,84303100,Autopropulsadas,1,preferencia,100,,2,84303110 84303190,0,"NCM: 84303190 | LISTA 1, literali"
+recibe,Argentina,2017,84304100,Autopropulsadas,1,preferencia,100,,4,84304110 84304120 84304130 84304190,0,"NCM: 84304110 84304120 84304190 | LISTA 1, literali"
+recibe,Argentina,2017,84305000,"Las demás máquinas y aparatos, autopropulsados",1,preferencia,100,,1,84305000,0,"NCM: 84305000 | LISTA 1, literali"
+recibe,Argentina,2017,84306910,Traíllas («scrapers»),1,preferencia,100,,1,84306990,0,NCM: 84306919 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Equipamientos frontales para excavadoras cargadoras o palas cargadoras
+recibe,Argentina,2017,84306990,Los demás,1,preferencia,100,,3,84306911 84306919 84306990,0,NCM: 84306990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84312000,De máquinas o aparatos de la partida 84.27,1,preferencia,100,,3,84312011 84312019 84312090,0,NCM: 84312011 84312090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84314100,"Cangilones, cucharas, cucharas de almeja, palas y garras o pinzas",1,preferencia,100,,1,84314100,0,NCM: 84314100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84314200,Hojas de topadoras frontales (buldóceres) o detopadoras angulares («angledozers»),1,preferencia,100,,1,84314200,0,NCM: 84314200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84314900,Las demás,1,preferencia,100,,5,84314910 84314921 84314922 84314923 84314929,0,NCM: 84314921 84314922 84314923 84314929 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84335100,Cosechadoras-trilladoras,1,preferencia,100,,1,84335100,0,"NCM: 84335100 | LISTA 1, literal h"
+recibe,Argentina,2017,84335200,Las demás máquinas y aparatos de trillar,1,preferencia,100,,1,84335200,0,"NCM: 84335200 | LISTA 1, literal h"
+recibe,Argentina,2017,84335300,Máquinas de cosechar raíces o tubérculos,1,preferencia,100,,1,84335300,0,"NCM: 84335300 | LISTA 1, literal h"
+recibe,Argentina,2017,84335900,Los demás,1,preferencia,100,,3,84335911 84335919 84335990,0,"NCM: 84335911 84335990 | LISTA 1, literal h"
+recibe,Argentina,2017,84339000,Partes,1,preferencia,100,,2,84339010 84339090,0,NCM: 84339090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84714100,"Que incluyan en la misma envoltura, al menos, una unidad central de proceso y, aunque estén combinadas, una unidad de entrada y una de salida",1,preferencia,100,,1,84714100,0,"NCM: 84714190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto, de peso inferior a 750 gsintecladocon reconocimiento de escrituraentrada de datos y de comandos a través de una pantalla («display») de área inferior a 280 cm2"
+recibe,Argentina,2017,84733000,Partes y accesorios de máquinas de la partida 84.71,1,preferencia,100,,11,84733011 84733019 84733031 84733032 84733033 84733034 84733039 84733041 84733042 84733049 84733090,0,NCM: 84733042 84733049 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Placas (módulos) de memoria con una superficie inferior o igual a 50 cm2 Los demás
+recibe,Argentina,2017,84791000,"Máquinas y aparatos para obras públicas, la construcción o trabajos análogos",1,preferencia,100,,2,84791010 84791090,0,"NCM: 84791010 84791090 | LISTA 1, literali"
+recibe,Argentina,2017,84811000,Válvulas reductoras de presión,1,preferencia,100,,1,84811000,0,NCM: 84811000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84812000,Válvulas para transmisiones oleohidráulicas o neumáticas,1,preferencia,100,,3,84812011 84812019 84812090,0,NCM: 84812011 84812019 84812090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84813000,Válvulas de retención,1,preferencia,100,,1,84813000,0,NCM: 84813000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84814000,Válvulas de alivio o seguridad,1,preferencia,100,,1,84814000,0,NCM: 84814000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84818090,Los demás,1,preferencia,100,,14,84818011 84818019 84818021 84818029 84818031 84818039 84818091 84818092 84818093 84818094 84818095 84818096 84818097 84818099,0,NCM: 84818021 84818092 84818093 84818095 84818097 84818099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84819000,Partes,1,preferencia,100,,2,84819010 84819090,0,NCM: 84819090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84821000,Rodamientos de bolas,1,preferencia,100,,2,84821010 84821090,0,NCM: 84821010 84821090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84822000,"Rodamientos de rodillos cónicos, incluidos losensamblados de conos y rodillos cónicos",1,preferencia,100,,2,84822010 84822090,0,NCM: 84822010 84822090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84823000,Rodamientos de rodillos en forma de tonel,1,preferencia,100,,1,84823000,0,NCM: 84823000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84824000,Rodamientos de agujas,1,preferencia,100,,1,84824000,0,NCM: 84824000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84825000,Rodamientos de rodillos cilíndricos,1,preferencia,100,,2,84825010 84825090,0,NCM: 84825010 84825090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84828000,"Los demás, incluidos los rodamientos combinados",1,preferencia,100,,1,84828000,0,NCM: 84828000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84829100,"Bolas, rodillos y agujas",1,preferencia,100,,5,84829111 84829119 84829120 84829130 84829190,0,NCM: 84829119 84829120 84829130 84829190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84829900,Las demás,1,preferencia,100,,2,84829910 84829990,0,NCM: 84829910 84829990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84831000,Árboles de transmisión (incluidos los de levas ylos cigüeñales) y manivelas,1,preferencia,100,,7,84831011 84831019 84831020 84831030 84831040 84831050 84831090,0,NCM: 84831019 84831020 84831030 8483104084831090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84832000,Cajas de cojinetes con rodamientos incorporados,1,preferencia,100,,1,84832000,0,NCM: 84832000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84833000,Cajas de cojinetes sin rodamientos incorporados;cojinetes,1,preferencia,100,,4,84833010 84833021 84833029 84833090,0,NCM: 84833010 84833029 84833090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84834000,"Engranajes y ruedas de fricción, excepto lasruedas dentadas y demás órganos elementales detransmisión presentados aisladamente; husillosfileteados de bolas o rodillos; reductores, multiplicadores y variadores de velocidad,incluidos los convertidores de par",1,preferencia,100,,2,84834010 84834090,0,NCM: 84834010 84834090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84835000,"Volantes y poleas, incluidos los motones",1,preferencia,100,,2,84835010 84835090,0,NCM: 84835010 84835090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84836000,"Embragues y órganos de acoplamiento, incluidas lasjuntas de articulación",1,preferencia,100,,3,84836011 84836019 84836090,0,NCM: 8483601184836019 84836090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84839000,Ruedas dentadas y demás órganos elementales detransmisión presentados aisladamente; partes,1,preferencia,100,,1,84839000,0,NCM: 84839000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84841000,Juntas metaloplásticas,1,preferencia,100,,1,84841000,0,NCM: 84841000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84842000,Juntas mecánicas de estanqueidad,1,preferencia,100,,1,84842000,0,NCM: 84842000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84849000,Los demás,1,preferencia,100,,6,84849000 84851000 84852000 84853000 84858000 84859000,5,NCM: 84849000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,84879000,Las demás,1,preferencia,100,,1,84879000,0,NCM: 84879000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85011000,"Motores de potencia inferior o igual a 37,5 W",1,preferencia,100,,5,85011011 85011019 85011021 85011029 85011030,0,NCM: 85011019 85011021 85011029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85012000,"Motores universales de potencia superior a 37,5 W",1,preferencia,100,,1,85012000,0,NCM: 85012000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85013100,De potencia inferior o igual a 750 W,1,preferencia,100,,5,85013110 85013120 85017100 85017210 85017290,1,NCM: 85013110 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Motores
+recibe,Argentina,2017,85013200,De potencia superior a 750 W pero inferior o iguala 75 kW,1,preferencia,100,,4,85013210 85013220 85017210 85017290,1,NCM: 85013210 85013220 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Motores y generadores
+recibe,Argentina,2017,85014000,"Los demás motores de corriente alterna, monofásicos",1,preferencia,100,,4,85014011 85014019 85014021 85014029,0,NCM: 85014021 85014029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85044000,Convertidores estáticos,1,preferencia,100,,9,85044010 85044021 85044022 85044029 85044030 85044040 85044050 85044060 85044090,0,NCM: 85044090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85051100,De metal,1,preferencia,100,,1,85051100,0,NCM: 85051100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85051900,Los demás,1,preferencia,100,,2,85051910 85051990,0,NCM: 85051910 85051990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85052000,"Acoplamientos, embragues, variadores de velocidad y frenos, electromagnéticos",1,preferencia,100,,2,85052010 85052090,0,NCM: 85052090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85059010,Electroimanes,1,preferencia,100,,3,85059011 85059019 85059090,0,NCM: 85059090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85059090,Los demás,1,preferencia,100,,2,85059080 85059090,0,NCM: 85059080 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85071000,"De plomo, de los tipos utilizados para arranque demotores de émbolo (pistón)",1,preferencia,100,,2,85071010 85071090,0,NCM: 85071090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85072000,Los demás acumuladores de plomo,1,preferencia,100,,2,85072010 85072090,0,"NCM: 85072010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Acumuladores de plomo, de peso inferior o igual a 1.000 kg"
+recibe,Argentina,2017,85073000,De níquel-cadmio,1,preferencia,100,,3,85073011 85073019 85073090,0,NCM: 85073019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De níquel-cadmio
+recibe,Argentina,2017,85074000,De níquel-hierro,1,preferencia,100,,1,85078000,0,NCM: 85074000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85075000,De níquel-hidruro metálico,1,preferencia,100,,3,85075010 85075020 85075090,0,NCM: 85075000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85076000,De iones de litio,1,preferencia,100,,1,85076000,0,NCM: 85076000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85078000,Los demás acumuladores,1,preferencia,100,,1,85078000,0,NCM: 85078000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85079000,Partes,1,preferencia,100,,3,85079010 85079020 85079090,0,NCM: 85079010 85079020 85079090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85111000,Bujías de encendido,1,preferencia,100,,1,85111000,0,NCM: 85111000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85112000,Magnetos; dinamomagnetos; volantes magnéticos,1,preferencia,100,,2,85112010 85112090,0,NCM: 85112010 85112090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85113000,Distribuidores; bobinas de encendido,1,preferencia,100,,2,85113010 85113020,0,NCM: 85113010 85113020 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85114000,"Motores de arranque, aunque funcionen también comogeneradores",1,preferencia,100,,1,85114000,0,NCM: 85114000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85115000,Los demás generadores,1,preferencia,100,,2,85115010 85115090,0,NCM: 85115010 85115090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85118000,Los demás aparatos y dispositivos,1,preferencia,100,,4,85118010 85118020 85118030 85118090,0,NCM: 85118010 85118020 85118030 85118090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85119000,Partes,1,preferencia,100,,1,85119000,0,NCM: 85119000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85122000,Los demás aparatos de alumbrado o señalizaciónvisual,1,preferencia,100,,6,85122011 85122019 85122021 85122022 85122023 85122029,0,NCM: 85122011 85122019 85122021 85122022 85122023 85122029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85123000,Aparatos de señalización acústica,1,preferencia,100,,1,85123000,0,NCM: 85123000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85124000,Limpiaparabrisas y eliminadores de escarcha o vaho,1,preferencia,100,,2,85124010 85124020,0,NCM: 85124010 85124020 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85129000,Partes,1,preferencia,100,,1,85129000,0,NCM: 85129000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Traductores (conversores) de protocolos para interconexión de redes («gateway»)
+recibe,Argentina,2017,85176290,Los demás,1,preferencia,100,,24,85176214 85176215 85176221 85176229 85176234 85176239 85176251 85176252 85176253 85176254 85176256 85176259 85176262 85176264 85176265 85176272 85176273 85176277 85176278 85176279 85176291 85176294 85176296 85176299,2,NCM: 85176294 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85177000,Partes,1,preferencia,100,,4,85177110 85177120 85177190 85177900,0,NCM: 85177010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Circuitos impresos con componenteseléctricos o electrónicos montados
+recibe,Argentina,2017,85182900,Los demás,1,preferencia,100,,2,85182910 85182990,0,NCM: 85182990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,85189000,Partes,1,preferencia,100,,2,85189010 85189090,0,NCM: 85189010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De altavoces
+recibe,Argentina,2017,85198121,Reproductores,1,preferencia,100,,1,85198110,0,"NCM: 85198110 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Con sistema de lectura óptica por láser (lectores de discos compactos), solamente de los tipos utilizados envehículos automotores."
+recibe,Argentina,2017,85235910,Tarjetas y etiquetas de activación por proximidad,1,preferencia,100,,1,85235900,0,NCM: 85235910 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85272100,Combinados con grabador o reproductor de sonido,1,preferencia,100,,1,85272100,0,NCM: 85272100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85272900,Los demás,1,preferencia,100,,1,85272900,0,NCM: 85272900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85291000,Antenas y reflectores de antena de cualquier tipo;partes apropiadas para su utilización con dichosartículos,1,preferencia,100,,2,85291020 85291090,0,NCM: 85291019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85299000,Las demás,1,preferencia,100,,8,85299011 85299012 85299019 85299020 85299030 85299040 85299050 85299090,0,NCM: 85299090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85308000,Los demás aparatos,1,preferencia,100,,2,85308010 85308090,0,NCM: 85308090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85311000,Avisadores eléctricos de protección contra robo o incendio y aparatos similares,1,preferencia,100,,2,85311010 85311090,0,NCM: 85311090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85319000,Partes,1,preferencia,100,,1,85319000,0,NCM: 85319000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85322100,De tantalio,1,preferencia,100,,4,85322111 85322119 85322120 85322190,0,NCM: 85322119 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85322200,Electrolíticos de aluminio,1,preferencia,100,,1,85322200,0,NCM: 85322200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85322300,Con dieléctrico de cerámica de una sola capa,1,preferencia,100,,2,85322310 85322390,0,NCM: 85322390 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85322400,"Con dieléctrico de cerámica, multicapas",1,preferencia,100,,3,85322410 85322420 85322490,1,NCM: 85322410 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Aptos para montaje en superficie (SMD - «Surface Mounted Device»)
+recibe,Argentina,2017,85322500,Con dieléctrico de papel o plástico,1,preferencia,100,,2,85322510 85322590,0,NCM: 85322510 85322590 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85322900,Los demás,1,preferencia,100,,2,85322910 85322990,0,NCM: 85322990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85323000,Condensadores variables o ajustables,1,preferencia,100,,2,85323010 85323090,0,NCM: 85323090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85331000,"Resistencias fijas de carbono, aglomeradas o de capa",1,preferencia,100,,1,85331000,0,NCM: 85331000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85332100,De potencia inferior o igual a 20 W,1,preferencia,100,,3,85332110 85332120 85332190,0,NCM: 85332110 85332120 85332190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85332900,Las demás,1,preferencia,100,,1,85332900,0,NCM: 85332900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85333100,De potencia inferior o igual a 20 W,1,preferencia,100,,2,85333110 85333190,0,NCM: 85333110 85333190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85333900,Las demás,1,preferencia,100,,2,85333910 85333990,0,NCM: 85333990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto potenciómetros
+recibe,Argentina,2017,85334000,Las demás resistencias variables (incluidos reóstatos y potenciómetros),1,preferencia,100,,7,85334011 85334012 85334013 85334019 85334091 85334092 85334099,0,NCM: 85334019 85334092 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85340000,Circuitos impresos,1,preferencia,100,,12,85340011 85340012 85340013 85340019 85340020 85340031 85340032 85340033 85340039 85340040 85340051 85340059,0,NCM: 85340011 85340012 85340013 8534001985340020 85340031 85340032 85340033 85340039 85340040 85340051 85340059 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85353000,Seccionadores e interruptores,1,preferencia,100,,8,85353013 85353017 85353018 85353019 85353023 85353027 85353028 85353029,0,NCM: 85353019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85361000,Fusibles y cortacircuitos de fusible,1,preferencia,100,,1,85361000,0,NCM: 85361000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85362000,Disyuntores,1,preferencia,100,,1,85362000,0,NCM: 85362000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85364100,Para una tensión inferior o igual a 60 V,1,preferencia,100,,1,85364100,0,NCM: 85364100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85365000,"Los demás interruptores, seccionadores yconmutadores",1,preferencia,100,,4,85365010 85365020 85365030 85365090,0,NCM: 85365090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85366100,Portalámparas,1,preferencia,100,,1,85366100,0,NCM: 85366100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85369000,Los demás aparatos,1,preferencia,100,,7,85369010 85369020 85369030 85369040 85369050 85369060 85369090,0,NCM: 85369010 85369030 85369040 85369090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85371000,Para una tensión inferior o igual a 1.000 V,1,preferencia,100,,5,85371011 85371019 85371020 85371030 85371090,0,NCM: 85371020 85371090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85381000,"Cuadros, paneles, consolas, armarios y demássoportes de la partida 85.37, sin sus aparatos",1,preferencia,100,,1,85381000,0,NCM: 85381000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85389000,Las demás,1,preferencia,100,,3,85389010 85389020 85389090,0,NCM: 85389090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85391000,Faros o unidades «sellados»,1,preferencia,100,,2,85391010 85391090,0,NCM: 85391010 85391090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85392100,"Halógenos, de volframio (tungsteno)",1,preferencia,100,,2,85392110 85392190,0,NCM: 8539211085392190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85392900,Los demás,1,preferencia,100,,2,85392910 85392990,0,NCM: 85392910 85392990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85393990,Los demás,1,preferencia,100,,5,85393911 85393912 85393913 85393919 85393990,0,NCM: 85393900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85399000,Partes,1,preferencia,100,,4,85395100 85399010 85399020 85399090,0,NCM: 85399090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85414000,"Dispositivos semiconductores fotosensibles, incluidas las células fotovoltaicas, aunque estén ensambladas en módulos o paneles; diodos emisores de luz (LED)",1,preferencia,100,,11,85414111 85414112 85414121 85414122 85414123 85414124 85414210 85414220 85414290 85414300 85414900,0,NCM: 85414022 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85423100,"Procesadores y controladores, incluso combinadoscon memorias, convertidores, circuitos lógicos, amplificadores, relojes y circuitos desincronización, u otros circuitos",1,preferencia,100,,3,85423110 85423120 85423190,0,NCM: 85423190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85423200,Memorias,1,preferencia,100,,5,85423210 85423221 85423229 85423291 85423299,0,NCM: 85423229 85423299 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85423300,Amplificadores,1,preferencia,100,,4,85423311 85423319 85423320 85423390,0,NCM: 85423319 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85423900,Los demás,1,preferencia,100,,7,85423911 85423919 85423920 85423931 85423939 85423991 85423999,0,NCM: 85423919 85423920 85423939 85423999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85432000,Generadores de señales,1,preferencia,100,,1,85432000,0,NCM: 85432000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85437090,Los demás,1,preferencia,100,,15,85395100 85434000 85437013 85437019 85437020 85437031 85437032 85437033 85437034 85437035 85437036 85437039 85437040 85437050 85437099,0,NCM: 85437099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85442000,"Cables y demás conductores eléctricos, coaxiales",1,preferencia,100,,1,85442000,0,NCM: 85442000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85443010,Con piezas de conexión,1,preferencia,100,,1,85443000,0,NCM: 85443000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85443090,Los demás,1,preferencia,100,,1,85443000,0,NCM: 85443000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444212,"Los demás, de cobre",1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444219,Los demás,1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444291,De cobre,1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444299,Los demás,1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444912,"Los demás, de cobre",1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444919,Los demás,1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444991,De cobre,1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85444999,Los demás,1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85452000,Escobillas,1,preferencia,100,,1,85452000,0,NCM: 85452000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85462000,De cerámica,1,preferencia,100,,1,85462000,0,NCM: 85462000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85469000,Los demás,1,preferencia,100,,1,85469000,0,NCM: 85469000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85471000,Piezas aislantes de cerámica,1,preferencia,100,,1,85471000,0,NCM: 85471000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85472000,Piezas aislantes de plástico,1,preferencia,100,,2,85472010 85472090,0,NCM: 85472090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,85479000,Los demás,1,preferencia,100,,1,85479000,0,NCM: 85479000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87011000,Tractores de un solo eje,1,preferencia,100,,1,87011000,0,"NCM: 87011000 | LISTA 1, literal h"
+recibe,Argentina,2017,87012000,Tractores de carretera para semirremolques,1,preferencia,100,,5,87012100 87012200 87012300 87012400 87012900,0,"NCM: 87012000 | LISTA 1, literal d"
+recibe,Argentina,2017,87013000,Tractores de orugas,1,preferencia,100,,1,87013000,0,"NCM: 87013000 | LISTA 1, literales h ei"
+recibe,Argentina,2017,87019100,Inferior o igual a 18 kW,1,preferencia,100,,1,87019100,0,"NCM: 87019100 | LISTA 1, literal h"
+recibe,Argentina,2017,87019200,Superior a 18 kW pero inferior o igual a 37 kW,1,preferencia,100,,1,87019200,0,"NCM: 87019200 | LISTA 1, literal h"
+recibe,Argentina,2017,87019300,Superior a 37 kW pero inferior o igual a 75 kW,1,preferencia,100,,1,87019300,0,"NCM: 87019300 | LISTA 1, literal h"
+recibe,Argentina,2017,87019400,Superior a 75 kW pero inferior o igual a 130 kW,1,preferencia,100,,2,87019410 87019490,0,"NCM: 87019490 | LISTA 1, literal h"
+recibe,Argentina,2017,87019500,Superior a 130 kW,1,preferencia,100,,2,87019510 87019590,0,"NCM: 87019590 | LISTA 1, literal h"
+recibe,Argentina,2017,87021000,"Únicamente con motor de émbolo (pistón), de encendido por compresión (diésel o semi-diésel)",1,preferencia,100,,1,87021000,0,"NCM: 87021000 | LISTA 1, literal a y b"
+recibe,Argentina,2017,87022000,"Equipados para la propulsión con motor de émbolo(pistón), de encendido por compresión (diésel o semi-diésel) y con motor eléctrico",1,preferencia,100,,1,87022000,0,"NCM: 87022000 | LISTA 1, literal a y b"
+recibe,Argentina,2017,87023000,"Equipados para la propulsión con motor de émbolo(pistón) alternativo, de encendido por chispa y con motor eléctrico",1,preferencia,100,,1,87023000,0,"NCM: 87023000 | LISTA 1, literalb"
+recibe,Argentina,2017,87024000,Únicamente propulsados con motor eléctrico,1,preferencia,100,,2,87024010 87024090,0,"NCM: 87024090 | LISTA 1, literal b"
+recibe,Argentina,2017,87029000,Los demás,1,preferencia,100,,1,87029000,0,"NCM: 87029000 | LISTA 1, literal b"
+recibe,Argentina,2017,87032100,De cilindrada inferior o igual a 1.000 cm3,1,preferencia,100,,1,87032100,0,"NCM: 87032100 | LISTA 1, literal a"
+recibe,Argentina,2017,87032200,De cilindrada superior a 1.000 cm3 pero inferior oigual a 1.500 cm3,1,preferencia,100,,2,87032210 87032290,0,"NCM: 87032210 87032290 | LISTA 1, literal a"
+recibe,Argentina,2017,87032300,De cilindrada superior a 1.500 cm3 pero inferior oigual a 3.000 cm3,1,preferencia,100,,2,87032310 87032390,0,"NCM: 87032310 87032390 | LISTA 1, literal a"
+recibe,Argentina,2017,87032400,De cilindrada superior a 3.000 cm3,1,preferencia,100,,2,87032410 87032490,0,"NCM: 87032410 87032490 | LISTA 1, literal a"
+recibe,Argentina,2017,87033100,De cilindrada inferior o igual a 1.500 cm3,1,preferencia,100,,2,87033110 87033190,0,"NCM: 87033110 87033190 | LISTA 1, literal a"
+recibe,Argentina,2017,87033200,De cilindrada superior a 1.500 cm3 pero inferior oigual a 2.500 cm3,1,preferencia,100,,2,87033210 87033290,0,"NCM: 87033210 87033290 | LISTA 1, literal a"
+recibe,Argentina,2017,87033300,De cilindrada superior a 2.500 cm3,1,preferencia,100,,2,87033310 87033390,0,"NCM: 87033310 | LISTA 1, literal a | Con capacidad para el transporte de personas sentadas inferior o igual a 6, incluido el conductor"
+recibe,Argentina,2017,87033300,De cilindrada superior a 2.500 cm3,2,preferencia,100,,2,87033310 87033390,0,"25,00 - Vigente hasta el 31/12/2019 | 50,00 - Vigente hasta el 31/12/2020 | 75,00 - Vigente hasta el 31/12/2021 | 100,00 - Vigente a partir del 01/01/2022 | NCM: 87033390 | LISTA 1, literal a | Excepto con capacidad para el transportede personas sentadas inferior o igual a 6, incluido el conductor"
+recibe,Argentina,2017,87034000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón) alternativo, deencendido por chispa y con motor eléctrico, excepto los que se puedan cargar mediante conexióna una fuente externa de alimentación eléctrica",1,preferencia,100,,1,87034000,0,"NCM: 87034000 | LISTA 1, literal a"
+recibe,Argentina,2017,87035000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón), de encendido porcompresión (diésel o semi-diésel) y con motor eléctrico, excepto los que se puedan cargar mediante conexión a una fuente externa de alimentación eléctrica",1,preferencia,100,,1,87035000,0,"NCM: 87035000 | LISTA 1, literal a"
+recibe,Argentina,2017,87036000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón) alternativo, deencendido por chispa y con motor eléctrico, que sepuedan cargar mediante conexión a una fuenteexterna de alimentación eléctrica",1,preferencia,100,,1,87036000,0,"NCM: 87036000 | LISTA 1, literal a"
+recibe,Argentina,2017,87037000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón), de encendido porcompresión (diésel o semi-diésel) y con motor eléctrico, que se puedan cargar mediante conexión a una fuente externa de alimentación eléctrica",1,preferencia,100,,1,87037000,0,"NCM: 87037000 | LISTA 1, literal a"
+recibe,Argentina,2017,87038000,"Los demás vehículos, propulsados únicamente con motor eléctrico",1,preferencia,100,,1,87038000,0,"NCM: 87038000 | LISTA 1, literal a"
+recibe,Argentina,2017,87039000,Los demás,1,preferencia,100,,1,87039000,0,"NCM: 87039000 | LISTA 1, literal a"
+recibe,Argentina,2017,87041000,Volquetes automotores concebidos para utilizarlos fuera de la red de carreteras,1,preferencia,100,,2,87041010 87041090,0,"NCM: 87041090 | LISTA 1, literal i"
+recibe,Argentina,2017,87042100,De peso total con carga máxima inferior o igual a 5 t,1,preferencia,100,,5,87042110 87042120 87042130 87042190 87044100,0,"NCM: 87042110 87042120 87042130 87042190 | LISTA 1, literal e"
+recibe,Argentina,2017,87042200,De peso total con carga máxima superior a 5 t peroinferior o igual a 20 t,1,preferencia,100,,5,87042210 87042220 87042230 87042290 87044200,0,"NCM: 87042210 87042220 87042230 87042290 | LISTA 1, literal e"
+recibe,Argentina,2017,87042300,De peso total con carga máxima superior a 20 t,1,preferencia,100,,6,87042310 87042320 87042330 87042340 87042390 87044300,0,"NCM: 87042310 87042320 87042330 8704234087042390 | LISTA 1, literal e"
+recibe,Argentina,2017,87043100,De peso total con carga máxima inferior o igual a 5 t,1,preferencia,100,,5,87043110 87043120 87043130 87043190 87045100,0,"NCM: 87043110 87043120 87043130 87043190 | LISTA 1, literal c"
+recibe,Argentina,2017,87043200,De peso total con carga máxima superior a 5 t,1,preferencia,100,,5,87043210 87043220 87043230 87043290 87045200,0,"NCM: 87043210 87043220 87043230 87043290 | LISTA 1, literal e"
+recibe,Argentina,2017,87049000,Los demás,1,preferencia,100,,7,87044100 87044200 87044300 87045100 87045200 87046000 87049000,0,"NCM: 87049000 | LISTA 1, literal c"
+recibe,Argentina,2017,87051000,Camiones grúa,1,preferencia,100,,3,87051020 87051030 87051090,0,"NCM: 87051090 | LISTA 1, literal c"
+recibe,Argentina,2017,87052000,Camiones automóviles para sondeo o perforación,1,preferencia,100,,1,87052000,0,"NCM: 87052000 | LISTA 1, literal c"
+recibe,Argentina,2017,87053000,Camiones de bomberos,1,preferencia,100,,1,87053000,0,"NCM: 87053000 | LISTA 1, literal c"
+recibe,Argentina,2017,87054000,Camiones hormigonera,1,preferencia,100,,1,87054000,0,"NCM: 87054000 | LISTA 1, literal c"
+recibe,Argentina,2017,87059000,Los demás,1,preferencia,100,,2,87059010 87059090,0,"NCM: 87059090 | LISTA 1, literal c"
+recibe,Argentina,2017,87060000,"Chasis de vehículos automóviles de las partidas 87.01 a 87.05, equipados con su motor.",1,preferencia,100,,3,87060010 87060020 87060090,0,"NCM: 87060020 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De los vehículos de las subpartidas 8701.10, 8701.30, 8701.91 a 8701.95 u 8704,1"
+recibe,Argentina,2017,87060000,"Chasis de vehículos automóviles de las partidas 87.01 a 87.05, equipados con su motor.",2,preferencia,100,,3,87060010 87060020 87060090,0,"NCM: 87060010 87060090 | LISTA 1, literal e"
+recibe,Argentina,2017,87071000,De vehículos de la partida 87.03,1,preferencia,100,,1,87071000,0,"NCM: 87071000 | LISTA 1, literal g"
+recibe,Argentina,2017,87079000,Las demás,1,preferencia,100,,2,87079010 87079090,0,"NCM: 87079010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De los vehículos de las subpartidas 8701.10, 8701.30, 8701.91 a 8701.95 u 8704,1"
+recibe,Argentina,2017,87079000,Las demás,2,preferencia,100,,2,87079010 87079090,0,"NCM: 87079090 | LISTA 1, literal g"
+recibe,Argentina,2017,87081000,"Parachoques (paragolpes, defensas) y sus partes",1,preferencia,100,,1,87081000,0,NCM: 87081000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87082100,Cinturones de seguridad,1,preferencia,100,,1,87082100,0,NCM: 87082100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87082900,Los demás,1,preferencia,100,,12,87082200 87082911 87082912 87082913 87082914 87082919 87082991 87082992 87082993 87082994 87082995 87082999,0,NCM: 8708291187082912 8708291387082914 87082919 87082991 87082992 87082993 87082994 87082999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87083010,Guarniciones de frenos montadas,1,preferencia,100,,1,87083011,0,NCM: 87083011 87083019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87083090,Los demás,1,preferencia,100,,2,87083019 87083090,1,NCM: 87083090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87084010,Cajas de cambio,1,preferencia,100,,3,87084011 87084019 87084080,0,NCM: 87084011 87084019 87084080 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87084020,Partes,1,preferencia,100,,1,87084090,0,NCM: 87084090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87085010,"Ejes con diferencial, incluso provistos con otros órganos de trasmisión",1,preferencia,100,,3,87085011 87085019 87085080,0,NCM: 87085019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87085020,Ejes portadores,1,preferencia,100,,3,87085011 87085012 87085080,1,NCM: 87085012 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87085031,"De ejes con diferencial, incluso provistos conotros órganos de trasmisión",1,preferencia,100,,1,87085099,0,NCM: 87085019 87085099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87085032,De ejes portadores,1,preferencia,100,,2,87085091 87085099,0,NCM: 87085080 87085091 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87087000,"Ruedas, sus partes y accesorios",1,preferencia,100,,2,87087010 87087090,0,NCM: 87087010 87087090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87088010,Amortiguadores,1,preferencia,100,,1,87088000,0,NCM: 87088000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87088090,Los demás,1,preferencia,100,,1,87088000,0,NCM: 87088000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089100,Radiadores y sus partes,1,preferencia,100,,1,87089100,0,NCM: 87089100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089200,Silenciadores y tubos (caños) de escape; suspartes,1,preferencia,100,,1,87089200,0,NCM: 87089200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089300,Embragues y sus partes,1,preferencia,100,,1,87089300,0,NCM: 87089300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089410,"Volantes, columnas y cajas de dirección",1,preferencia,100,,6,87089411 87089412 87089413 87089481 87089482 87089483,0,NCM: 87089411 87089412 87089413 87089481 87089482 87089483 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089510,Bolsas inflables de seguridad con sistema deinflado («airbag»),1,preferencia,100,,1,87089510,0,NCM: 87089510 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089521,Bolsas inflables para «airbag»,1,preferencia,100,,1,87089521,0,NCM: 87089521 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089522,Sistema de inflado,1,preferencia,100,,1,87089522,0,NCM: 87089522 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089529,Las demás,1,preferencia,100,,1,87089529,0,NCM: 87089529 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87089900,Los demás,1,preferencia,100,,2,87089910 87089990,0,NCM: 87089910 87089990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,87162000,"Remolques y semirremolques, autocargadores oautodescargadores, para uso agrícola",1,preferencia,100,,1,87162000,0,"NCM: 87162000 | LISTA 1, literal f"
+recibe,Argentina,2017,87163100,Cisternas,1,preferencia,100,,1,87163100,0,"NCM: 87163100 | LISTA 1, literal f"
+recibe,Argentina,2017,87163900,Los demás,1,preferencia,100,,1,87163900,0,"NCM: 87163900 | LISTA 1, literal f"
+recibe,Argentina,2017,87164000,Los demás remolques y semirremolques,1,preferencia,100,,1,87164000,0,"NCM: 87164000 | LISTA 1, literal f"
+recibe,Argentina,2017,87168000,Los demás vehículos,1,preferencia,100,,1,87168000,0,"NCM: 87168000 | LISTA 1, literal f | Excepto los de tracción humana o animal"
+recibe,Argentina,2017,87169000,Partes,1,preferencia,100,,2,87169010 87169090,0,NCM: 8716901087169090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Sin tren rodante.
+recibe,Argentina,2017,90251100,"De líquido, con lectura directa",1,preferencia,100,,4,90251111 90251119 90251191 90251199,0,NCM: 90251190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90251900,Los demás,1,preferencia,100,,2,90251910 90251990,0,NCM: 90251990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90259000,Partes y accesorios,1,preferencia,100,,2,90259010 90259090,0,NCM: 9025901090259090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90261000,Para medida o control del caudal o nivel de líquidos,1,preferencia,100,,4,90261011 90261019 90261021 90261029,0,NCM: 90261011 90261019 90261029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90262000,Para medida o control de presión,1,preferencia,100,,2,90262010 90262090,0,NCM: 90262010 90262090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90268000,Los demás instrumentos y aparatos,1,preferencia,100,,1,90268000,0,NCM: 90268000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90269000,Partes y accesorios,1,preferencia,100,,3,90269010 90269020 90269090,0,NCM: 90269010 90269020 90269090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90271000,Analizadores de gases o humos,1,preferencia,100,,1,90271000,0,NCM: 90271000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90279000,Micrótomos; partes y accesorios,1,preferencia,100,,4,90279010 90279091 90279093 90279099,0,NCM: 90279099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90282000,Contadores de líquido,1,preferencia,100,,2,90282010 90282020,0,NCM: 90282010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De peso inferior o igual a 50 kg
+recibe,Argentina,2017,90291000,"Cuentarrevoluciones, contadores de producción,taxímetros, cuentakilómetros, podómetros ycontadores similares",1,preferencia,100,,2,90291010 90291090,0,NCM: 9029101090291090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90292000,Velocímetros y tacómetros; estroboscopios,1,preferencia,100,,2,90292010 90292020,0,NCM: 90292010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Velocímetros y tacómetros
+recibe,Argentina,2017,90299000,Partes y accesorios,1,preferencia,100,,2,90299010 90299090,0,NCM: 90299010 90299090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90303320,Amperímetros,1,preferencia,100,,2,90303321 90303329,0,NCM: 90303321 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De los tipos utilizados en vehículosautomóviles
+recibe,Argentina,2017,90308900,Los demás,1,preferencia,100,,5,90308910 90308920 90308930 90308940 90308990,0,NCM: 90308990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90309000,Partes y accesorios,1,preferencia,100,,2,90309010 90309090,0,NCM: 90309090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90318000,"Los demás instrumentos, aparatos y máquinas",1,preferencia,100,,9,90318011 90318012 90318020 90318030 90318040 90318050 90318060 90318091 90318099,0,"NCM: 90318011 90318040 90318099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Dinamómetros Aparatos digitales de lostipos utilizados en vehículos automóviles para medida e indicación de múltiples magnitudes, tales como: velocidad media, consumos instantáneo y medio y autonomía (computadores de abordo)"
+recibe,Argentina,2017,90319000,Partes y accesorios,1,preferencia,100,,2,90319010 90319090,0,NCM: 90319090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90321090,Los demás,1,preferencia,100,,2,90321010 90321090,0,NCM: 90321010 90321090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Termostatos de expansión de fluidos. Los demás.
+recibe,Argentina,2017,90322000,Manostatos (presostatos),1,preferencia,100,,1,90322000,0,NCM: 90322000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90328900,Los demás,1,preferencia,100,,15,90328911 90328919 90328921 90328922 90328923 90328924 90328925 90328929 90328930 90328981 90328982 90328983 90328984 90328989 90328990,0,NCM: 90328911 9032891990328921 90328922 90328923 90328924 90328925 90328929 90328981 90328982 90328983 90328989 90328990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,90329000,Partes y accesorios,1,preferencia,100,,3,90329010 90329091 90329099,0,NCM: 90329010 90329091 90329099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,91040000,"Relojes de tablero de instrumentos y relojessimilares, para automóviles, aeronaves, barcos odemás vehículos.",1,preferencia,100,,1,91040000,0,NCM: 91040000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+recibe,Argentina,2017,91091000,Eléctricos,1,preferencia,100,,1,91091000,0,NCM: 91091000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,91141000,"Muelles (resortes), incluidas las espirales",1,preferencia,100,,1,91149000,0,NCM: 91141000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,91149000,Las demás,1,preferencia,100,,1,91149000,0,NCM: 91149020 91149050 91149090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,94012000,Asientos de los tipos utilizados en vehículos automóviles,1,preferencia,100,,1,94012000,0,NCM: 94012000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,94018000,Los demás asientos,1,preferencia,100,,1,94018000,0,NCM: 94018000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,94019090,Las demás,1,preferencia,100,,1,94019900,0,NCM: 94019090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,96035000,"Los demás cepillos que constituyan partes demáquinas, aparatos o vehículos",1,preferencia,100,,1,96035000,0,NCM: 96035000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,96138000,Los demás encendedores y mecheros,1,preferencia,100,,1,96138000,0,NCM: 96138000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+recibe,Argentina,2017,96139000,Partes,1,preferencia,100,,1,96139000,0,NCM: 96139000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,38151200,Con metal precioso o sus compuestos como sustanciaactiva,1,preferencia,100,,3,38151210 38151220 38151290,0,NCM: 38151210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | En colmena cerámica o metálica para conversión catalítica de gases de escape de vehículos
+otorga,Argentina,2017,39173200,"Los demás, sin reforzar ni combinar con otras materias, sin accesorios",1,preferencia,100,,8,39173210 39173221 39173229 39173230 39173240 39173251 39173259 39173290,0,NCM: 39173210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De copolímeros de etileno Solamente cortado o conformados en las dimensionesfinales para utilización en vehículos o autopartes
+otorga,Argentina,2017,39173200,"Los demás, sin reforzar ni combinar con otras materias, sin accesorios",2,preferencia,100,,8,39173210 39173221 39173229 39173230 39173240 39173251 39173259 39173290,0,NCM: 39173229 39173230 39173290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,39173300,"Los demás, sin reforzar ni combinar con otras materias, con accesorios",1,preferencia,100,,1,39173300,0,NCM: 39173300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,39173900,Los demás,1,preferencia,100,,1,39173900,0,NCM: 39173900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,39174000,Accesorios,1,preferencia,100,,2,39174010 39174090,0,NCM: 39174090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto de los tipos utilizados enlíneas de sangre para hemodiálisis. Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,39199000,Las demás,1,preferencia,100,,3,39199010 39199020 39199090,0,NCM: 39199010 39199020 39199090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,39233000,"Bombonas (damajuanas), botellas, frascos yartículos similares",1,preferencia,100,,2,39233010 39233090,0,NCM: 39233000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,39235000,"Tapones, tapas, cápsulas y demás dispositivos decierre",1,preferencia,100,,1,39235000,0,NCM: 39235000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,39263000,"Guarniciones para muebles, carrocerías o similares",1,preferencia,100,,1,39263000,0,NCM: 39263000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,39269000,Las demás,1,preferencia,100,,9,39269010 39269021 39269022 39269030 39269040 39269050 39269061 39269069 39269090,0,NCM: 39269010 39269021 39269090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40069010,"Placas, hojas y tiras, con trabajos distintos del simple trabajo de superficie o cortadas en formadistinta de la cuadrada o rectangular",1,preferencia,100,,1,40069000,0,NCM: 40069000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40069020,Tubos,1,preferencia,100,,1,40069000,0,NCM: 40069000
+otorga,Argentina,2017,40069090,Los demás,1,preferencia,100,,1,40069000,0,NCM: 40069000
+otorga,Argentina,2017,40091100,Sin accesorios,1,preferencia,100,,1,40091100,0,NCM: 40091100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40091200,Con accesorios,1,preferencia,100,,2,40091210 40091290,0,NCM: 40091210 40091290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40092100,Sin accesorios,1,preferencia,100,,2,40092110 40092190,0,NCM: 40092110 40092190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40092200,Con accesorios,1,preferencia,100,,2,40092210 40092290,0,NCM: 40092210 40092290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40093100,Sin accesorios,1,preferencia,100,,1,40093100,0,NCM: 40093100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40093200,Con accesorios,1,preferencia,100,,2,40093210 40093290,0,NCM: 40093210 40093290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40094100,Sin accesorios,1,preferencia,100,,1,40094100,0,NCM: 40094100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40094200,Con accesorios,1,preferencia,100,,2,40094210 40094290,0,NCM: 40094210 40094290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,40103100,"Correas de transmisión sin fin, estriadas, de sección trapezoidal, de circunferencia exterior superior a 60 cm pero inferior o igual a 180 cm",1,preferencia,100,,1,40103100,0,NCM: 40103100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40103200,"Correas de transmisión sin fin, sin estriar, de sección trapezoidal, de circunferencia exterior superior a 60 cm pero inferior o igual a 180 cm",1,preferencia,100,,1,40103200,0,NCM: 40103200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40103300,"Correas de transmisión sin fin, estriadas, de sección trapezoidal, de circunferencia exterior superior a 180 cm pero inferior o igual a 240 cm",1,preferencia,100,,1,40103300,0,NCM: 40103300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40103400,"Correas de transmisión sin fin, sin estriar, de sección trapezoidal, de circunferencia exterior superior a 180 cm pero inferior o igual a 240 cm",1,preferencia,100,,1,40103400,0,NCM: 40103400 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40103500,"Correas de transmisión sin fin, con muescas (sincrónicas), de circunferencia exterior superiora 60 cm pero inferior o igual a 150 cm",1,preferencia,100,,1,40103500,0,NCM: 40103500 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40103600,"Correas de transmisión sin fin, con muescas (sincrónicas), de circunferencia exterior superiora 150 cm pero inferior o igual a 198 cm",1,preferencia,100,,1,40103600,0,NCM: 40103600 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40103900,Las demás,1,preferencia,100,,1,40103900,0,NCM: 40103900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40111000,De los tipos utilizados en automóviles de turismo (incluidos los del tipo familiar («break» o «station wagon») y los de carreras),1,preferencia,100,,1,40111000,0,NCM: 40111000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40112000,De los tipos utilizados en autobuses o camiones,1,preferencia,100,,2,40112010 40112090,0,NCM: 40112010 40112090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40117000,De los tipos utilizados en vehículos y máquinas agrícolas o forestales,1,preferencia,100,,2,40117010 40117090,0,NCM: 40117010 40117090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40118000,"De los tipos utilizados en vehículos y máquinas para la construcción, minería o mantenimiento industrial",1,preferencia,100,,3,40118010 40118020 40118090,0,"NCM: 40118090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, de los tipos utilizados en vehículos y máquinas para laconstrucciónminería o mantenimiento industrial"
+otorga,Argentina,2017,40129010,Protectores («flaps»),1,preferencia,100,,1,40129010,0,NCM: 40129010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40129090,Los demás,1,preferencia,100,,1,40129090,0,NCM: 40129090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40131000,"De los tipos utilizados en automóviles de turismo (incluidos los del tipo familiar («break» o «station wagon») y los de carreras), en autobuses o camiones",1,preferencia,100,,2,40131010 40131090,0,NCM: 40131010 40131090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40139000,Las demás,1,preferencia,100,,1,40139000,0,NCM: 40139000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,40161000,De caucho celular,1,preferencia,100,,2,40161010 40161090,0,"NCM: 40161010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Exclusivamente, partes de vehículos automóviles o tractores y de máquinas o aparatos, no domésticos, de los Capítulos 84, 85 ó 90"
+otorga,Argentina,2017,40169100,Revestimientos para el suelo y alfombras,1,preferencia,100,,1,40169100,0,NCM: 40169100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,40169300,Juntas o empaquetaduras,1,preferencia,100,,1,40169300,0,NCM: 40169300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,40169900,Las demás,1,preferencia,100,,2,40169910 40169990,0,"NCM: 40169990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Las demás, solamente de los tipos utilizados en vehículos automotores."
+otorga,Argentina,2017,42050010,Correas o bandas de transmisión,1,preferencia,100,,1,42050000,0,NCM: 42050000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,42050090,Las demás,1,preferencia,100,,1,42050000,0,NCM: 42050000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,45039010,"Juntas, discos, arandelas, manguitos y demásartículos de estanqueidad",1,preferencia,100,,1,45039000,0,NCM: 45039000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,45039090,Las demás,1,preferencia,100,,1,45039000,0,NCM: 45039000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,45049010,Tapones,1,preferencia,100,,1,45049000,0,NCM: 45049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,45049020,"Juntas, discos, arandelas, manguitos y demásartículos de estanqueidad",1,preferencia,100,,1,45049000,0,NCM: 45049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,45049090,Las demás,1,preferencia,100,,1,45049000,0,NCM: 45049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,48054000,Papel y cartón filtro,1,preferencia,100,,2,48054010 48054090,0,"NCM: 48054090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, papel o cartón filtro"
+otorga,Argentina,2017,48232000,Papel y cartón filtro,1,preferencia,100,,3,48232010 48232091 48232099,0,"NCM: 48232099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, papel o cartón filtro"
+otorga,Argentina,2017,48237010,Juntas,1,preferencia,100,,1,48237000,0,NCM: 48237000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,48237090,Los demás,1,preferencia,100,,1,48237000,0,NCM: 48237000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,48239010,Juntas,1,preferencia,100,,1,48239099,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,48239020,Cartones para mecanismos Jacquard y similares,1,preferencia,100,,1,48239010,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,48239030,"Patrones, modelos y plantillas",1,preferencia,100,,1,48239099,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,48239090,Los demás,1,preferencia,100,,3,48239020 48239091 48239099,0,NCM: 48239099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,49111090,Los demás,1,preferencia,100,,2,49111010 49111090,0,"NCM: 49111090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás, papeles y cartones alquitranadosembetunados o asfaltados"
+otorga,Argentina,2017,57042000,"De superficie superior a 0,3 m2 pero inferior o igual a 1 m²",1,preferencia,100,,1,57042000,0,NCM: 57042000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,57049000,Los demás,1,preferencia,100,,1,57049000,0,NCM: 57049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,59119090,Los demás,1,preferencia,100,,1,59119000,0,NCM: 59119000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,68129911,Amianto en fibras trabajado,1,preferencia,100,,1,68129920,0,NCM: 68129920 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,68129912,Mezclas a base de amianto o a base de amianto y decarbonato de magnesio,1,preferencia,100,,1,68129930,0,NCM: 68129930 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Mezclas a base de amianto o a base de amianto y carbonato de magnesio Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,68129920,Hilados,1,preferencia,100,,1,68129990,0,NCM: 68129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,68129930,"Cuerdas y cordones, incluso trenzados",1,preferencia,100,,1,68129990,0,NCM: 68129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,68129940,"Tejidos, incluso de punto",1,preferencia,100,,1,68129990,0,NCM: 68129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,68129990,Los demás,1,preferencia,100,,2,68129910 68129990,0,NCM: 6812991068129990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,68132000,Que contengan amianto (asbesto),1,preferencia,100,,1,68132000,0,NCM: 68132000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,68138100,Guarniciones para frenos,1,preferencia,100,,2,68138110 68138190,0,NCM: 68138110 68138190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,68138910,Guarniciones para embragues,1,preferencia,100,,2,68138910 68138990,1,NCM: 68138910 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,68138990,Las demás,1,preferencia,100,,1,68138990,0,NCM: 68138990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,68151000,"Manufacturas de grafito o de otros carbonos, para usos distintos de los eléctricos",1,preferencia,100,,1,68151900,0,NCM: 68151090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Exclusivamente para partes de inyección electrónica.
+otorga,Argentina,2017,69091990,Los demás,1,preferencia,100,,4,69091910 69091920 69091930 69091990,0,NCM: 69091990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto crisoles
+otorga,Argentina,2017,70071110,Curvo,1,preferencia,100,,1,70071100,0,NCM: 70071100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,70071190,Los demás,1,preferencia,100,,1,70071100,0,NCM: 70071100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,70072110,Curvo,1,preferencia,100,,1,70072100,0,NCM: 70072100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,70072190,Los demás,1,preferencia,100,,1,70072100,0,NCM: 70072100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,70091000,Espejos retrovisores para vehículos,1,preferencia,100,,1,70091000,0,NCM: 70091000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,70099100,Sin enmarcar,1,preferencia,100,,1,70099100,0,NCM: 70099100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,70140000,"Vidrio para señalización y elementos de óptica de vidrio (excepto los de la partida 70.15), sin trabajar ópticamente.",1,preferencia,100,,1,70140000,0,NCM: 70140000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73043100,Estirados o laminados en frío,1,preferencia,100,,2,73043110 73043190,0,NCM: 73043110 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Exclusivamente tubos sin revestir Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,73043900,Los demás,1,preferencia,100,,3,73043910 73043920 73043990,0,NCM: 73043910 73043920 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,73045100,Estirados o laminados en frío,1,preferencia,100,,3,73045111 73045119 73045190,0,NCM: 73045111 73045119 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,73045900,Los demás,1,preferencia,100,,2,73045910 73045990,0,NCM: 73045910 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Tubos con un diámetro exterior de 229 mmo inferiorSolamente cortado o conformados en las dimensiones finalespara utilización en vehículos o autopartes
+otorga,Argentina,2017,73049000,Los demás,1,preferencia,100,,3,73049011 73049019 73049090,0,NCM: 73049000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,73063000,"Los demás, soldados, de sección circular, dehierro o acero sin alear",1,preferencia,100,,2,73063010 73063090,0,NCM: 73063000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,73065000,"Los demás, soldados, de sección circular, de losdemás aceros aleados",1,preferencia,100,,1,73065000,0,NCM: 73065000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,73071100,De fundición no maleable,1,preferencia,100,,1,73071100,0,NCM: 73071100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,73071900,Los demás,1,preferencia,100,,3,73071910 73071920 73071990,0,NCM: 73071920 73071990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De fundición maleable Solamente cortado o conformados en las dimensiones finalespara utilización en vehículos o autopartes
+otorga,Argentina,2017,73072100,Bridas,1,preferencia,100,,1,73072100,0,NCM: 73072100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73072200,"Codos, curvas y manguitos, roscados",1,preferencia,100,,1,73072200,0,NCM: 73072200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73079100,Bridas,1,preferencia,100,,1,73079100,0,NCM: 73079100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73079200,"Codos, curvas y manguitos, roscados",1,preferencia,100,,1,73079200,0,NCM: 73079200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73079300,Accesorios para soldar a tope,1,preferencia,100,,1,73079300,0,NCM: 73079300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73079900,Los demás,1,preferencia,100,,1,73079900,0,NCM: 73079900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73110000,"Recipientes para gas comprimido o licuado, de fundición, hierro o acero.",1,preferencia,100,,1,73110000,0,NCM: 73110000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73121000,Cables,1,preferencia,100,,2,73121010 73121090,0,"NCM: 73121090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Cables, excepto de alambre de acero revestido con bronce o latón"
+otorga,Argentina,2017,73151100,Cadenas de rodillos,1,preferencia,100,,2,73151110 73151190,0,NCM: 73151100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73151210,Para transmisión,1,preferencia,100,,1,73151210,0,NCM: 73151210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73151290,Las demás,1,preferencia,100,,1,73151290,0,NCM: 73151290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73151900,Partes,1,preferencia,100,,1,73151900,0,NCM: 73151900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73152000,Cadenas antideslizantes,1,preferencia,100,,1,73152000,0,NCM: 73152000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73170000,"Puntas, clavos, chinchetas (chinches), grapas apuntadas, onduladas o biseladas, y artículos similares, de fundición, hierro o acero, inclusocon cabeza de otras materias, excepto de cabeza decobre.",1,preferencia,100,,7,73170010 73170020 73170030 73170090 90211020 90211099 90212900,1,"NCM: 73170020 73170090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Puntas,clavos,chinchetas (chinches) grapas yartículos similaresde fundiciónhierro o aceroincluso concabeza de otras materiasexcepto decabeza de cobre."
+otorga,Argentina,2017,73181300,"Escarpias y armellas, roscadas",1,preferencia,100,,1,73181300,0,NCM: 73181300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73181400,Tornillos taladradores,1,preferencia,100,,4,73181400 90211020 90211099 90212900,1,NCM: 73181400 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73181500,"Los demás tornillos y pernos, incluso con sus tuercas y arandelas",1,preferencia,100,,4,73181500 90211020 90211099 90212900,1,NCM: 73181500 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73181600,Tuercas,1,preferencia,100,,4,73181600 90211020 90211099 90212900,1,NCM: 73181600 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73181900,Los demás,1,preferencia,100,,4,73181900 90211020 90211099 90212900,1,NCM: 73181900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73182100,Arandelas de muelle (resorte) y las demás deseguridad,1,preferencia,100,,1,73182100,0,NCM: 73182100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73182200,Las demás arandelas,1,preferencia,100,,4,73182200 90211020 90211099 90212900,1,NCM: 73182200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73182300,Remaches,1,preferencia,100,,1,73182300,0,NCM: 73182300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73182400,"Pasadores, clavijas y chavetas",1,preferencia,100,,4,73182400 90211020 90211099 90212900,1,NCM: 73182400 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73182900,Los demás,1,preferencia,100,,4,73182900 90211020 90211099 90212900,1,NCM: 73182900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73201000,Ballestas y sus hojas,1,preferencia,100,,1,73201000,0,NCM: 73201000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73202000,Muelles (resortes) helicoidales,1,preferencia,100,,2,73202010 73202090,0,NCM: 73202010 73202090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73209000,Los demás,1,preferencia,100,,1,73209000,0,NCM: 73209000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73251000,De fundición no maleable,1,preferencia,100,,1,73251000,0,NCM: 73251000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73259900,Las demás,1,preferencia,100,,2,73259910 73259990,0,NCM: 73259910 73259990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73261900,Las demás,1,preferencia,100,,1,73261900,0,NCM: 73261900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73262000,Manufacturas de alambre de hierro o acero,1,preferencia,100,,1,73262000,0,NCM: 73262000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,73269000,Las demás,1,preferencia,100,,3,73269010 73269020 73269090,0,NCM: 73269010 73269090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74111000,De cobre refinado,1,preferencia,100,,2,74111010 74111090,0,NCM: 74111010 74111090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,74112100,A base de cobre-cinc (latón),1,preferencia,100,,2,74112110 74112190,0,NCM: 7411211074112190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,74112200,A base de cobre-níquel (cuproníquel) o de cobre-níquel-cinc (alpaca),1,preferencia,100,,2,74112210 74112290,0,NCM: 74112210 74112290 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,74112900,Los demás,1,preferencia,100,,2,74112910 74112990,0,NCM: 74112910 74112990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,74121000,De cobre refinado,1,preferencia,100,,1,74121000,0,NCM: 74121000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74122000,De aleaciones de cobre,1,preferencia,100,,1,74122000,0,NCM: 74122000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74152100,Arandelas (incluidas las arandelas de muelle(resorte)),1,preferencia,100,,1,74152100,0,NCM: 74152100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74152910,Remaches,1,preferencia,100,,1,74152900,0,NCM: 74152900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74152990,Los demás,1,preferencia,100,,1,74152900,0,NCM: 74152900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74153310,Tornillos para madera,1,preferencia,100,,1,74153300,0,NCM: 74153300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74153390,Los demás,1,preferencia,100,,1,74153300,0,NCM: 74153300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74153900,Los demás,1,preferencia,100,,1,74153900,0,NCM: 74153900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74199910,Muelles (resortes),1,preferencia,100,,1,74198030,0,NCM: 74199930 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,74199990,Las demás,1,preferencia,100,,2,74198040 74198090,0,NCM: 74199990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,76081000,De aluminio sin alear,1,preferencia,100,,1,76081000,0,NCM: 76081000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,76082000,De aleaciones de aluminio,1,preferencia,100,,2,76082010 76082090,0,NCM: 76082010 76082090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,76090000,"Accesorios de tubería (por ejemplo: empalmes(racores), codos, manguitos) de aluminio.",1,preferencia,100,,1,76090000,0,NCM: 76090000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,76130000,"Recipientes para gas comprimido o licuado, de aluminio.",1,preferencia,100,,1,76130000,0,NCM: 76130000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,76161000,"Puntas, clavos, grapas apuntadas, tornillos,pernos, tuercas, escarpias roscadas, remaches,pasadores, clavijas, chavetas, arandelas yartículos similares",1,preferencia,100,,1,76161000,0,NCM: 76161000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,76169900,Las demás,1,preferencia,100,,1,76169900,0,NCM: 76169900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83012000,Cerraduras de los tipos utilizados en vehículos automóviles,1,preferencia,100,,1,83012000,0,NCM: 83012000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83015000,"Cierres y monturas cierre, con cerraduraincorporada",1,preferencia,100,,1,83015000,0,NCM: 83015000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83016000,Partes,1,preferencia,100,,1,83016000,0,NCM: 83016000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83017000,Llaves presentadas aisladamente,1,preferencia,100,,1,83017000,0,NCM: 83017000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83021000,Bisagras de cualquier clase (incluidos los perniosy demás goznes),1,preferencia,100,,1,83021000,0,NCM: 83021000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83023000,"Las demás guarniciones, herrajes y artículossimilares, para vehículos automóviles",1,preferencia,100,,1,83023000,0,NCM: 83023000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83071000,De hierro o acero,1,preferencia,100,,2,83071010 83071090,0,NCM: 83071090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,83079000,De los demás metales comunes,1,preferencia,100,,1,83079000,0,NCM: 83079000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente cortado o conformados en lasdimensiones finales para utilización en vehículos o autopartes
+otorga,Argentina,2017,83081000,"Corchetes, ganchos y anillos para ojetes",1,preferencia,100,,1,83081000,0,NCM: 83081000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83082000,Remaches tubulares o con espiga hendida,1,preferencia,100,,1,83082000,0,NCM: 83082000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83099000,Los demás,1,preferencia,100,,1,83099000,0,NCM: 83099000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,83100000,"Placas indicadoras, placas rótulo, placas dedirecciones y placas similares, cifras, letras ysignos diversos, de metal común, excepto los de lapartida 94.05.",1,preferencia,100,,1,83100000,0,NCM: 83100000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84073300,De cilindrada superior a 250 cm3 pero inferior oigual a 1000 cm3,1,preferencia,100,,2,84073310 84073390,0,NCM: 84073390 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto monocilíndricos
+otorga,Argentina,2017,84073400,De cilindrada superior a 1.000 cm3,1,preferencia,100,,2,84073410 84073490,0,NCM: 84073490 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto monocilíndricos
+otorga,Argentina,2017,84079000,Los demás motores,1,preferencia,100,,1,84079000,0,NCM: 84079000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84082000,Motores de los tipos utilizados para la propulsiónde vehículos del Capítulo 87,1,preferencia,100,,4,84082010 84082020 84082030 84082090,0,NCM: 8408201084082020 8408203084082090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84089000,Los demás motores,1,preferencia,100,,2,84089010 84089090,0,NCM: 84089090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Los demás
+otorga,Argentina,2017,84099100,"Identificables como destinadas, exclusiva o principalmente, a los motores de émbolo (pistón)de encendido por chispa",1,preferencia,100,,12,84099111 84099112 84099113 84099114 84099115 84099116 84099117 84099118 84099120 84099130 84099140 84099190,0,NCM: 8409911184099112 8409911384099114 84099115 840991168409911784099118 8409912084099130 8409914084099190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84099900,Las demás,1,preferencia,100,,17,84099912 84099914 84099915 84099917 84099921 84099929 84099930 84099941 84099949 84099951 84099959 84099961 84099969 84099971 84099979 84099991 84099999,0,NCM: 84099912 84099914 84099915 8409991784099929 84099930 84099949 84099959 84099969 84099979 84099991 84099999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84122100,Con movimiento rectilíneo (cilindros),1,preferencia,100,,2,84122110 84122190,0,NCM: 84122110 84122190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84122900,Los demás,1,preferencia,100,,1,84122900,0,NCM: 84122900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84123100,Con movimiento rectilíneo (cilindros),1,preferencia,100,,2,84123110 84123190,0,NCM: 84123110 84123190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84129000,Partes,1,preferencia,100,,3,84129010 84129080 84129090,0,NCM: 84129080 84129090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84131900,Las demás,1,preferencia,100,,1,84131900,0,NCM: 84131900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84132000,"Bombas manuales, excepto las de las subpartidas 8413.11 u 8413.19",1,preferencia,100,,1,84132000,0,NCM: 84132000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84133000,"Bombas de carburante, aceite o refrigerante, para motores de encendido por chispa o compresión",1,preferencia,100,,4,84133010 84133020 84133030 84133090,0,NCM: 841330108413302084133030 84133090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84135000,Las demás bombas volumétricas alternativas,1,preferencia,100,,2,84135010 84135090,0,NCM: 84135090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84136000,Las demás bombas volumétricas rotativas,1,preferencia,100,,3,84136011 84136019 84136090,0,NCM: 84136011 84136019 84136090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84137000,Las demás bombas centrífugas,1,preferencia,100,,3,84137010 84137080 84137090,0,NCM: 8413701084137090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84138100,Bombas,1,preferencia,100,,1,84138100,0,NCM: 84138100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84139100,De bombas,1,preferencia,100,,2,84139110 84139190,0,"NCM: 84139190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto, varillas de bombeode los tipos utilizados para extracción de petróleo"
+otorga,Argentina,2017,84139200,De elevadores de líquidos,1,preferencia,100,,1,84139200,0,NCM: 84139200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84141000,Bombas de vacío,1,preferencia,100,,1,84141000,0,NCM: 84141000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84143000,Compresores de los tipos utilizados en los equiposfrigoríficos,1,preferencia,100,,4,84143011 84143019 84143091 84143099,0,NCM: 8414301184143091 84143099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84145900,Los demás,1,preferencia,100,,2,84145910 84145990,0,NCM: 84145990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84148000,Los demás,1,preferencia,100,,14,84147000 84148011 84148012 84148013 84148019 84148021 84148022 84148029 84148031 84148032 84148033 84148038 84148039 84148090,0,"NCM: 84148019 84148021 84148022 84148033 84148039 84148090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto,microventiladores con área de carcaza inferior a 90 cm2"
+otorga,Argentina,2017,84149000,Partes,1,preferencia,100,,8,84149010 84149020 84149031 84149032 84149033 84149034 84149039 84149040,0,NCM: 84149010 84149020 84149031 84149033 84149034 84149039 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84152000,De los tipos utilizados en vehículos automóvilespara sus ocupantes,1,preferencia,100,,2,84152010 84152090,0,NCM: 84152010 84152090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84158200,"Los demás, con equipo de enfriamiento",1,preferencia,100,,2,84158210 84158290,0,NCM: 84158210 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Con capacidad inferior o igual a 30.000 frigorías/h
+otorga,Argentina,2017,84159000,Partes,1,preferencia,100,,3,84159010 84159020 84159090,0,NCM: 84159090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84186900,Los demás,1,preferencia,100,,7,84186910 84186920 84186931 84186932 84186940 84186991 84186999,0,NCM: 84186940 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Grupos frigoríficos de compresión con capacidad inferior o igual a 30.000 frigorías/h
+otorga,Argentina,2017,84189900,Las demás,1,preferencia,100,,1,84189900,0,NCM: 84189900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84195000,Intercambiadores de calor,1,preferencia,100,,5,84195010 84195021 84195022 84195029 84195090,0,NCM: 84195090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84198990,Los demás,1,preferencia,100,,2,84198940 84198999,0,NCM: 84198940 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Evaporadores
+otorga,Argentina,2017,84212300,Para filtrar lubricantes o carburantes en los motores de encendido por chispa o compresión,1,preferencia,100,,1,84212300,0,NCM: 84212300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84212900,Los demás,1,preferencia,100,,5,84212911 84212919 84212920 84212930 84212990,0,NCM: 84212990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84213100,Filtros de entrada de aire para motores deencendido por chispa o compresión,1,preferencia,100,,1,84213100,0,NCM: 84213100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84213900,Los demás,1,preferencia,100,,5,84147000 84213200 84213910 84213930 84213990,0,NCM: 84213920 84213990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84219900,Las demás,1,preferencia,100,,12,84149010 84149020 84149031 84149032 84149033 84149034 84149039 84149040 84219910 84219920 84219991 84219999,7,NCM: 8421991084219999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84244900,Los demás,1,preferencia,100,,1,84244900,0,"NCM: 84244900 | LISTA 1, literali"
+otorga,Argentina,2017,84248990,Los demás,1,preferencia,100,,2,84248920 84248990,0,NCM: 84248990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84249000,Partes,1,preferencia,100,,2,84249010 84249090,0,NCM: 84249090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84254200,Los demás gatos hidráulicos,1,preferencia,100,,1,84254200,0,NCM: 84254200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84254900,Los demás,1,preferencia,100,,2,84254910 84254990,0,NCM: 84254910 84254990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84269100,Concebidos para montarlos sobre vehículos decarretera,1,preferencia,100,,1,84269100,0,NCM: 84269100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84291100,De orugas,1,preferencia,100,,2,84291110 84291190,0,"NCM: 84291190 | LISTA 1, literali"
+otorga,Argentina,2017,84291900,Las demás,1,preferencia,100,,2,84291910 84291990,0,"NCM: 84291990 | LISTA 1, literali"
+otorga,Argentina,2017,84292000,Niveladoras,1,preferencia,100,,2,84292010 84292090,0,"NCM: 84292090 | LISTA 1, literali"
+otorga,Argentina,2017,84293000,Traíllas («scrapers»),1,preferencia,100,,1,84293000,0,"NCM: 84293000 | LISTA 1, literali"
+otorga,Argentina,2017,84294000,Compactadoras y apisonadoras (aplanadoras),1,preferencia,100,,1,84294000,0,"NCM: 84294000 | LISTA 1, literali"
+otorga,Argentina,2017,84295100,Cargadoras y palas cargadoras de carga frontal,1,preferencia,100,,7,84295111 84295119 84295121 84295129 84295191 84295192 84295199,0,"NCM: 84295119 84295129 84295199 | LISTA 1, literali"
+otorga,Argentina,2017,84295200,Máquinas cuya superestructura pueda girar 360°,1,preferencia,100,,5,84295211 84295212 84295219 84295220 84295290,0,"NCM: 84295219 | LISTA 1, literali"
+otorga,Argentina,2017,84295900,Las demás,1,preferencia,100,,1,84295900,0,"NCM: 84295900 | LISTA 1, literali"
+otorga,Argentina,2017,84303100,Autopropulsadas,1,preferencia,100,,2,84303110 84303190,0,"NCM: 84303190 | LISTA 1, literali"
+otorga,Argentina,2017,84304100,Autopropulsadas,1,preferencia,100,,4,84304110 84304120 84304130 84304190,0,"NCM: 84304110 84304120 84304190 | LISTA 1, literali"
+otorga,Argentina,2017,84305000,"Las demás máquinas y aparatos, autopropulsados",1,preferencia,100,,1,84305000,0,"NCM: 84305000 | LISTA 1, literali"
+otorga,Argentina,2017,84306910,Traíllas («scrapers»),1,preferencia,100,,1,84306990,0,NCM: 84306919 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Equipamientos frontales para excavadoras cargadoras o palas cargadoras
+otorga,Argentina,2017,84306990,Los demás,1,preferencia,100,,3,84306911 84306919 84306990,0,NCM: 84306990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84312000,De máquinas o aparatos de la partida 84.27,1,preferencia,100,,3,84312011 84312019 84312090,0,NCM: 84312011 84312090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84314100,"Cangilones, cucharas, cucharas de almeja, palas y garras o pinzas",1,preferencia,100,,1,84314100,0,NCM: 84314100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84314200,Hojas de topadoras frontales (buldóceres) o detopadoras angulares («angledozers»),1,preferencia,100,,1,84314200,0,NCM: 84314200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84314900,Las demás,1,preferencia,100,,5,84314910 84314921 84314922 84314923 84314929,0,NCM: 84314921 84314922 84314923 84314929 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84335100,Cosechadoras-trilladoras,1,preferencia,100,,1,84335100,0,"NCM: 84335100 | LISTA 1, literal h"
+otorga,Argentina,2017,84335200,Las demás máquinas y aparatos de trillar,1,preferencia,100,,1,84335200,0,"NCM: 84335200 | LISTA 1, literal h"
+otorga,Argentina,2017,84335300,Máquinas de cosechar raíces o tubérculos,1,preferencia,100,,1,84335300,0,"NCM: 84335300 | LISTA 1, literal h"
+otorga,Argentina,2017,84335900,Los demás,1,preferencia,100,,3,84335911 84335919 84335990,0,"NCM: 84335911 84335990 | LISTA 1, literal h"
+otorga,Argentina,2017,84339000,Partes,1,preferencia,100,,2,84339010 84339090,0,NCM: 84339090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84714100,"Que incluyan en la misma envoltura, al menos, una unidad central de proceso y, aunque estén combinadas, una unidad de entrada y una de salida",1,preferencia,100,,1,84714100,0,"NCM: 84714190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto, de peso inferior a 750 gsintecladocon reconocimiento de escrituraentrada de datos y de comandos a través de una pantalla («display») de área inferior a 280 cm2"
+otorga,Argentina,2017,84733000,Partes y accesorios de máquinas de la partida 84.71,1,preferencia,100,,11,84733011 84733019 84733031 84733032 84733033 84733034 84733039 84733041 84733042 84733049 84733090,0,NCM: 84733042 84733049 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Placas (módulos) de memoria con una superficie inferior o igual a 50 cm2 Los demás
+otorga,Argentina,2017,84791000,"Máquinas y aparatos para obras públicas, la construcción o trabajos análogos",1,preferencia,100,,2,84791010 84791090,0,"NCM: 84791010 84791090 | LISTA 1, literali"
+otorga,Argentina,2017,84811000,Válvulas reductoras de presión,1,preferencia,100,,1,84811000,0,NCM: 84811000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84812000,Válvulas para transmisiones oleohidráulicas o neumáticas,1,preferencia,100,,3,84812011 84812019 84812090,0,NCM: 84812011 84812019 84812090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84813000,Válvulas de retención,1,preferencia,100,,1,84813000,0,NCM: 84813000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84814000,Válvulas de alivio o seguridad,1,preferencia,100,,1,84814000,0,NCM: 84814000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84818090,Los demás,1,preferencia,100,,14,84818011 84818019 84818021 84818029 84818031 84818039 84818091 84818092 84818093 84818094 84818095 84818096 84818097 84818099,0,NCM: 84818021 84818092 84818093 84818095 84818097 84818099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84819000,Partes,1,preferencia,100,,2,84819010 84819090,0,NCM: 84819090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84821000,Rodamientos de bolas,1,preferencia,100,,2,84821010 84821090,0,NCM: 84821010 84821090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84822000,"Rodamientos de rodillos cónicos, incluidos losensamblados de conos y rodillos cónicos",1,preferencia,100,,2,84822010 84822090,0,NCM: 84822010 84822090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84823000,Rodamientos de rodillos en forma de tonel,1,preferencia,100,,1,84823000,0,NCM: 84823000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84824000,Rodamientos de agujas,1,preferencia,100,,1,84824000,0,NCM: 84824000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84825000,Rodamientos de rodillos cilíndricos,1,preferencia,100,,2,84825010 84825090,0,NCM: 84825010 84825090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84828000,"Los demás, incluidos los rodamientos combinados",1,preferencia,100,,1,84828000,0,NCM: 84828000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84829100,"Bolas, rodillos y agujas",1,preferencia,100,,5,84829111 84829119 84829120 84829130 84829190,0,NCM: 84829119 84829120 84829130 84829190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84829900,Las demás,1,preferencia,100,,2,84829910 84829990,0,NCM: 84829910 84829990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84831000,Árboles de transmisión (incluidos los de levas ylos cigüeñales) y manivelas,1,preferencia,100,,7,84831011 84831019 84831020 84831030 84831040 84831050 84831090,0,NCM: 84831019 84831020 84831030 8483104084831090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84832000,Cajas de cojinetes con rodamientos incorporados,1,preferencia,100,,1,84832000,0,NCM: 84832000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84833000,Cajas de cojinetes sin rodamientos incorporados;cojinetes,1,preferencia,100,,4,84833010 84833021 84833029 84833090,0,NCM: 84833010 84833029 84833090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84834000,"Engranajes y ruedas de fricción, excepto lasruedas dentadas y demás órganos elementales detransmisión presentados aisladamente; husillosfileteados de bolas o rodillos; reductores, multiplicadores y variadores de velocidad,incluidos los convertidores de par",1,preferencia,100,,2,84834010 84834090,0,NCM: 84834010 84834090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84835000,"Volantes y poleas, incluidos los motones",1,preferencia,100,,2,84835010 84835090,0,NCM: 84835010 84835090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84836000,"Embragues y órganos de acoplamiento, incluidas lasjuntas de articulación",1,preferencia,100,,3,84836011 84836019 84836090,0,NCM: 8483601184836019 84836090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84839000,Ruedas dentadas y demás órganos elementales detransmisión presentados aisladamente; partes,1,preferencia,100,,1,84839000,0,NCM: 84839000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84841000,Juntas metaloplásticas,1,preferencia,100,,1,84841000,0,NCM: 84841000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84842000,Juntas mecánicas de estanqueidad,1,preferencia,100,,1,84842000,0,NCM: 84842000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84849000,Los demás,1,preferencia,100,,6,84849000 84851000 84852000 84853000 84858000 84859000,5,NCM: 84849000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,84879000,Las demás,1,preferencia,100,,1,84879000,0,NCM: 84879000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85011000,"Motores de potencia inferior o igual a 37,5 W",1,preferencia,100,,5,85011011 85011019 85011021 85011029 85011030,0,NCM: 85011019 85011021 85011029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85012000,"Motores universales de potencia superior a 37,5 W",1,preferencia,100,,1,85012000,0,NCM: 85012000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85013100,De potencia inferior o igual a 750 W,1,preferencia,100,,5,85013110 85013120 85017100 85017210 85017290,1,NCM: 85013110 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Motores
+otorga,Argentina,2017,85013200,De potencia superior a 750 W pero inferior o iguala 75 kW,1,preferencia,100,,4,85013210 85013220 85017210 85017290,1,NCM: 85013210 85013220 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Motores y generadores
+otorga,Argentina,2017,85014000,"Los demás motores de corriente alterna, monofásicos",1,preferencia,100,,4,85014011 85014019 85014021 85014029,0,NCM: 85014021 85014029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85044000,Convertidores estáticos,1,preferencia,100,,9,85044010 85044021 85044022 85044029 85044030 85044040 85044050 85044060 85044090,0,NCM: 85044090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85051100,De metal,1,preferencia,100,,1,85051100,0,NCM: 85051100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85051900,Los demás,1,preferencia,100,,2,85051910 85051990,0,NCM: 85051910 85051990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85052000,"Acoplamientos, embragues, variadores de velocidad y frenos, electromagnéticos",1,preferencia,100,,2,85052010 85052090,0,NCM: 85052090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85059010,Electroimanes,1,preferencia,100,,3,85059011 85059019 85059090,0,NCM: 85059090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85059090,Los demás,1,preferencia,100,,2,85059080 85059090,0,NCM: 85059080 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85071000,"De plomo, de los tipos utilizados para arranque demotores de émbolo (pistón)",1,preferencia,100,,2,85071010 85071090,0,NCM: 85071090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85072000,Los demás acumuladores de plomo,1,preferencia,100,,2,85072010 85072090,0,"NCM: 85072010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Acumuladores de plomo, de peso inferior o igual a 1.000 kg"
+otorga,Argentina,2017,85073000,De níquel-cadmio,1,preferencia,100,,3,85073011 85073019 85073090,0,NCM: 85073019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De níquel-cadmio
+otorga,Argentina,2017,85074000,De níquel-hierro,1,preferencia,100,,1,85078000,0,NCM: 85074000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85075000,De níquel-hidruro metálico,1,preferencia,100,,3,85075010 85075020 85075090,0,NCM: 85075000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85076000,De iones de litio,1,preferencia,100,,1,85076000,0,NCM: 85076000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85078000,Los demás acumuladores,1,preferencia,100,,1,85078000,0,NCM: 85078000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85079000,Partes,1,preferencia,100,,3,85079010 85079020 85079090,0,NCM: 85079010 85079020 85079090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85111000,Bujías de encendido,1,preferencia,100,,1,85111000,0,NCM: 85111000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85112000,Magnetos; dinamomagnetos; volantes magnéticos,1,preferencia,100,,2,85112010 85112090,0,NCM: 85112010 85112090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85113000,Distribuidores; bobinas de encendido,1,preferencia,100,,2,85113010 85113020,0,NCM: 85113010 85113020 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85114000,"Motores de arranque, aunque funcionen también comogeneradores",1,preferencia,100,,1,85114000,0,NCM: 85114000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85115000,Los demás generadores,1,preferencia,100,,2,85115010 85115090,0,NCM: 85115010 85115090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85118000,Los demás aparatos y dispositivos,1,preferencia,100,,4,85118010 85118020 85118030 85118090,0,NCM: 85118010 85118020 85118030 85118090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85119000,Partes,1,preferencia,100,,1,85119000,0,NCM: 85119000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85122000,Los demás aparatos de alumbrado o señalizaciónvisual,1,preferencia,100,,6,85122011 85122019 85122021 85122022 85122023 85122029,0,NCM: 85122011 85122019 85122021 85122022 85122023 85122029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85123000,Aparatos de señalización acústica,1,preferencia,100,,1,85123000,0,NCM: 85123000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85124000,Limpiaparabrisas y eliminadores de escarcha o vaho,1,preferencia,100,,2,85124010 85124020,0,NCM: 85124010 85124020 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85129000,Partes,1,preferencia,100,,1,85129000,0,NCM: 85129000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Traductores (conversores) de protocolos para interconexión de redes («gateway»)
+otorga,Argentina,2017,85176290,Los demás,1,preferencia,100,,24,85176214 85176215 85176221 85176229 85176234 85176239 85176251 85176252 85176253 85176254 85176256 85176259 85176262 85176264 85176265 85176272 85176273 85176277 85176278 85176279 85176291 85176294 85176296 85176299,2,NCM: 85176294 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85177000,Partes,1,preferencia,100,,4,85177110 85177120 85177190 85177900,0,NCM: 85177010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Circuitos impresos con componenteseléctricos o electrónicos montados
+otorga,Argentina,2017,85182900,Los demás,1,preferencia,100,,2,85182910 85182990,0,NCM: 85182990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,85189000,Partes,1,preferencia,100,,2,85189010 85189090,0,NCM: 85189010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De altavoces
+otorga,Argentina,2017,85198121,Reproductores,1,preferencia,100,,1,85198110,0,"NCM: 85198110 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Con sistema de lectura óptica por láser (lectores de discos compactos), solamente de los tipos utilizados envehículos automotores."
+otorga,Argentina,2017,85235910,Tarjetas y etiquetas de activación por proximidad,1,preferencia,100,,1,85235900,0,NCM: 85235910 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85272100,Combinados con grabador o reproductor de sonido,1,preferencia,100,,1,85272100,0,NCM: 85272100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85272900,Los demás,1,preferencia,100,,1,85272900,0,NCM: 85272900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85291000,Antenas y reflectores de antena de cualquier tipo;partes apropiadas para su utilización con dichosartículos,1,preferencia,100,,2,85291020 85291090,0,NCM: 85291019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85299000,Las demás,1,preferencia,100,,8,85299011 85299012 85299019 85299020 85299030 85299040 85299050 85299090,0,NCM: 85299090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85308000,Los demás aparatos,1,preferencia,100,,2,85308010 85308090,0,NCM: 85308090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85311000,Avisadores eléctricos de protección contra robo o incendio y aparatos similares,1,preferencia,100,,2,85311010 85311090,0,NCM: 85311090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85319000,Partes,1,preferencia,100,,1,85319000,0,NCM: 85319000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85322100,De tantalio,1,preferencia,100,,4,85322111 85322119 85322120 85322190,0,NCM: 85322119 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85322200,Electrolíticos de aluminio,1,preferencia,100,,1,85322200,0,NCM: 85322200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85322300,Con dieléctrico de cerámica de una sola capa,1,preferencia,100,,2,85322310 85322390,0,NCM: 85322390 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85322400,"Con dieléctrico de cerámica, multicapas",1,preferencia,100,,3,85322410 85322420 85322490,1,NCM: 85322410 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Aptos para montaje en superficie (SMD - «Surface Mounted Device»)
+otorga,Argentina,2017,85322500,Con dieléctrico de papel o plástico,1,preferencia,100,,2,85322510 85322590,0,NCM: 85322510 85322590 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85322900,Los demás,1,preferencia,100,,2,85322910 85322990,0,NCM: 85322990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85323000,Condensadores variables o ajustables,1,preferencia,100,,2,85323010 85323090,0,NCM: 85323090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85331000,"Resistencias fijas de carbono, aglomeradas o de capa",1,preferencia,100,,1,85331000,0,NCM: 85331000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85332100,De potencia inferior o igual a 20 W,1,preferencia,100,,3,85332110 85332120 85332190,0,NCM: 85332110 85332120 85332190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85332900,Las demás,1,preferencia,100,,1,85332900,0,NCM: 85332900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85333100,De potencia inferior o igual a 20 W,1,preferencia,100,,2,85333110 85333190,0,NCM: 85333110 85333190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85333900,Las demás,1,preferencia,100,,2,85333910 85333990,0,NCM: 85333990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Excepto potenciómetros
+otorga,Argentina,2017,85334000,Las demás resistencias variables (incluidos reóstatos y potenciómetros),1,preferencia,100,,7,85334011 85334012 85334013 85334019 85334091 85334092 85334099,0,NCM: 85334019 85334092 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85340000,Circuitos impresos,1,preferencia,100,,12,85340011 85340012 85340013 85340019 85340020 85340031 85340032 85340033 85340039 85340040 85340051 85340059,0,NCM: 85340011 85340012 85340013 8534001985340020 85340031 85340032 85340033 85340039 85340040 85340051 85340059 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85353000,Seccionadores e interruptores,1,preferencia,100,,8,85353013 85353017 85353018 85353019 85353023 85353027 85353028 85353029,0,NCM: 85353019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85361000,Fusibles y cortacircuitos de fusible,1,preferencia,100,,1,85361000,0,NCM: 85361000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85362000,Disyuntores,1,preferencia,100,,1,85362000,0,NCM: 85362000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85364100,Para una tensión inferior o igual a 60 V,1,preferencia,100,,1,85364100,0,NCM: 85364100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85365000,"Los demás interruptores, seccionadores yconmutadores",1,preferencia,100,,4,85365010 85365020 85365030 85365090,0,NCM: 85365090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85366100,Portalámparas,1,preferencia,100,,1,85366100,0,NCM: 85366100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85369000,Los demás aparatos,1,preferencia,100,,7,85369010 85369020 85369030 85369040 85369050 85369060 85369090,0,NCM: 85369010 85369030 85369040 85369090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85371000,Para una tensión inferior o igual a 1.000 V,1,preferencia,100,,5,85371011 85371019 85371020 85371030 85371090,0,NCM: 85371020 85371090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85381000,"Cuadros, paneles, consolas, armarios y demássoportes de la partida 85.37, sin sus aparatos",1,preferencia,100,,1,85381000,0,NCM: 85381000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85389000,Las demás,1,preferencia,100,,3,85389010 85389020 85389090,0,NCM: 85389090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85391000,Faros o unidades «sellados»,1,preferencia,100,,2,85391010 85391090,0,NCM: 85391010 85391090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85392100,"Halógenos, de volframio (tungsteno)",1,preferencia,100,,2,85392110 85392190,0,NCM: 8539211085392190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85392900,Los demás,1,preferencia,100,,2,85392910 85392990,0,NCM: 85392910 85392990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85393990,Los demás,1,preferencia,100,,5,85393911 85393912 85393913 85393919 85393990,0,NCM: 85393900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85399000,Partes,1,preferencia,100,,4,85395100 85399010 85399020 85399090,0,NCM: 85399090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85414000,"Dispositivos semiconductores fotosensibles, incluidas las células fotovoltaicas, aunque estén ensambladas en módulos o paneles; diodos emisores de luz (LED)",1,preferencia,100,,11,85414111 85414112 85414121 85414122 85414123 85414124 85414210 85414220 85414290 85414300 85414900,0,NCM: 85414022 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85423100,"Procesadores y controladores, incluso combinadoscon memorias, convertidores, circuitos lógicos, amplificadores, relojes y circuitos desincronización, u otros circuitos",1,preferencia,100,,3,85423110 85423120 85423190,0,NCM: 85423190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85423200,Memorias,1,preferencia,100,,5,85423210 85423221 85423229 85423291 85423299,0,NCM: 85423229 85423299 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85423300,Amplificadores,1,preferencia,100,,4,85423311 85423319 85423320 85423390,0,NCM: 85423319 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85423900,Los demás,1,preferencia,100,,7,85423911 85423919 85423920 85423931 85423939 85423991 85423999,0,NCM: 85423919 85423920 85423939 85423999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85432000,Generadores de señales,1,preferencia,100,,1,85432000,0,NCM: 85432000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85437090,Los demás,1,preferencia,100,,15,85395100 85434000 85437013 85437019 85437020 85437031 85437032 85437033 85437034 85437035 85437036 85437039 85437040 85437050 85437099,0,NCM: 85437099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85442000,"Cables y demás conductores eléctricos, coaxiales",1,preferencia,100,,1,85442000,0,NCM: 85442000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85443010,Con piezas de conexión,1,preferencia,100,,1,85443000,0,NCM: 85443000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85443090,Los demás,1,preferencia,100,,1,85443000,0,NCM: 85443000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444212,"Los demás, de cobre",1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444219,Los demás,1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444291,De cobre,1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444299,Los demás,1,preferencia,100,,1,85444200,0,NCM: 85444200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444912,"Los demás, de cobre",1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444919,Los demás,1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444991,De cobre,1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85444999,Los demás,1,preferencia,100,,1,85444900,0,NCM: 85444900 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85452000,Escobillas,1,preferencia,100,,1,85452000,0,NCM: 85452000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85462000,De cerámica,1,preferencia,100,,1,85462000,0,NCM: 85462000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85469000,Los demás,1,preferencia,100,,1,85469000,0,NCM: 85469000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85471000,Piezas aislantes de cerámica,1,preferencia,100,,1,85471000,0,NCM: 85471000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85472000,Piezas aislantes de plástico,1,preferencia,100,,2,85472010 85472090,0,NCM: 85472090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,85479000,Los demás,1,preferencia,100,,1,85479000,0,NCM: 85479000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87011000,Tractores de un solo eje,1,preferencia,100,,1,87011000,0,"NCM: 87011000 | LISTA 1, literal h"
+otorga,Argentina,2017,87012000,Tractores de carretera para semirremolques,1,preferencia,100,,5,87012100 87012200 87012300 87012400 87012900,0,"NCM: 87012000 | LISTA 1, literal d"
+otorga,Argentina,2017,87013000,Tractores de orugas,1,preferencia,100,,1,87013000,0,"NCM: 87013000 | LISTA 1, literales h ei"
+otorga,Argentina,2017,87019100,Inferior o igual a 18 kW,1,preferencia,100,,1,87019100,0,"NCM: 87019100 | LISTA 1, literal h"
+otorga,Argentina,2017,87019200,Superior a 18 kW pero inferior o igual a 37 kW,1,preferencia,100,,1,87019200,0,"NCM: 87019200 | LISTA 1, literal h"
+otorga,Argentina,2017,87019300,Superior a 37 kW pero inferior o igual a 75 kW,1,preferencia,100,,1,87019300,0,"NCM: 87019300 | LISTA 1, literal h"
+otorga,Argentina,2017,87019400,Superior a 75 kW pero inferior o igual a 130 kW,1,preferencia,100,,2,87019410 87019490,0,"NCM: 87019490 | LISTA 1, literal h"
+otorga,Argentina,2017,87019500,Superior a 130 kW,1,preferencia,100,,2,87019510 87019590,0,"NCM: 87019590 | LISTA 1, literal h"
+otorga,Argentina,2017,87021000,"Únicamente con motor de émbolo (pistón), de encendido por compresión (diésel o semi-diésel)",1,preferencia,100,,1,87021000,0,"NCM: 87021000 | LISTA 1, literal a y b"
+otorga,Argentina,2017,87022000,"Equipados para la propulsión con motor de émbolo(pistón), de encendido por compresión (diésel o semi-diésel) y con motor eléctrico",1,preferencia,100,,1,87022000,0,"NCM: 87022000 | LISTA 1, literal a y b"
+otorga,Argentina,2017,87023000,"Equipados para la propulsión con motor de émbolo(pistón) alternativo, de encendido por chispa y con motor eléctrico",1,preferencia,100,,1,87023000,0,"NCM: 87023000 | LISTA 1, literalb"
+otorga,Argentina,2017,87024000,Únicamente propulsados con motor eléctrico,1,preferencia,100,,2,87024010 87024090,0,"NCM: 87024090 | LISTA 1, literal b"
+otorga,Argentina,2017,87029000,Los demás,1,preferencia,100,,1,87029000,0,"NCM: 87029000 | LISTA 1, literal b"
+otorga,Argentina,2017,87032100,De cilindrada inferior o igual a 1.000 cm3,1,preferencia,100,,1,87032100,0,"NCM: 87032100 | LISTA 1, literal a"
+otorga,Argentina,2017,87032200,De cilindrada superior a 1.000 cm3 pero inferior oigual a 1.500 cm3,1,preferencia,100,,2,87032210 87032290,0,"NCM: 87032210 87032290 | LISTA 1, literal a"
+otorga,Argentina,2017,87032300,De cilindrada superior a 1.500 cm3 pero inferior oigual a 3.000 cm3,1,preferencia,100,,2,87032310 87032390,0,"NCM: 87032310 87032390 | LISTA 1, literal a"
+otorga,Argentina,2017,87032400,De cilindrada superior a 3.000 cm3,1,preferencia,100,,2,87032410 87032490,0,"NCM: 87032410 87032490 | LISTA 1, literal a"
+otorga,Argentina,2017,87033100,De cilindrada inferior o igual a 1.500 cm3,1,preferencia,100,,2,87033110 87033190,0,"NCM: 87033110 87033190 | LISTA 1, literal a"
+otorga,Argentina,2017,87033200,De cilindrada superior a 1.500 cm3 pero inferior oigual a 2.500 cm3,1,preferencia,100,,2,87033210 87033290,0,"NCM: 87033210 87033290 | LISTA 1, literal a"
+otorga,Argentina,2017,87033300,De cilindrada superior a 2.500 cm3,1,preferencia,100,,2,87033310 87033390,0,"NCM: 87033310 | LISTA 1, literal a | Con capacidad para el transporte de personas sentadas inferior o igual a 6, incluido el conductor"
+otorga,Argentina,2017,87033300,De cilindrada superior a 2.500 cm3,2,preferencia,100,,2,87033310 87033390,0,"25,00 - Vigente hasta el 31/12/2019 | 50,00 - Vigente hasta el 31/12/2020 | 75,00 - Vigente hasta el 31/12/2021 | 100,00 - Vigente a partir del 01/01/2022 | NCM: 87033390 | LISTA 1, literal a | Excepto con capacidad para el transportede personas sentadas inferior o igual a 6, incluido el conductor"
+otorga,Argentina,2017,87034000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón) alternativo, deencendido por chispa y con motor eléctrico, excepto los que se puedan cargar mediante conexióna una fuente externa de alimentación eléctrica",1,preferencia,100,,1,87034000,0,"NCM: 87034000 | LISTA 1, literal a"
+otorga,Argentina,2017,87035000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón), de encendido porcompresión (diésel o semi-diésel) y con motor eléctrico, excepto los que se puedan cargar mediante conexión a una fuente externa de alimentación eléctrica",1,preferencia,100,,1,87035000,0,"NCM: 87035000 | LISTA 1, literal a"
+otorga,Argentina,2017,87036000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón) alternativo, deencendido por chispa y con motor eléctrico, que sepuedan cargar mediante conexión a una fuenteexterna de alimentación eléctrica",1,preferencia,100,,1,87036000,0,"NCM: 87036000 | LISTA 1, literal a"
+otorga,Argentina,2017,87037000,"Los demás vehículos, equipados para la propulsión con motor de émbolo (pistón), de encendido porcompresión (diésel o semi-diésel) y con motor eléctrico, que se puedan cargar mediante conexión a una fuente externa de alimentación eléctrica",1,preferencia,100,,1,87037000,0,"NCM: 87037000 | LISTA 1, literal a"
+otorga,Argentina,2017,87038000,"Los demás vehículos, propulsados únicamente con motor eléctrico",1,preferencia,100,,1,87038000,0,"NCM: 87038000 | LISTA 1, literal a"
+otorga,Argentina,2017,87039000,Los demás,1,preferencia,100,,1,87039000,0,"NCM: 87039000 | LISTA 1, literal a"
+otorga,Argentina,2017,87041000,Volquetes automotores concebidos para utilizarlos fuera de la red de carreteras,1,preferencia,100,,2,87041010 87041090,0,"NCM: 87041090 | LISTA 1, literal i"
+otorga,Argentina,2017,87042100,De peso total con carga máxima inferior o igual a 5 t,1,preferencia,100,,5,87042110 87042120 87042130 87042190 87044100,0,"NCM: 87042110 87042120 87042130 87042190 | LISTA 1, literal e"
+otorga,Argentina,2017,87042200,De peso total con carga máxima superior a 5 t peroinferior o igual a 20 t,1,preferencia,100,,5,87042210 87042220 87042230 87042290 87044200,0,"NCM: 87042210 87042220 87042230 87042290 | LISTA 1, literal e"
+otorga,Argentina,2017,87042300,De peso total con carga máxima superior a 20 t,1,preferencia,100,,6,87042310 87042320 87042330 87042340 87042390 87044300,0,"NCM: 87042310 87042320 87042330 8704234087042390 | LISTA 1, literal e"
+otorga,Argentina,2017,87043100,De peso total con carga máxima inferior o igual a 5 t,1,preferencia,100,,5,87043110 87043120 87043130 87043190 87045100,0,"NCM: 87043110 87043120 87043130 87043190 | LISTA 1, literal c"
+otorga,Argentina,2017,87043200,De peso total con carga máxima superior a 5 t,1,preferencia,100,,5,87043210 87043220 87043230 87043290 87045200,0,"NCM: 87043210 87043220 87043230 87043290 | LISTA 1, literal e"
+otorga,Argentina,2017,87049000,Los demás,1,preferencia,100,,7,87044100 87044200 87044300 87045100 87045200 87046000 87049000,0,"NCM: 87049000 | LISTA 1, literal c"
+otorga,Argentina,2017,87051000,Camiones grúa,1,preferencia,100,,3,87051020 87051030 87051090,0,"NCM: 87051090 | LISTA 1, literal c"
+otorga,Argentina,2017,87052000,Camiones automóviles para sondeo o perforación,1,preferencia,100,,1,87052000,0,"NCM: 87052000 | LISTA 1, literal c"
+otorga,Argentina,2017,87053000,Camiones de bomberos,1,preferencia,100,,1,87053000,0,"NCM: 87053000 | LISTA 1, literal c"
+otorga,Argentina,2017,87054000,Camiones hormigonera,1,preferencia,100,,1,87054000,0,"NCM: 87054000 | LISTA 1, literal c"
+otorga,Argentina,2017,87059000,Los demás,1,preferencia,100,,2,87059010 87059090,0,"NCM: 87059090 | LISTA 1, literal c"
+otorga,Argentina,2017,87060000,"Chasis de vehículos automóviles de las partidas 87.01 a 87.05, equipados con su motor.",1,preferencia,100,,3,87060010 87060020 87060090,0,"NCM: 87060020 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De los vehículos de las subpartidas 8701.10, 8701.30, 8701.91 a 8701.95 u 8704,1"
+otorga,Argentina,2017,87060000,"Chasis de vehículos automóviles de las partidas 87.01 a 87.05, equipados con su motor.",2,preferencia,100,,3,87060010 87060020 87060090,0,"NCM: 87060010 87060090 | LISTA 1, literal e"
+otorga,Argentina,2017,87071000,De vehículos de la partida 87.03,1,preferencia,100,,1,87071000,0,"NCM: 87071000 | LISTA 1, literal g"
+otorga,Argentina,2017,87079000,Las demás,1,preferencia,100,,2,87079010 87079090,0,"NCM: 87079010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De los vehículos de las subpartidas 8701.10, 8701.30, 8701.91 a 8701.95 u 8704,1"
+otorga,Argentina,2017,87079000,Las demás,2,preferencia,100,,2,87079010 87079090,0,"NCM: 87079090 | LISTA 1, literal g"
+otorga,Argentina,2017,87081000,"Parachoques (paragolpes, defensas) y sus partes",1,preferencia,100,,1,87081000,0,NCM: 87081000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87082100,Cinturones de seguridad,1,preferencia,100,,1,87082100,0,NCM: 87082100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87082900,Los demás,1,preferencia,100,,12,87082200 87082911 87082912 87082913 87082914 87082919 87082991 87082992 87082993 87082994 87082995 87082999,0,NCM: 8708291187082912 8708291387082914 87082919 87082991 87082992 87082993 87082994 87082999 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87083010,Guarniciones de frenos montadas,1,preferencia,100,,1,87083011,0,NCM: 87083011 87083019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87083090,Los demás,1,preferencia,100,,2,87083019 87083090,1,NCM: 87083090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87084010,Cajas de cambio,1,preferencia,100,,3,87084011 87084019 87084080,0,NCM: 87084011 87084019 87084080 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87084020,Partes,1,preferencia,100,,1,87084090,0,NCM: 87084090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87085010,"Ejes con diferencial, incluso provistos con otros órganos de trasmisión",1,preferencia,100,,3,87085011 87085019 87085080,0,NCM: 87085019 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87085020,Ejes portadores,1,preferencia,100,,3,87085011 87085012 87085080,1,NCM: 87085012 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87085031,"De ejes con diferencial, incluso provistos conotros órganos de trasmisión",1,preferencia,100,,1,87085099,0,NCM: 87085019 87085099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87085032,De ejes portadores,1,preferencia,100,,2,87085091 87085099,0,NCM: 87085080 87085091 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87087000,"Ruedas, sus partes y accesorios",1,preferencia,100,,2,87087010 87087090,0,NCM: 87087010 87087090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87088010,Amortiguadores,1,preferencia,100,,1,87088000,0,NCM: 87088000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87088090,Los demás,1,preferencia,100,,1,87088000,0,NCM: 87088000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089100,Radiadores y sus partes,1,preferencia,100,,1,87089100,0,NCM: 87089100 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089200,Silenciadores y tubos (caños) de escape; suspartes,1,preferencia,100,,1,87089200,0,NCM: 87089200 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089300,Embragues y sus partes,1,preferencia,100,,1,87089300,0,NCM: 87089300 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089410,"Volantes, columnas y cajas de dirección",1,preferencia,100,,6,87089411 87089412 87089413 87089481 87089482 87089483,0,NCM: 87089411 87089412 87089413 87089481 87089482 87089483 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089510,Bolsas inflables de seguridad con sistema deinflado («airbag»),1,preferencia,100,,1,87089510,0,NCM: 87089510 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089521,Bolsas inflables para «airbag»,1,preferencia,100,,1,87089521,0,NCM: 87089521 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089522,Sistema de inflado,1,preferencia,100,,1,87089522,0,NCM: 87089522 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089529,Las demás,1,preferencia,100,,1,87089529,0,NCM: 87089529 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87089900,Los demás,1,preferencia,100,,2,87089910 87089990,0,NCM: 87089910 87089990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,87162000,"Remolques y semirremolques, autocargadores oautodescargadores, para uso agrícola",1,preferencia,100,,1,87162000,0,"NCM: 87162000 | LISTA 1, literal f"
+otorga,Argentina,2017,87163100,Cisternas,1,preferencia,100,,1,87163100,0,"NCM: 87163100 | LISTA 1, literal f"
+otorga,Argentina,2017,87163900,Los demás,1,preferencia,100,,1,87163900,0,"NCM: 87163900 | LISTA 1, literal f"
+otorga,Argentina,2017,87164000,Los demás remolques y semirremolques,1,preferencia,100,,1,87164000,0,"NCM: 87164000 | LISTA 1, literal f"
+otorga,Argentina,2017,87168000,Los demás vehículos,1,preferencia,100,,1,87168000,0,"NCM: 87168000 | LISTA 1, literal f | Excepto los de tracción humana o animal"
+otorga,Argentina,2017,87169000,Partes,1,preferencia,100,,2,87169010 87169090,0,NCM: 8716901087169090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Sin tren rodante.
+otorga,Argentina,2017,90251100,"De líquido, con lectura directa",1,preferencia,100,,4,90251111 90251119 90251191 90251199,0,NCM: 90251190 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90251900,Los demás,1,preferencia,100,,2,90251910 90251990,0,NCM: 90251990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90259000,Partes y accesorios,1,preferencia,100,,2,90259010 90259090,0,NCM: 9025901090259090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90261000,Para medida o control del caudal o nivel de líquidos,1,preferencia,100,,4,90261011 90261019 90261021 90261029,0,NCM: 90261011 90261019 90261029 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90262000,Para medida o control de presión,1,preferencia,100,,2,90262010 90262090,0,NCM: 90262010 90262090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90268000,Los demás instrumentos y aparatos,1,preferencia,100,,1,90268000,0,NCM: 90268000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90269000,Partes y accesorios,1,preferencia,100,,3,90269010 90269020 90269090,0,NCM: 90269010 90269020 90269090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90271000,Analizadores de gases o humos,1,preferencia,100,,1,90271000,0,NCM: 90271000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90279000,Micrótomos; partes y accesorios,1,preferencia,100,,4,90279010 90279091 90279093 90279099,0,NCM: 90279099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90282000,Contadores de líquido,1,preferencia,100,,2,90282010 90282020,0,NCM: 90282010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De peso inferior o igual a 50 kg
+otorga,Argentina,2017,90291000,"Cuentarrevoluciones, contadores de producción,taxímetros, cuentakilómetros, podómetros ycontadores similares",1,preferencia,100,,2,90291010 90291090,0,NCM: 9029101090291090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90292000,Velocímetros y tacómetros; estroboscopios,1,preferencia,100,,2,90292010 90292020,0,NCM: 90292010 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Velocímetros y tacómetros
+otorga,Argentina,2017,90299000,Partes y accesorios,1,preferencia,100,,2,90299010 90299090,0,NCM: 90299010 90299090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90303320,Amperímetros,1,preferencia,100,,2,90303321 90303329,0,NCM: 90303321 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | De los tipos utilizados en vehículosautomóviles
+otorga,Argentina,2017,90308900,Los demás,1,preferencia,100,,5,90308910 90308920 90308930 90308940 90308990,0,NCM: 90308990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90309000,Partes y accesorios,1,preferencia,100,,2,90309010 90309090,0,NCM: 90309090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90318000,"Los demás instrumentos, aparatos y máquinas",1,preferencia,100,,9,90318011 90318012 90318020 90318030 90318040 90318050 90318060 90318091 90318099,0,"NCM: 90318011 90318040 90318099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Dinamómetros Aparatos digitales de lostipos utilizados en vehículos automóviles para medida e indicación de múltiples magnitudes, tales como: velocidad media, consumos instantáneo y medio y autonomía (computadores de abordo)"
+otorga,Argentina,2017,90319000,Partes y accesorios,1,preferencia,100,,2,90319010 90319090,0,NCM: 90319090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90321090,Los demás,1,preferencia,100,,2,90321010 90321090,0,NCM: 90321010 90321090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Termostatos de expansión de fluidos. Los demás.
+otorga,Argentina,2017,90322000,Manostatos (presostatos),1,preferencia,100,,1,90322000,0,NCM: 90322000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90328900,Los demás,1,preferencia,100,,15,90328911 90328919 90328921 90328922 90328923 90328924 90328925 90328929 90328930 90328981 90328982 90328983 90328984 90328989 90328990,0,NCM: 90328911 9032891990328921 90328922 90328923 90328924 90328925 90328929 90328981 90328982 90328983 90328989 90328990 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,90329000,Partes y accesorios,1,preferencia,100,,3,90329010 90329091 90329099,0,NCM: 90329010 90329091 90329099 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,91040000,"Relojes de tablero de instrumentos y relojessimilares, para automóviles, aeronaves, barcos odemás vehículos.",1,preferencia,100,,1,91040000,0,NCM: 91040000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º) | Solamente de los tipos utilizados envehículos automotores.
+otorga,Argentina,2017,91091000,Eléctricos,1,preferencia,100,,1,91091000,0,NCM: 91091000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,91141000,"Muelles (resortes), incluidas las espirales",1,preferencia,100,,1,91149000,0,NCM: 91141000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,91149000,Las demás,1,preferencia,100,,1,91149000,0,NCM: 91149020 91149050 91149090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,94012000,Asientos de los tipos utilizados en vehículos automóviles,1,preferencia,100,,1,94012000,0,NCM: 94012000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,94018000,Los demás asientos,1,preferencia,100,,1,94018000,0,NCM: 94018000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,94019090,Las demás,1,preferencia,100,,1,94019900,0,NCM: 94019090 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,96035000,"Los demás cepillos que constituyan partes demáquinas, aparatos o vehículos",1,preferencia,100,,1,96035000,0,NCM: 96035000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,96138000,Los demás encendedores y mecheros,1,preferencia,100,,1,96138000,0,NCM: 96138000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)
+otorga,Argentina,2017,96139000,Partes,1,preferencia,100,,1,96139000,0,NCM: 96139000 | LISTA 2 -- AUTOPARTES (Ítem j del Artículo 1º)

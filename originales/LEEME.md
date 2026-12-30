@@ -57,17 +57,20 @@ Bajados del sitio de Acceso a Mercados de la ALADI (consulta: 30/12/2026). Se pu
 - Correlaciones entre versiones, consulta "NALADI/SA vs NALADI/SA":
   <https://accesoamercados.aladi.org:8443/PLGNJavaEnvironment/com.plgn.mainnaladisascorrelaciones>
 
+- Preferencias: consolidado de Paraguay (lo que recibe y lo que otorga) y archivos por acuerdo.
+
+El zip `ALADI_nomenclaturas_correlaciones_y_preferencias.zip` ya trae los archivos renombrados y ordenados. Se descomprime en `originales/`:
+
 ```
-originales/naladisa/
-├── nomenclaturas/    naladi_1983.xlsx, naladisa_1993.xlsx, ... naladisa_2022.xlsx (8 archivos)
-├── correlaciones/    1983_1993.xlsx, 1993_1996.xlsx, ... 2017_2022.xlsx (7 archivos de la consulta, renombrados)
-├── sicona_2012/      Paraguay (PAR), capítulos 01 a 97 (10 archivos)
-├── sicona_2017/      Paraguay (PAR), capítulos 01 a 97 (10 archivos)
-└── sicona_2022/      Paraguay (PAR), NALADISA (NAL) y MERCOSUR (NCM)
+originales/ALADI/
+├── 1_nomenclaturas/                    8 archivos, NALADI 1983 a NALADISA 2022
+├── 2_correlaciones_entre_versiones/    8 archivos, 1983 a 2022 (con 1991 y 1992, que no se usan)
+├── 3_sicona_paises/                    2012, 2017 y 2022: Paraguay, MERCOSUR (NCM), CAN (NANDINA) y, en 2022, NALADISA
+└── 4_preferencias_de_acuerdos/         consolidado de Paraguay (recibe y otorga) y archivos por acuerdo
 ```
 
-El archivo 1983 a 1993 trae también los pasos por 1991 y 1992, que no se usan. En SICONA 2022 no está el archivo de
-Paraguay de los capítulos 91 a 97: esos vínculos salen del archivo de NALADISA.
+En SICONA 2022 falta el archivo de Paraguay de los capítulos 91 a 97, porque no se pudo bajar del sitio: esos vínculos salen del
+archivo de NALADISA.
 
 ## Formato
 

@@ -1,0 +1,90 @@
+sentido,socio,version_naladisa,codigo_naladisa,descripcion,nivel,estado,preferencia_porcentual,arancel_residual,n_destinos,codigos_ncm_2026,destinos_sin_confirmar,observaciones
+otorga,Ecuador,1996,09022000,Té verde (sin fermentar) presentado de otra forma,1,arancel residual,,0,1,09022000,0,"A GRANEL, EN HOJAS O EN ENVASES DE CON- TENIDO NETO MAYOR DE 5 KILOS"
+otorga,Ecuador,1996,09024000,"Té negro (fermentado) y té parcialmente fermentado, presentados de otra forma",1,arancel residual,,0,1,09024000,0,"A GRANEL, EN HOJAS O EN ENVASES DE CON. TENIDO NETO MAYOR DE 5 KILOS"
+otorga,Ecuador,1996,16041390,Los demás,1,arancel residual,,0,1,16041390,0,TIPO SARDINA
+otorga,Ecuador,1996,16041410,Atunes,1,arancel residual,,0,1,16041410,0,
+otorga,Ecuador,1996,16042091,De atún,1,arancel residual,,0,1,16042010,0,
+otorga,Ecuador,1996,17041000,"Chicles y demás gomas de mascar, incluso recubiertos de azúcar",1,arancel residual,,0,1,17041000,0,
+otorga,Ecuador,1996,17049020,"Bombones, caramelos, confites y pastillas",1,arancel residual,,0,1,17049020,0,CARAMELOS
+otorga,Ecuador,1996,17049020,"Bombones, caramelos, confites y pastillas",2,arancel residual,,0,1,17049020,0,CONFITES
+otorga,Ecuador,1996,17049020,"Bombones, caramelos, confites y pastillas",3,arancel residual,,0,1,17049020,0,PASTILLAS
+otorga,Ecuador,1996,18061000,Cacao en polvo con adición de azúcar u otro edulcorante,1,arancel residual,,0,1,18061000,0,"CACAO EN POLVO, AZUCARADO"
+otorga,Ecuador,1996,18061000,Cacao en polvo con adición de azúcar u otro edulcorante,2,arancel residual,,0,1,18061000,0,LOS DEMAS
+otorga,Ecuador,1996,18062010,Chocolate,1,arancel residual,,0,1,18062000,0,
+otorga,Ecuador,1996,18062090,Las demás,1,arancel residual,,0,1,18062000,0,
+otorga,Ecuador,1996,18063100,Rellenos,1,arancel residual,,0,2,18063110 18063120,0,
+otorga,Ecuador,1996,18063210,Chocolate,1,arancel residual,,0,1,18063210,0,
+otorga,Ecuador,1996,18063290,Los demás,1,arancel residual,,0,2,18063210 18063220,1,
+otorga,Ecuador,1996,18069010,Chocolate,1,arancel residual,,0,1,18069000,0,
+otorga,Ecuador,1996,18069090,Los demás,1,arancel residual,,0,1,18069000,0,"EXCEPTO PREPARACIONES ALIMENTICIAS DE HARINA, SEMOLA, ALMIDON, O EXTRACTO DEMALTA CON UN CONTENIDO DE CACAO SUPERIORO IGUAL AL 40 % E INFERIOR AL 50 %EN PESO, PREPARACIONES ALIMENTICIAS DEPRODUCTOS DE LAS PARTIDAS NS. 04.01 A 04.04 CON UN CONTENIDO DE CACAO SUPERIOR O IGUAL AL 5 % E INFERIOR AL 10 % EN PESO Y PRODUCTOS A BASE DECEREALES OBTENIDOS POR INFLADO O TOSTA- DO, CEREALES (EXCEPTO MAIZ), EN GRANO O EN FORMA DE COPOS U OTRO GRANO TRABAJADO(EXCETPO HARINA Y SEMOLA), PRECOCIDOS O PREPARADOS DE OTRO MODO, CON UN CONTE-NIDO DE CACAO SUPERIOR AL 6 % E INFERIORO IGUAL AL 8 %EN PESO, PARA TODOS LOS CASOS CALCULADO SOBRE UNA BASE TOTALMEN-TE DESGRASADA"
+otorga,Ecuador,1996,18069090,Los demás,2,arancel residual,,0,1,18069000,0,"PREPARACIONES PARA LA ALIMENTACIONINFANTIL, DE HARINA, SEMOLA, ALMIDON, FECULA O EXTRACTO DE MALTA, CON UN CON- TENIDO DE CACAO SUPERIOR O IGUAL AL 40% E INFERIOR AL 50% EN PESO CALCULADO SOBRE UNA BASE TOTALMENTE DESGRASADA, ACONDICIONADOS PARA LA VENTA AL POR MENOR"
+otorga,Ecuador,1996,18069090,Los demás,3,arancel residual,,0,1,18069000,0,"PREPARADOS PARA LA ALIMENTACION INFANTILO PARA USOS DIETETICOS O CULINARIOS, CONUN CONTENIDO DE CACAO SUPERIOR O IGUAL AAL 40% E INFERIOR AL 50% EN PESO, CALCU-LADO SOBRE UNA BASE TOTALMENTE DESGRASA-DA"
+otorga,Ecuador,1996,18069090,Los demás,4,arancel residual,,0,1,18069000,0,"PREPARADOS PARA LA ALIMENTACION INFANTILEXCEPTO LOS ACONDICIONADOS PARA LA VENTAAL POR MENOR O PARA USOS DIETETICOS O CULINARIOS, DE HARINA, SEMOLA, ALMIDON, FECULA O EXTRACTO DE MALTA, CON UN CON- TENIDO DE CACAO SUPERIOR O IGUAL AL 40% E INFERIORAL50%ENPESOCALCULADOSOBRE UNABASETOTALMENTEDESGRASADA"
+otorga,Ecuador,1996,19011090,Las demás,1,arancel residual,,0,3,19011020 19011030 19011090,0,EXCEPTO HARINA LACTEADA
+otorga,Ecuador,1996,19012000,"Mezclas y pastas para la preparación de productosde panadería, pastelería o galletería, de la partidaN. 19.05",1,arancel residual,,0,3,19012010 19012020 19012090,0,
+otorga,Ecuador,1996,19019090,Los demás,1,arancel residual,,0,2,04032000 19019090,0,PREPARADOS PARA LA ALIMENTACION INFANTILO PARA USOS DIETETICOS O CULINARIOS
+otorga,Ecuador,1996,20031000,Setas y demás hongos,1,arancel residual,,0,2,20031000 20039000,0,EN RECIPIENTES HERMETICAMENTE CERRADOS
+otorga,Ecuador,1996,21012011,Té soluble,1,arancel residual,,0,1,21012010,0,
+otorga,Ecuador,1996,21041000,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados",1,arancel residual,,0,4,21041011 21041019 21041021 21041029,0,PREPARADOS PARA LA ALIMENTACION INFANTILO PARA USOS DIETETICOS O CULINARIOS
+otorga,Ecuador,1996,22087010,De anís,1,arancel residual,,0,1,22087000,0,
+otorga,Ecuador,1996,29054400,D-glucitol (sorbitol),1,arancel residual,,0,1,29054400,0,
+otorga,Ecuador,1996,29162090,Los demás,1,arancel residual,,0,6,29162011 29162012 29162014 29162015 29162019 29162090,0,PIRETROIDES SINTETICOS
+otorga,Ecuador,1996,29182110,Acido salicílico,1,arancel residual,,0,1,29182110,0,
+otorga,Ecuador,1996,29251900,Los demás,1,arancel residual,,0,11,28521011 28521019 28521021 28521022 28521023 28521024 28521025 28521029 29251200 29251910 29251990,0,PIRETROIDES SINTETICOS
+otorga,Ecuador,1996,29349000,Los demás,1,arancel residual,,0,85,28521011 28521019 28521021 28521022 28521023 28521024 28521025 28521029 28529000 29349111 29349112 29349121 29349122 29349123 29349129 29349131 29349132 29349133 29349141 29349142 29349149 29349150 29349160 29349170 29349200 29349911 29349912 29349913 29349914 29349915 29349919 29349922 29349923 29349924 29349925 29349926 29349927 29349929 29349931 29349932 29349933 29349934 29349935 29349939 29349941 29349942 29349943 29349944 29349945 29349946 29349949 29349951 29349952 29349953 29349954 29349959 29349961 29349969 29349991 29349992 29349993 29349999 29371100 29371940 29371950 29371990 29375000 29379010 29379030 29379040 29379090 29398010 29398090 30021300 30021400 30021510 30021520 30021590 38221100 38221200 38221910 38221920 38221930 38221940 38221990,3,PIRETROIDES SINTETICOS
+otorga,Ecuador,1996,29399050,Escopolamina y sus derivados; sales de estosproductos,1,arancel residual,,0,2,29397911 29397919,0,ESCOPOLAMINA
+otorga,Ecuador,1996,38081091,A base de piretro,1,arancel residual,,0,13,38085200 38085910 38085921 38085922 38085923 38085924 38085925 38085926 38085929 38086910 38086990 38089120 38089199,2,
+otorga,Ecuador,1996,38084020,Presentados de otro modo,1,arancel residual,,0,12,38085200 38085910 38085921 38085922 38085923 38085924 38085925 38085926 38085929 38089421 38089422 38089429,0,A BASE DE PIRETRO
+otorga,Ecuador,1996,62121000,Sostenes (corpiños),1,arancel residual,,0,1,62121000,0,
+otorga,Ecuador,1996,62122000,Fajas y fajas braga (fajas bombacha),1,arancel residual,,0,1,62122000,0,
+otorga,Ecuador,1996,62123000,Fajas sostén (fajas corpiño),1,arancel residual,,0,1,62123000,0,
+otorga,Ecuador,1996,62129000,Los demás,1,arancel residual,,0,1,62129000,0,
+otorga,Ecuador,1996,62141000,De seda o desperdicios de seda,1,arancel residual,,0,1,62141000,0,
+otorga,Ecuador,1996,62142000,De lana o pelo fino,1,arancel residual,,0,1,62142000,0,
+otorga,Ecuador,1996,62143000,De fibras sintéticas,1,arancel residual,,0,1,62143000,0,
+otorga,Ecuador,1996,62144000,De fibras artificiales,1,arancel residual,,0,1,62144000,0,
+otorga,Ecuador,1996,62149000,De las demás materias textiles,1,arancel residual,,0,2,62149010 62149090,0,
+otorga,Ecuador,1996,65020010,De paja toquilla o paja mocora,1,arancel residual,,0,1,65020010,0,DE PAJA TOQUILLA Y DE PAJA MOCORA
+otorga,Ecuador,1996,65040000,"Sombreros y demás tocados, trenzados o fabricadospor unión de tiras de cualquier materia,inclusoguarnecidos.",1,arancel residual,,0,2,65040010 65040090,0,SOMBREROS DE PAJA TOQUILLA
+otorga,Ecuador,1996,65059000,Los demás,1,arancel residual,,0,10,65050011 65050012 65050019 65050021 65050022 65050029 65050031 65050032 65050039 65050090,0,"PASAMONTAÑAS, DE SEDA O DE DESPEDICIOSDE SEDA, EXCEPTO DE PUNTO"
+otorga,Ecuador,1996,65059000,Los demás,2,arancel residual,,0,10,65050011 65050012 65050019 65050021 65050022 65050029 65050031 65050032 65050039 65050090,0,"PASAMONTAÑAS DE LANA O DE PELO FINO,EXCEPTO DE PUNTO"
+otorga,Ecuador,1996,65059000,Los demás,3,arancel residual,,0,10,65050011 65050012 65050019 65050021 65050022 65050029 65050031 65050032 65050039 65050090,0,"PASAMONTAÑAS, DE FIBRAS SINTETICAS, EXCEPTO DE PUNTO"
+otorga,Ecuador,1996,65059000,Los demás,4,arancel residual,,0,10,65050011 65050012 65050019 65050021 65050022 65050029 65050031 65050032 65050039 65050090,0,"PASAMONTAÑAS, DE FIBRAS ARTIFICIALES, EXCEPTO DE PUNTO"
+otorga,Ecuador,1996,65059000,Los demás,5,arancel residual,,0,10,65050011 65050012 65050019 65050021 65050022 65050029 65050031 65050032 65050039 65050090,0,"PASAMONTAÑAS, DE LA DEMAS MATERIASTEXTILES, EXCEPTO DE PUNTO"
+otorga,Ecuador,1996,69131000,De porcelana,1,arancel residual,,0,1,69131000,0,
+otorga,Ecuador,1996,69139000,Los demás,1,arancel residual,,0,1,69139000,0,
+otorga,Ecuador,1996,71179000,Las demás,1,arancel residual,,0,1,71179000,0,"OBJETOS DE ADORNO PERSONAL, DE PORCELANA"
+otorga,Ecuador,1996,71179000,Las demás,2,arancel residual,,0,1,71179000,0,LOS DEMAS
+otorga,Ecuador,1996,73211100,"De combustibles gaseosos, o de gas y otroscombustibles",1,arancel residual,,0,2,73211100 73211900,0,COCINAS
+otorga,Ecuador,1996,73211200,De combustibles líquidos,1,arancel residual,,0,1,73211200,0,COCINAS
+otorga,Ecuador,1996,73211300,De combustibles sólidos,1,arancel residual,,0,1,73211900,0,COCINAS
+otorga,Ecuador,1996,82014000,"Hachas, hocinos y herramientas similares con filo",1,arancel residual,,0,1,82014000,0,MACHETES
+otorga,Ecuador,1996,84181000,Combinaciones de refrigerador y congelador conpuertas exteriores separadas,1,arancel residual,,0,1,84181000,0,NO ELECTRICOS
+otorga,Ecuador,1996,84182100,De compresión,1,arancel residual,,0,1,84182100,0,NO ELECTRICOS
+otorga,Ecuador,1996,84182900,Los demás,1,arancel residual,,0,1,84182900,0,NO ELECTRICOS
+otorga,Ecuador,1996,84681000,Sopletes manuales,1,arancel residual,,0,1,84681000,0,PARA SOLDAR Y CORTAR
+otorga,Ecuador,1996,84682000,Las demás máquinas y aparatos de gas,1,arancel residual,,0,1,84682000,0,PARA SOLDAR Y CORTAR
+otorga,Ecuador,1996,84818090,Los demás,1,arancel residual,,0,14,84818011 84818019 84818021 84818029 84818031 84818039 84818091 84818092 84818093 84818094 84818095 84818096 84818097 84818099,0,VALVULAS PARA NEUMATICOS
+otorga,Ecuador,1996,90262000,Para medida o control de presión,1,arancel residual,,0,2,90262010 90262090,0,MANOMETROS ELECTRICOS
+otorga,Ecuador,1996,90303100,Multímetros,1,arancel residual,,0,1,90303100,0,ELECTRONICOS
+otorga,Ecuador,1996,90303100,Multímetros,2,arancel residual,,0,1,90303100,0,ELECTRICOS
+otorga,Ecuador,1996,90303900,Los demás,1,arancel residual,,0,5,90303311 90303319 90303321 90303329 90303390,0,ELECTRONICOS
+otorga,Ecuador,1996,90303900,Los demás,2,arancel residual,,0,5,90303311 90303319 90303321 90303329 90303390,0,ELECTRICOS
+otorga,Ecuador,1996,90304000,"Los demás instrumentos y aparatos, especialmente concebidos para técnicas de telecomunicación(por ejemplo: hipsómetros, kerdómetros, distorsiómetros, sofómetros)",1,arancel residual,,0,4,90304010 90304020 90304030 90304090,0,ELECTRONICOS
+otorga,Ecuador,1996,90304000,"Los demás instrumentos y aparatos, especialmente concebidos para técnicas de telecomunicación(por ejemplo: hipsómetros, kerdómetros, distorsiómetros, sofómetros)",2,arancel residual,,0,4,90304010 90304020 90304030 90304090,0,ELECTRICOS
+otorga,Ecuador,1996,90308200,"Para medida o control de obleas (""wafers"") odispositivos, semiconductores",1,arancel residual,,0,2,90308210 90308290,0,"ELECTRONICOS, CON DISPOSITIVO REGISTRADO"
+otorga,Ecuador,1996,90308200,"Para medida o control de obleas (""wafers"") odispositivos, semiconductores",2,arancel residual,,0,2,90308210 90308290,0,"ELECTRICOS, CON DISPOSITIVO REGISTRADOS"
+otorga,Ecuador,1996,90308200,"Para medida o control de obleas (""wafers"") odispositivos, semiconductores",3,arancel residual,,0,2,90308210 90308290,0,"ELECTRONICOS, EXCEPTO CON DISPOSITIVO REGISTRADOS"
+otorga,Ecuador,1996,90308200,"Para medida o control de obleas (""wafers"") odispositivos, semiconductores",4,arancel residual,,0,2,90308210 90308290,0,"ELECTRICOS, EXCEPTO CON DISPOSITIVO REGISTRADOS"
+otorga,Ecuador,1996,90308300,"Los demás, con dispositivo registrador",1,arancel residual,,0,11,90302010 90302021 90302022 90302029 90302030 90303200 90303910 90303990 90308410 90308420 90308490,0,ELECTRONICOS
+otorga,Ecuador,1996,90308300,"Los demás, con dispositivo registrador",2,arancel residual,,0,11,90302010 90302021 90302022 90302029 90302030 90303200 90303910 90303990 90308410 90308420 90308490,0,ELECTRICOS
+otorga,Ecuador,1996,90308900,Los demás,1,arancel residual,,0,10,90302010 90302021 90302022 90302029 90302030 90308910 90308920 90308930 90308940 90308990,0,ELECTRONICOS
+otorga,Ecuador,1996,90308900,Los demás,2,arancel residual,,0,10,90302010 90302021 90302022 90302029 90302030 90308910 90308920 90308930 90308940 90308990,0,ELECTRICOS
+otorga,Ecuador,1996,94051000,"Lámparas y demás aparatos eléctricos dealumbrado, para colgar o fijar al techo o a lapared,excepto los del tipo de los utilizadospara el alumbrado de espacios o vías públicos",1,arancel residual,,0,5,85395100 94051110 94051190 94051910 94051990,0,DE PORCELANA
+otorga,Ecuador,1996,94051000,"Lámparas y demás aparatos eléctricos dealumbrado, para colgar o fijar al techo o a lapared,excepto los del tipo de los utilizadospara el alumbrado de espacios o vías públicos",2,arancel residual,,0,5,85395100 94051110 94051190 94051910 94051990,0,LOS DEMAS
+otorga,Ecuador,1996,94052000,"Lámparas eléctricas de cabecera, mesa, oficina ode pie",1,arancel residual,,0,3,85395100 94052100 94052900,0,DE PORCELANA
+otorga,Ecuador,1996,94052000,"Lámparas eléctricas de cabecera, mesa, oficina ode pie",2,arancel residual,,0,3,85395100 94052100 94052900,0,LOS DEMAS
+otorga,Ecuador,1996,94055000,Aparatos de alumbrado no eléctricos,1,arancel residual,,0,1,94055000,0,DE PORCELANA
+otorga,Ecuador,1996,94055000,Aparatos de alumbrado no eléctricos,2,arancel residual,,0,1,94055000,0,LOS DEMAS
+otorga,Ecuador,1996,94059900,Las demás,1,arancel residual,,0,4,85399010 85399020 85399090 94059900,2,DE PORCELANA
+otorga,Ecuador,1996,94059900,Las demás,2,arancel residual,,0,4,85399010 85399020 85399090 94059900,2,LOS DEMAS

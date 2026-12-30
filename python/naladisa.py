@@ -1,6 +1,6 @@
 """Lee la NALADISA (ALADI), encadena sus versiones de 1983 a 2022 y la une con la NCM.
 
-Uso: python python/naladisa.py originales/naladisa datos/mapeo_2002_2026.csv datos/versiones.csv datos/naladisa
+Uso: python python/naladisa.py originales/ALADI datos/mapeo_2002_2026.csv datos/versiones.csv datos/naladisa
 
 Escribe en la carpeta de salida:
   naladisa_codigos.csv        los textos de cada versión: capítulos, partidas, subpartidas y códigos finales
@@ -87,19 +87,20 @@ os.makedirs(salida, exist_ok=True)
 # ---- 1. Códigos de cada versión
 TXT, COD = {}, {}
 for a in ANIOS:
-    f = glob.glob(os.path.join(orig, 'nomenclaturas', f'naladi*_{a}.xlsx'))[0]
+    f = glob.glob(os.path.join(orig, '1_nomenclaturas', f'NALADI*_{a}_textos.xlsx'))[0]
     TXT[a] = {limpio(c): limpio(t) for c, t in filas(f, 2)[2:] if c}
     n = 7 if a == '1983' else 8
     COD[a] = {c for c in TXT[a] if len(c) == n} - (RESTOS_2012 if a == '2012' else set())
 
 # ---- 2. Vínculos entre versiones seguidas
+ARCHIVO = {('1983', '1993'): 'NALADI_1983_a_NALADISA_1991_1992_y_1993.xlsx'}
 PASO, MARCA, ESPECIALES = {}, {}, Counter()
 for a, b in PASOS:
     rel, marca = defaultdict(set), {}
-    hoja = abrir(os.path.join(orig, 'correlaciones', f'{a}_{b}.xlsx')).worksheets[0]
+    hoja = abrir(os.path.join(orig, '2_correlaciones_entre_versiones', ARCHIVO.get((a, b), f'NALADISA_{a}_a_{b}.xlsx'))).worksheets[0]
     for r in hoja.iter_rows(min_row=2, max_col=8, values_only=True):
         a1, c1, _, e1, a2, c2, _, e2 = [limpio(x) for x in r]
-        if (a1, a2) != (a, b):      # el archivo 1983_1993 trae también 1991 y 1992
+        if (a1, a2) != (a, b):      # el archivo de 1983 trae también 1991 y 1992
             continue
         if c1 not in COD[a] or c2 not in COD[b]:
             ESPECIALES[a, b, c1 if c1 not in COD[a] else c2] += 1
@@ -113,7 +114,7 @@ PUENTE = {a: set() for a in PUENTES}
 SIN_CORR = {a: set() for a in PUENTES}
 for a in PUENTES:
     por_origen = {'PAR': set(), 'NAL': set(), 'NCM': set()}
-    for f in sorted(glob.glob(os.path.join(orig, f'sicona_{a}', '*.xls*'))):
+    for f in sorted(f for c in ('Paraguay', 'ALADI_NALADISA') for f in glob.glob(os.path.join(orig, '3_sicona_paises', a, c, '*.xls*'))):
         for r in filas(f, 6):
             p1, c1, _, p2, c2, _ = [limpio(x, 8) for x in r]
             p1, p2 = ('NAL' if p == 'N22' else p for p in (p1, p2))

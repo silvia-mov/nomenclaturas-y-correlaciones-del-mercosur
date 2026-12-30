@@ -1,0 +1,1129 @@
+sentido,socio,version_naladisa,codigo_naladisa,descripcion,nivel,estado,preferencia_porcentual,arancel_residual,n_destinos,codigos_ncm_2026,destinos_sin_confirmar,observaciones
+recibe,Argentina,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Argentina,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Argentina,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Argentina,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Argentina,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Argentina,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Argentina,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Argentina,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Argentina,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Argentina,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Argentina,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Argentina,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Argentina,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Argentina,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Argentina,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Argentina,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Argentina,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Argentina,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Argentina,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Argentina,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Argentina,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Argentina,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Argentina,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Argentina,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Argentina,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Argentina,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Argentina,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Argentina,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Argentina,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Argentina,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Argentina,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Argentina,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Argentina,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Argentina,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Argentina,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Argentina,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Argentina,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Argentina,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Bolivia,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Bolivia,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Bolivia,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Bolivia,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Bolivia,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Bolivia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Bolivia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Bolivia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Bolivia,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Bolivia,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Bolivia,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Bolivia,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Bolivia,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Bolivia,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Bolivia,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Bolivia,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Bolivia,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Bolivia,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Bolivia,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Bolivia,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Bolivia,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Bolivia,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Bolivia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Bolivia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Bolivia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Bolivia,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Bolivia,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Bolivia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Bolivia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Bolivia,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Bolivia,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Bolivia,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Bolivia,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Bolivia,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Bolivia,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Bolivia,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Bolivia,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Bolivia,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Brasil,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Brasil,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Brasil,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Brasil,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Brasil,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Brasil,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Brasil,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Brasil,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Brasil,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Brasil,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Brasil,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Brasil,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Brasil,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Brasil,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Brasil,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Brasil,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Brasil,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Brasil,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Brasil,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Brasil,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Brasil,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Brasil,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Brasil,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Brasil,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Brasil,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Brasil,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Brasil,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Brasil,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Brasil,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Brasil,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Brasil,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Brasil,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Brasil,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Brasil,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Brasil,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Brasil,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Brasil,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Brasil,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Chile,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Chile,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Chile,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Chile,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Chile,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Chile,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Chile,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Chile,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Chile,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Chile,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Chile,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Chile,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Chile,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Chile,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Chile,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Chile,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Chile,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Chile,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Chile,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Chile,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Chile,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Chile,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Chile,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Chile,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Chile,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Chile,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Chile,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Chile,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Chile,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Chile,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Chile,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Chile,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Chile,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Chile,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Chile,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Chile,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Chile,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Chile,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Colombia,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Colombia,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Colombia,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Colombia,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Colombia,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Colombia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Colombia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Colombia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Colombia,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Colombia,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Colombia,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Colombia,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Colombia,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Colombia,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Colombia,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Colombia,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Colombia,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Colombia,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Colombia,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Colombia,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Colombia,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Colombia,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Colombia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Colombia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Colombia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Colombia,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Colombia,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Colombia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Colombia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Colombia,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Colombia,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Colombia,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Colombia,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Colombia,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Colombia,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Colombia,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Colombia,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Colombia,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Cuba,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Cuba,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Cuba,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Cuba,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Cuba,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Cuba,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Cuba,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Cuba,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Cuba,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Cuba,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Cuba,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Cuba,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Cuba,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Cuba,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Cuba,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Cuba,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Cuba,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Cuba,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Cuba,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Cuba,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Cuba,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Cuba,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Cuba,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Cuba,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Cuba,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Cuba,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Cuba,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Cuba,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Cuba,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Cuba,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Cuba,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Cuba,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Cuba,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Cuba,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Cuba,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Cuba,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Cuba,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Cuba,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Ecuador,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Ecuador,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Ecuador,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Ecuador,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Ecuador,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Ecuador,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Ecuador,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Ecuador,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Ecuador,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Ecuador,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Ecuador,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Ecuador,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Ecuador,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Ecuador,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Ecuador,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Ecuador,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Ecuador,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Ecuador,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Ecuador,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Ecuador,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Ecuador,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Ecuador,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Ecuador,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Ecuador,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Ecuador,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Ecuador,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Ecuador,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Ecuador,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Ecuador,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Ecuador,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Ecuador,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Ecuador,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Ecuador,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Ecuador,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Ecuador,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Ecuador,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Ecuador,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Ecuador,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,México,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,México,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,México,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,México,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,México,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,México,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,México,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,México,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,México,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,México,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,México,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,México,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,México,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,México,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,México,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,México,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,México,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,México,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,México,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,México,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,México,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,México,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,México,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,México,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,México,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,México,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,México,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,México,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,México,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,México,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,México,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,México,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,México,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,México,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,México,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,México,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,México,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,México,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,México,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,México,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,México,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,México,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,México,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Panamá,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Panamá,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Panamá,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Panamá,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Panamá,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Panamá,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Panamá,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Panamá,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Panamá,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Panamá,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Panamá,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Panamá,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Panamá,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Panamá,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Panamá,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Panamá,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Panamá,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Panamá,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Panamá,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Panamá,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Panamá,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Panamá,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Panamá,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Panamá,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Panamá,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Panamá,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Panamá,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Panamá,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Panamá,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Panamá,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Panamá,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Panamá,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Panamá,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Panamá,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Panamá,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Panamá,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Panamá,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Panamá,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Perú,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Perú,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Perú,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Perú,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Perú,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Perú,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Perú,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Perú,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Perú,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Perú,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Perú,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Perú,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Perú,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Perú,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Perú,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Perú,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Perú,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Perú,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Perú,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Perú,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Perú,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Perú,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Perú,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Perú,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Perú,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Perú,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Perú,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Perú,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Perú,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Perú,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Perú,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Perú,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Perú,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Perú,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Perú,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Perú,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Perú,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Perú,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Uruguay,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Uruguay,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Uruguay,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Uruguay,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Uruguay,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Uruguay,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Uruguay,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Uruguay,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Uruguay,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Uruguay,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Uruguay,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Uruguay,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Uruguay,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Uruguay,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Uruguay,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Uruguay,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Uruguay,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Uruguay,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Uruguay,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Uruguay,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Uruguay,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Uruguay,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Uruguay,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Uruguay,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Uruguay,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Uruguay,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Uruguay,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Uruguay,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Uruguay,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Uruguay,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Uruguay,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Uruguay,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Uruguay,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Uruguay,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Uruguay,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Uruguay,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Uruguay,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Uruguay,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+recibe,Venezuela,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+recibe,Venezuela,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Venezuela,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Venezuela,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Venezuela,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+recibe,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+recibe,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Venezuela,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Venezuela,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+recibe,Venezuela,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Venezuela,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+recibe,Venezuela,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+recibe,Venezuela,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+recibe,Venezuela,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+recibe,Venezuela,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+recibe,Venezuela,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+recibe,Venezuela,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+recibe,Venezuela,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+recibe,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+recibe,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+recibe,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+recibe,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+recibe,Venezuela,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+recibe,Venezuela,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+recibe,Venezuela,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+recibe,Venezuela,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+recibe,Venezuela,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+recibe,Venezuela,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Venezuela,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+recibe,Venezuela,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+recibe,Venezuela,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+recibe,Venezuela,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Venezuela,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Venezuela,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Venezuela,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Venezuela,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+recibe,Venezuela,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+recibe,Venezuela,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+recibe,Venezuela,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Venezuela,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Venezuela,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+recibe,Venezuela,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+recibe,Venezuela,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+recibe,Venezuela,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Argentina,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Argentina,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Argentina,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Argentina,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Argentina,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Argentina,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Argentina,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Argentina,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Argentina,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Argentina,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Argentina,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Argentina,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Argentina,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Argentina,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Argentina,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Argentina,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Argentina,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Argentina,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Argentina,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Argentina,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Argentina,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Argentina,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Argentina,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Argentina,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Argentina,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Argentina,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Argentina,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Argentina,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Argentina,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Argentina,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Argentina,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Argentina,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Argentina,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Argentina,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Argentina,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Argentina,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Argentina,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Argentina,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Argentina,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Argentina,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Bolivia,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Bolivia,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Bolivia,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Bolivia,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Bolivia,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Bolivia,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Bolivia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Bolivia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Bolivia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Bolivia,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Bolivia,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Bolivia,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Bolivia,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Bolivia,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Bolivia,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Bolivia,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Bolivia,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Bolivia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Bolivia,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Bolivia,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Bolivia,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Bolivia,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Bolivia,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Bolivia,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Bolivia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Bolivia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Bolivia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Bolivia,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Bolivia,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Bolivia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Bolivia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Bolivia,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Bolivia,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Bolivia,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Bolivia,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Bolivia,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Bolivia,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Bolivia,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Bolivia,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Bolivia,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Brasil,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Brasil,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Brasil,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Brasil,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Brasil,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Brasil,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Brasil,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Brasil,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Brasil,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Brasil,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Brasil,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Brasil,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Brasil,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Brasil,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Brasil,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Brasil,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Brasil,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Brasil,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Brasil,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Brasil,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Brasil,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Brasil,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Brasil,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Brasil,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Brasil,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Brasil,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Brasil,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Brasil,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Brasil,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Brasil,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Brasil,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Brasil,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Brasil,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Brasil,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Brasil,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Brasil,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Brasil,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Brasil,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Brasil,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Brasil,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Chile,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Chile,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Chile,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Chile,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Chile,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Chile,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Chile,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Chile,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Chile,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Chile,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Chile,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Chile,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Chile,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Chile,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Chile,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Chile,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Chile,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Chile,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Chile,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Chile,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Chile,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Chile,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Chile,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Chile,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Chile,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Chile,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Chile,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Chile,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Chile,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Chile,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Chile,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Chile,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Chile,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Chile,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Chile,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Chile,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Chile,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Chile,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Chile,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Chile,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Colombia,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Colombia,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Colombia,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Colombia,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Colombia,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Colombia,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Colombia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Colombia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Colombia,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Colombia,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Colombia,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Colombia,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Colombia,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Colombia,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Colombia,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Colombia,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Colombia,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Colombia,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Colombia,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Colombia,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Colombia,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Colombia,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Colombia,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Colombia,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Colombia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Colombia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Colombia,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Colombia,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Colombia,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Colombia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Colombia,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Colombia,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Colombia,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Colombia,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Colombia,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Colombia,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Colombia,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Colombia,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Colombia,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Colombia,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Cuba,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Cuba,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Cuba,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Cuba,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Cuba,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Cuba,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Cuba,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Cuba,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Cuba,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Cuba,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Cuba,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Cuba,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Cuba,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Cuba,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Cuba,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Cuba,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Cuba,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Cuba,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Cuba,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Cuba,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Cuba,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Cuba,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Cuba,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Cuba,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Cuba,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Cuba,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Cuba,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Cuba,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Cuba,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Cuba,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Cuba,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Cuba,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Cuba,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Cuba,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Cuba,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Cuba,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Cuba,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Cuba,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Cuba,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Cuba,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Ecuador,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Ecuador,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Ecuador,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Ecuador,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Ecuador,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Ecuador,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Ecuador,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Ecuador,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Ecuador,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Ecuador,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Ecuador,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Ecuador,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Ecuador,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Ecuador,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Ecuador,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Ecuador,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Ecuador,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Ecuador,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Ecuador,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Ecuador,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Ecuador,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Ecuador,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Ecuador,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Ecuador,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Ecuador,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Ecuador,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Ecuador,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Ecuador,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Ecuador,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Ecuador,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Ecuador,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Ecuador,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Ecuador,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Ecuador,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Ecuador,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Ecuador,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Ecuador,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Ecuador,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Ecuador,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Ecuador,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,México,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,México,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,México,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,México,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,México,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,México,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,México,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,México,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,México,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,México,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,México,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,México,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,México,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,México,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,México,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,México,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,México,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,México,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,México,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,México,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,México,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,México,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,México,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,México,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,México,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,México,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,México,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,México,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,México,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,México,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,México,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,México,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,México,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,México,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,México,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,México,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,México,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,México,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,México,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,México,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,México,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,México,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,México,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,México,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Panamá,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Panamá,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Panamá,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Panamá,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Panamá,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Panamá,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Panamá,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Panamá,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Panamá,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Panamá,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Panamá,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Panamá,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Panamá,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Panamá,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Panamá,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Panamá,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Panamá,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Panamá,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Panamá,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Panamá,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Panamá,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Panamá,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Panamá,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Panamá,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Panamá,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Panamá,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Panamá,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Panamá,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Panamá,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Panamá,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Panamá,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Panamá,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Panamá,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Panamá,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Panamá,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Panamá,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Panamá,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Panamá,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Panamá,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Panamá,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Perú,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Perú,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Perú,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Perú,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Perú,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Perú,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Perú,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Perú,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Perú,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Perú,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Perú,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Perú,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Perú,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Perú,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Perú,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Perú,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Perú,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Perú,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Perú,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Perú,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Perú,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Perú,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Perú,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Perú,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Perú,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Perú,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Perú,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Perú,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Perú,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Perú,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Perú,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Perú,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Perú,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Perú,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Perú,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Perú,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Perú,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Perú,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Perú,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Perú,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Uruguay,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Uruguay,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Uruguay,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Uruguay,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Uruguay,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Uruguay,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Uruguay,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Uruguay,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Uruguay,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Uruguay,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Uruguay,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Uruguay,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Uruguay,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Uruguay,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Uruguay,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Uruguay,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Uruguay,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Uruguay,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Uruguay,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Uruguay,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Uruguay,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Uruguay,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Uruguay,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Uruguay,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Uruguay,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Uruguay,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Uruguay,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Uruguay,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Uruguay,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Uruguay,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Uruguay,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Uruguay,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Uruguay,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Uruguay,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Uruguay,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Uruguay,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Uruguay,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Uruguay,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Uruguay,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Uruguay,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO
+otorga,Venezuela,1996,37051000,Para la reproducción offset,1,arancel residual,,0,2,37050010 37050090,0,"PELICULAS FOTOGRAFICAS PROCESADAS, CONCONTENIDO EDITORIAL (FOTOLITOS)"
+otorga,Venezuela,1996,37061010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Venezuela,1996,37061090,Las demás,1,arancel residual,,0,1,37061000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Venezuela,1996,37069010,"Con impresión de imágenes, positivas policromas",1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Venezuela,1996,37069090,Las demás,1,arancel residual,,0,1,37069000,0,"EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,CON IMPRESION DE IMAGENES, POSITIVAS MO-NOCROMAS, SIN CONTENIDO PUBLICITARIO"
+otorga,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",1,arancel residual,,0,1,49011000,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",2,arancel residual,,0,1,49011000,0,LIBROS LITURGICOS
+otorga,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",3,arancel residual,,0,1,49011000,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",4,arancel residual,,0,1,49011000,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Venezuela,1996,49011000,"En hojas sueltas, incluso plegadas",5,arancel residual,,0,1,49011000,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Venezuela,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",1,arancel residual,,0,1,49019100,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Venezuela,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",2,arancel residual,,0,1,49019100,0,LIBROS LITURGICOS
+otorga,Venezuela,1996,49019100,"Diccionarios y enciclopedias, incluso enfascículos",3,arancel residual,,0,1,49019100,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Venezuela,1996,49019900,Los demás,1,arancel residual,,0,1,49019900,0,"LIBROS TECNICOS, CIENTIFICOS Y DE ENSE- ÑANZA"
+otorga,Venezuela,1996,49019900,Los demás,2,arancel residual,,0,1,49019900,0,LIBROS LITURGICOS
+otorga,Venezuela,1996,49019900,Los demás,3,arancel residual,,0,1,49019900,0,LIBROS EN SISTEMA BRAILLE Y SEMEJANTES
+otorga,Venezuela,1996,49019900,Los demás,4,arancel residual,,0,1,49019900,0,"FOLLETOS E IMPRESOS SIMILARES CON TEXTO DE CONTENIDO CIENTIFICO O LITERARIO, SINMENCIONES PUBLICITARIAS"
+otorga,Venezuela,1996,49019900,Los demás,5,arancel residual,,0,1,49019900,0,"OTROS LIBROS, EXCEPTO CON TAPAS DE LUJO GRABADAS O CON ILUSTRACIONES"
+otorga,Venezuela,1996,49021000,Que se publiquen cuatro veces por semana como mínimo,1,arancel residual,,0,1,49021000,0,
+otorga,Venezuela,1996,49029000,Los demás,1,arancel residual,,0,1,49029000,0,
+otorga,Venezuela,1996,49030000,"Albumes o libros de estampas y cuadernos para dibujar o colorear, para niños.",1,arancel residual,,0,1,49030000,0,"CON TEXTOS DE CONTENIDO EDUCATIVO O LI- TERARIO, SIN MENCION PUBLICITARIA, EN RUSTICA O ENCUADERNADOS DE OTRA FORMA"
+otorga,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",1,arancel residual,,0,1,49040000,0,MUSICA IMPRESA EN SISTEMA BRAILLE Y SI- MILARES
+otorga,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",2,arancel residual,,0,1,49040000,0,"METODOS DE ENSEÑANZA DE LA MUSICA, SOLO ENCUADERNADOS CON TAPAS DE PAPEL, CARTONO REVESTIDOS DE TEJIDOS"
+otorga,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",3,arancel residual,,0,1,49040000,0,"COMPOSICIONES MUSICALES DE AUTORES LATI-NOAMERICANOS, SOLO ENCUADERNADAS CON TA-PAS DE PAPEL, CARTON O REVESTIDOS DE TE-JIDOS"
+otorga,Venezuela,1996,49040000,"Música manuscrita o impresa, incluso con ilustraciones o encuadernada.",4,arancel residual,,0,1,49040000,0,"LAS DEMAS, SOLO ENCUADERNADAS CON TAPAS DE PAPEL, CARTON O REVESTIDOS DE TEJIDOS"
+otorga,Venezuela,1996,49051000,Esferas,1,arancel residual,,0,1,49059000,0,
+otorga,Venezuela,1996,49059100,En forma de libros o folletos,1,arancel residual,,0,1,49052000,0,
+otorga,Venezuela,1996,49059900,Los demás,1,arancel residual,,0,1,49059000,0,
+otorga,Venezuela,1996,49119100,"Estampas, grabados y fotografías",1,arancel residual,,0,1,49119100,0,QUE CONTENGAN ESCENAS O MOTIVOS TIPICOS DEL PAIS DE ORIGEN PERO SIN MENCIONES PUBLICITARIAS
+otorga,Venezuela,1996,85241000,Discos para tocadiscos,1,arancel residual,,0,1,85238000,0,DE ENSEÑANZA
+otorga,Venezuela,1996,85241000,Discos para tocadiscos,2,arancel residual,,0,1,85238000,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Venezuela,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,1,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURAINFERIOR O IGUAL A 4 MM"
+otorga,Venezuela,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,2,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 4 MM E INFERIOR O IGUAL A6,5 MM"
+otorga,Venezuela,1996,85244000,Cintas magnéticas para reproducir fenómenos distintos del sonido e imagen,3,arancel residual,,0,1,85232990,0,"CON METODOS DE ENSEÑANZA, DE ANCHURASUPERIOR A 6,5 MM"
+otorga,Venezuela,1996,85245100,De anchura inferior o igual a 4 mm,1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Venezuela,1996,85245100,De anchura inferior o igual a 4 mm,2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Venezuela,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Venezuela,1996,85245200,"De anchura superior a 4 mm pero inferior o iguala 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Venezuela,1996,85245300,"De anchura superior a 6,5 mm",1,arancel residual,,0,1,85232990,0,CON METODOS DE ENSEÑANZA
+otorga,Venezuela,1996,85245300,"De anchura superior a 6,5 mm",2,arancel residual,,0,1,85232990,0,CON MUSICA TIPICA O CLASICA DEL PAIS DE ORIGEN
+otorga,Venezuela,1996,85245300,"De anchura superior a 6,5 mm",3,arancel residual,,0,1,85232990,0,"CINTAS GRABADAS EN EL PAIS DE ORIGEN, CON IMAGENES Y SONIDO (VIDEO CASSETTES),EXCLUSIVAMENTE EDUCATIVAS Y CIENTIFICAS,SIN CONTENIDO PUBLICITARIO"
+otorga,Venezuela,1996,97011000,Pinturas y dibujos,1,arancel residual,,0,2,97012100 97019100,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Venezuela,1996,97020000,"Grabados, estampas y litgrafías, originales.",1,arancel residual,,0,2,97021000 97029000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Venezuela,1996,97030000,"Obras originales de estatuaria o escultura, decualquier materia.",1,arancel residual,,0,2,97031000 97039000,0,DE ARTISTAS NACIONALES VIVIENTES
+otorga,Venezuela,1996,97040000,"Sellos (estampillas) de correo, timbres fiscales, marcas postales, sobres primer día, enterospostales, demás artículos franqueados y análogobien obliterados, bien sin obliterar que no tengan ni hayan de tener curso legal en el paísde destino.",1,arancel residual,,0,1,97040000,0,
+otorga,Venezuela,1996,97050000,"Colecciones y especímenes para colecciones dezoología, botánica, mineralogía o anatomía o qtengan interés histórico, arqueológico,paleontológico, etnográfico o numismático.",1,arancel residual,,0,6,97051000 97052100 97052200 97052900 97053100 97053900,0,EL PAIS DE ORIGEN PODRA REGULAR SUS EX- PORTACIONES POR MOTIVOS DE DEFENSA OPRESERVACION DEL PATRIMONIO HISTORICO O ARTISTICO
+otorga,Venezuela,1996,97060000,Antigüedades de más de cien años.,1,arancel residual,,0,2,97061000 97069000,0,EL PAIS DE ORIGEN PODRA PROHIBIR O REGU-LAR SUS EXPORTACIONES POR MOTIVOS DE DE-FENSA O PRESERVACION DEL PATRIMONIO HIS-TORICO O ARTISTICO

@@ -1,0 +1,65 @@
+sentido,socio,version_naladisa,codigo_naladisa,descripcion,nivel,estado,preferencia_porcentual,arancel_residual,n_destinos,codigos_ncm_2026,destinos_sin_confirmar,observaciones
+otorga,Bolivia,1996,18040000,"Manteca, grasa y aceite de cacao.",1,arancel residual,,0,1,18040000,0,
+otorga,Bolivia,1996,18050000,Cacao en polvo sin adición de azúcar ni otroedulcorante.,1,arancel residual,,0,1,18050000,0,
+otorga,Bolivia,1996,22030000,Cerveza de malta.,1,arancel residual,,0,1,22030000,0,
+otorga,Bolivia,1996,22082010,"De vino (por ejemplo: coñac, ""brandy"", pisco)",1,arancel residual,,0,1,22082000,0,DE UVAS (PISCO Y SIMILARES)
+otorga,Bolivia,1996,22083000,Whisky,1,arancel residual,,0,3,22083010 22083020 22083090,0,
+otorga,Bolivia,1996,22086000,Vodka,1,arancel residual,,0,1,22086000,0,
+otorga,Bolivia,1996,25010010,Sal (incluidas la de mesa y la desnaturalizada),1,arancel residual,,0,4,25010011 25010019 25010020 25010090,0,SAL DE SALINAS EN BRUTO O A GRANEL
+otorga,Bolivia,1996,25010010,Sal (incluidas la de mesa y la desnaturalizada),2,arancel residual,,0,4,25010011 25010019 25010020 25010090,0,SAL DE MESA EN BRUTO O A GRANEL
+otorga,Bolivia,1996,28112900,Los demás,1,arancel residual,,0,1,28112990,0,"ANHIDRIDO ARSENIOSO (TRIOXIDO DE ARSENI-CO, OXIDO ARSENIOSO, ARSENICO BLANCO)"
+otorga,Bolivia,1996,51111100,De peso inferior o igual a 300 g/m2,1,arancel residual,,0,2,51111110 51111120,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS"
+otorga,Bolivia,1996,51111900,Los demás,1,arancel residual,,0,1,51111900,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS"
+otorga,Bolivia,1996,51112000,"Los demás, mezclados exclusiva o principalmentecon filamentos sintéticos o artificiales",1,arancel residual,,0,1,51112000,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS, CON FILAMENTOS SINTE-TICOS"
+otorga,Bolivia,1996,51112000,"Los demás, mezclados exclusiva o principalmentecon filamentos sintéticos o artificiales",2,arancel residual,,0,1,51112000,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS, CON FILAMENTOS ARTI- FICIALES"
+otorga,Bolivia,1996,51113000,"Los demás, mezclados exclusiva o principalmentecon fibras sintéticas o artificiales discontinuas",1,arancel residual,,0,2,51113010 51113090,0,"TEJIDOS DE ALPACAO DE LLAMA, EXCEPTOTEJIDOS ELASTICOS, CON FIBRAS SINTETICAS"
+otorga,Bolivia,1996,51113000,"Los demás, mezclados exclusiva o principalmentecon fibras sintéticas o artificiales discontinuas",2,arancel residual,,0,2,51113010 51113090,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS, CON FIBRAS ARTIFICIA-LES"
+otorga,Bolivia,1996,51119000,Los demás,1,arancel residual,,0,1,51119000,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS"
+otorga,Bolivia,1996,51121100,De peso inferior o igual a 200 g/m2,1,arancel residual,,0,1,51121100,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS"
+otorga,Bolivia,1996,51121900,Los demás,1,arancel residual,,0,2,51121910 51121920,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS"
+otorga,Bolivia,1996,51122000,"Los demás, mezclados exclusiva o principalmentecon filamentos sintéticos o artificiales",1,arancel residual,,0,2,51122010 51122020,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS, CON FILAMENTOS SINTE-TICOS"
+otorga,Bolivia,1996,51122000,"Los demás, mezclados exclusiva o principalmentecon filamentos sintéticos o artificiales",2,arancel residual,,0,2,51122010 51122020,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS, CON FILAMENTOS ARTI- CIALES"
+otorga,Bolivia,1996,51123000,"Los demás, mezclados exclusiva o principalmentecon fibras sintéticas o artificiales discontinuas",1,arancel residual,,0,2,51123010 51123020,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS, CON FIBRAS SINTETICAS"
+otorga,Bolivia,1996,51123000,"Los demás, mezclados exclusiva o principalmentecon fibras sintéticas o artificiales discontinuas",2,arancel residual,,0,2,51123010 51123020,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS, CON FIBRAS ARTICIALES"
+otorga,Bolivia,1996,51129000,Los demás,1,arancel residual,,0,1,51129000,0,"TEJIDOS DE ALPACA O DE LLAMA, EXCEPTO TEJIDOS ELASTICOS"
+otorga,Bolivia,1996,57011000,De lana o pelo fino,1,arancel residual,,0,3,57011011 57011012 57011020,0,"ALFOMBRAS Y TAPICES DE PUNTO ANUDADO OENROLLADO, INCLUSO CONFECCIONADOS DE LA-NA O DE PELOS FINOS DE ALPACA O DE LLAMA"
+otorga,Bolivia,1996,59031000,Con policloruro de vinilo,1,arancel residual,,0,1,59031000,0,CUERINA O SIMIL CUERO
+otorga,Bolivia,1996,59032000,Con poliuretano,1,arancel residual,,0,1,59032000,0,CUERINA O SIMIL CUERO
+otorga,Bolivia,1996,59039000,Las demás,1,arancel residual,,0,2,59039010 59039090,0,CUERINA O SIMIL CUERO
+otorga,Bolivia,1996,61011000,De lana o pelo fino,1,arancel residual,,0,1,61019010,0,"PONCHOS (RUANAS) Y ABRIGOS, DE LANA O DEPELOS FINOS DE ALPACA O DE LLAMA, DEPUNTO NO ELASTICO Y SIN CAUCHUTAR"
+otorga,Bolivia,1996,61021000,De lana o pelo fino,1,arancel residual,,0,1,61021000,0,"PONCHOS (RUANAS) Y ABRIGOS, DE LANA O DEPELOS FINOS DE ALPACA O DE LLAMA DE PUN-TO NO ELASTICO Y SIN CAUCHUTAR"
+otorga,Bolivia,1996,61033100,De lana o pelo fino,1,arancel residual,,0,1,61033100,0,"DE LANA O DE PELOS FINOS DE ALPACA O DE LLAMA, DE PUNTO NO ELASTICO Y SIN CAU-CHUTAR"
+otorga,Bolivia,1996,61043100,De lana o pelo fino,1,arancel residual,,0,1,61043100,0,"DE LANA O DE PELOS FINOS DE ALPACA ODE LLAMA, DE PUNTO NO ELASTICO Y SINCAUCHUTAR"
+otorga,Bolivia,1996,61101000,De lana o pelo fino,1,arancel residual,,0,3,61101100 61101200 61101900,0,"SWEATERS Y CHOMPAS DE LANA O DE PELOS FINOS DE ALPACA O DE LLAMA, DE PUNTO NO ELASTICO Y SIN CAUCHUTAR"
+otorga,Bolivia,1996,61111000,De lana o pelo fino,1,arancel residual,,0,2,61119010 96190000,0,"PONCHOS (RUANAS), CHOMPAS, SACOS, SWEA- TERS Y ABRIGOS, DE PELOS FINOS DE ALPACAO DE LLAMA, DE PUNTO NO ELASTICO Y SINCAUCHUTAR"
+otorga,Bolivia,1996,64069910,"Partes de calzado; plantillas, taloneras yartículos similares, amovibles",1,arancel residual,,0,3,64069010 64069020 64069090,0,"PLANTILLAS PARA CALZADOS, DE ESPUMA DEPVC REFORZADA CON TEJIDO"
+otorga,Bolivia,1996,70049010,Con espesor inferior o igual a 10 mm,1,arancel residual,,0,1,70049000,0,EN HOJAS DE FORMA CUADRADA O RECTANGULAR
+otorga,Bolivia,1996,73101000,De capacidad superior o igual a 50 l,1,arancel residual,,0,2,73101010 73101090,0,ENVASES DE HOJALATA
+otorga,Bolivia,1996,73102100,Latas o botes para cerrar por soldadura o rebordeado,1,arancel residual,,0,2,73102110 73102190,0,ENVASES DE HOJALATA
+otorga,Bolivia,1996,73102900,Los demás,1,arancel residual,,0,3,73102910 73102920 73102990,0,ENVASES DE HOJALATA
+otorga,Bolivia,1996,76041010,Barras,1,arancel residual,,0,1,76041010,0,CUYA MAYOR DIMENSION EM SU SECCION TRANSVERSAL SEA SUPERIOR A 6 MM.
+otorga,Bolivia,1996,76041020,Perfiles huecos,1,arancel residual,,0,1,76041021,0,BARRAS HUECAS
+otorga,Bolivia,1996,76042100,Perfiles huecos,1,arancel residual,,0,1,76042100,0,BARRAS HUECAS
+otorga,Bolivia,1996,76042910,Barras,1,arancel residual,,0,2,76042911 76042919,0,CUYA MAYOR DIMENSION EN SU SECCION TRANSVERSAL SEA SUPERIOR A 6 MM.
+otorga,Bolivia,1996,76081000,De aluminio sin alear,1,arancel residual,,0,1,76081000,0,
+otorga,Bolivia,1996,76082000,De aleaciones de aluminio,1,arancel residual,,0,2,76082010 76082090,0,
+otorga,Bolivia,1996,76090000,"Accesorios de tubería (por ejemplo: empalmes (racores), codos, manguitos) de aluminio.",1,arancel residual,,0,1,76090000,0,
+otorga,Bolivia,1996,78030010,Barras,1,arancel residual,,0,1,78060010,0,"BARRAS INCLUSO VARILLAS, PARA SOLDAR, CUYA MAYOR DIMENSION EN SU SECCION TRANS- VERSAL SEA SUPERIOR A 6 MM."
+otorga,Bolivia,1996,78030030,Alambre,1,arancel residual,,0,1,78060010,0,"ALAMBRES DE ALEACIONES DE PLOMO, SIN RE-VESTIMIENTO, PARA SOLDAR, CUYA MAYOR DI-MENSION EN SU SECCION TRANSVERSAL NO EX-CEDA DE 6 MM."
+otorga,Bolivia,1996,80030030,Alambre,1,arancel residual,,0,1,80030000,0,"ALAMBRES DE ALEACIONES DE ESTAÑO, SIN REVESTIMIENTO, PARA SOLDAR, CUYA MAYORDIMENSION EN SU SECCION TRANSVERSAL NOEXCEDA DE 6 MM."
+otorga,Bolivia,1996,80070000,Las demás manufacturas de estaño.,1,arancel residual,,0,1,80070090,0,DE ESTAÑO ALEADO
+otorga,Bolivia,1996,82011000,Layas y palas,1,arancel residual,,0,1,82011000,0,PALAS
+otorga,Bolivia,1996,83062100,"Plateados, dorados o platinados",1,arancel residual,,0,1,83062100,0,ESTATUILLAS Y DEMAS OBJETOS PARA EL ADORNO DE INTERIORES
+otorga,Bolivia,1996,83062900,Los demás,1,arancel residual,,0,1,83062900,0,ESTATUILLAS Y DEMAS OBJETOS PARA EL ADORNO DE INTERIORES
+otorga,Bolivia,1996,83112000,"Alambre ""relleno"" para soldadura de arco, demetal común",1,arancel residual,,0,1,83112000,0,"ALAMBRES DE METALES COMUNES, CON RELLE_ NO DE DECAPANTE Y FUNDENTE, PARA SOLDAR"
+otorga,Bolivia,1996,83113000,"Varillas recubiertas y alambre ""relleno"" para soldar al soplete, de metal común",1,arancel residual,,0,1,83113000,0,"ALAMBRES DE METALES COMUNES, CON RELLE_ NO DE DECAPANTE Y FUNDENTE, PARA SOLDAR"
+otorga,Bolivia,1996,83119000,"Los demás, incluidas las partes",1,arancel residual,,0,1,83119000,0,"ALAMBRES DE METALES COMUNES, CON RELLE_ NO DE DECAPANTE Y FUNDENTE, PARA SOLDAR"
+otorga,Bolivia,1996,84524000,"Muebles, basamentos y tapas o cubiertas paramáquinas de coser, y sus partes",1,arancel residual,,0,1,84529020,0,EXCEPTO MUEBLES Y LAS DE MADERA
+otorga,Bolivia,1996,84529000,Las demás partes para máquinas de coser,1,arancel residual,,0,7,84529081 84529089 84529091 84529092 84529093 84529094 84529099,0,EXCEPTO LAS DE MADERA
+otorga,Bolivia,1996,85353000,Seccionadores e interruptores,1,arancel residual,,0,8,85353013 85353017 85353018 85353019 85353023 85353027 85353028 85353029,0,INTERRUPTORES
+otorga,Bolivia,1996,85363000,Los demás aparatos para protección de circuitos eléctricos,1,arancel residual,,0,2,85363010 85363090,0,LLAVES MAGNETICAS GUARDAMOTOR
+otorga,Bolivia,1996,85364100,Para una tensión inferior o igual a 60 V,1,arancel residual,,0,1,85364100,0,TERMICOS
+otorga,Bolivia,1996,85364900,Los demás,1,arancel residual,,0,1,85364900,0,TERMICOS
+otorga,Bolivia,1996,85389000,Las demás,1,arancel residual,,0,3,85389010 85389020 85389090,0,"DE LOS APARATOS Y MATERIAL DE CORTE,SECCIONAMIENTO, PROTECCION, EMPALME Y CONEXION"
+otorga,Bolivia,1996,96071100,Con dientes de metal común,1,arancel residual,,0,1,96071100,0,
+otorga,Bolivia,1996,96071900,Los demás,1,arancel residual,,0,1,96071900,0,

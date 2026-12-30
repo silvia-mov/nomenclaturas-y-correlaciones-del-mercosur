@@ -67,6 +67,55 @@ Columnas de `naladisa_a_ncm_2026.csv`:
 - **SICONA 2017** coincide con la NCM de enero 2019, salvo cinco códigos (3923.30.10, 3923.30.90, 9021.90.12, 9021.90.13 y
   9021.90.80), que se siguen desde la versión más cercana en la que existen. Los de 2012 siguen a la NCM de abril 2012.
 
+## Preferencias de los acuerdos (`datos/preferencias_aladi/`)
+
+Fuente: ALADI, consolidado de preferencias de Paraguay (archivos consultados el 30/12/2026; no indican su fecha de actualización).
+Se genera con `python/preferencias_aladi.py`. Cada CSV tiene su Excel.
+
+| Archivo | Contenido |
+|---|---|
+| `por_acuerdo/<acuerdo>.csv` | Cada registro del consolidado con sus códigos de la NCM de noviembre 2026. 17 acuerdos |
+| `preferencias_recibe_por_ncm.csv` | Una fila por código de la NCM y una columna por acuerdo y país: lo que Paraguay recibe |
+| `preferencias_otorga_por_ncm.csv` | Lo mismo, para lo que Paraguay otorga |
+| `resumen_preferencias.csv` | Registros y códigos (`total`) por acuerdo, sentido y país |
+
+Columnas de `por_acuerdo/`:
+
+| Columna | Qué es |
+|---|---|
+| `sentido`, `socio` | "recibe" (el socio da la preferencia a Paraguay) u "otorga" (Paraguay se la da al socio) |
+| `version_naladisa`, `codigo_naladisa`, `descripcion` | Código tal como está en el acuerdo. La versión 1983 es la NALADI |
+| `nivel` | 1, 2, 3...: un mismo código puede tener varios registros, cada uno para una parte de sus productos |
+| `estado` | "preferencia", "arancel residual", "excluido", "no aplica" o "ver observaciones" (la fuente no trae porcentaje) |
+| `preferencia_porcentual` | Rebaja sobre el arancel, en %. 100 es arancel 0 |
+| `arancel_residual` | Arancel acordado, en %, en los acuerdos que no usan porcentaje de rebaja |
+| `n_destinos`, `codigos_ncm_2026` | Cuántos y cuáles códigos de la NCM vigente le corresponden. Si hay más de 1, la correspondencia es parcial |
+| `destinos_sin_confirmar` | Cuántos de esos destinos no se confirman por otra ruta (ver la sección NALADISA) |
+| `observaciones` | Texto de la ALADI, sin interpretar: cronogramas, cupos, productos incluidos o excluidos |
+
+Cómo leer las tablas por NCM:
+
+- `100`: todos los códigos de NALADISA que llegan a ese código tienen 100 %. `20 a 100`: varían.
+- `hasta 100`: alguno de esos códigos no tiene preferencia en el acuerdo. `arancel 0`: acuerdos con arancel residual.
+- `*`: hay observaciones que pueden limitar el producto, el cupo o las condiciones. Hay que leerlas en `por_acuerdo/`.
+- Vacío: no figura en ese acuerdo. `sin dato`: falta en la fuente.
+
+**Controles.** Todos los códigos figuran en los textos de su versión. Las preferencias coinciden con los archivos por acuerdo de la
+ALADI en el ACE 13 A, 58 (recibe), 62 (recibe) y 72 (recibe). En los demás comparados hay pocas diferencias: ACE 74, 17 registros (25 % en
+el consolidado y 100 % en el otro archivo); ACE 59, 40 (sin porcentaje en el consolidado y 0 en el otro); ACE 35, 4 y AAP.R 38, 41
+que están en uno solo. Se usa el consolidado.
+
+**Casos particulares.**
+
+- **ACE 36 (Bolivia), lo que Paraguay otorga:** el archivo de los capítulos 31 a 40 no trae este acuerdo. Son 699 códigos: en la tabla por
+  NCM figuran como `sin dato`.
+- **ACE 18:** el consolidado está en NALADISA 1996. La ALADI tiene otro archivo de este acuerdo en NALADISA 2022, que no se usa aquí.
+- **ACE 62:** 4823.12.00 y 4823.19.00 no tienen destino (ver la sección NALADISA).
+- **AR.PAR 4, lo que Paraguay otorga a Perú:** la fuente trae un porcentaje y la nota "Preferencia no aplicable a Perú". Se pone "no aplica".
+- Los textos de la ALADI a veces unen o cortan palabras al final de un renglón. Se copian como están.
+
+Estas tablas no tienen valor legal: la preferencia de un producto se rige por el texto del acuerdo y sus protocolos.
+
 ## Columnas de `mapeo_2002_2026.csv`
 
 | Columna | Qué es |

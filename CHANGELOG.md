@@ -2,6 +2,9 @@
 
 ## Sin publicar
 
+- **Preferencias de los acuerdos de la ALADI** (`python/preferencias_aladi.py`, `datos/preferencias_aladi/`): lo que Paraguay
+  recibe y otorga en 17 acuerdos, con cada código de NALADISA llevado a la NCM de noviembre 2026. Una tabla por acuerdo y dos
+  tablas por código de la NCM, en CSV y Excel. `python/naladisa.py` lee los originales desde `originales/ALADI/`.
 - **NALADISA, 1983 – 2022** (`python/naladisa.py`, `datos/naladisa/`): las 8 versiones de la nomenclatura de la ALADI
   (1983, 1993, 1996, 2002, 2007, 2012, 2017 y 2022), sus 7 pasos entre versiones seguidas, el puente con la NCM de
   Paraguay (SICONA 2012, 2017 y 2022) y cada código llevado a la NCM de noviembre 2026. CSV y Excel. Controles y

@@ -73,8 +73,15 @@ NALADISA 2022 → NCM de enero 2022 → NCM de noviembre 2026.
   asociado a la ALADI. Las tablas **no tienen valor legal**.
 
 ```bash
-python python/naladisa.py originales/naladisa datos/mapeo_2002_2026.csv datos/versiones.csv datos/naladisa
+python python/naladisa.py originales/ALADI datos/mapeo_2002_2026.csv datos/versiones.csv datos/naladisa
+python python/preferencias_aladi.py originales/ALADI/4_preferencias_de_acuerdos datos/naladisa datos/preferencias_aladi
 ```
+
+### Preferencias de los acuerdos
+
+Las preferencias que Paraguay recibe y otorga en 17 acuerdos de la ALADI (consolidado de la ALADI, 303.460 registros), con cada
+código llevado a la NCM de noviembre 2026: una tabla por acuerdo y dos tablas con una fila por código de la NCM.
+En CSV y Excel: [`datos/preferencias_aladi/`](datos/LEEME.md#preferencias-de-los-acuerdos-datospreferencias_aladi).
 
 ## Para qué sirve
 
