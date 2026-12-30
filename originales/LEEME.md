@@ -57,7 +57,8 @@ Bajados del sitio de Acceso a Mercados de la ALADI (consulta: 30/12/2026). Se pu
 - Correlaciones entre versiones, consulta "NALADI/SA vs NALADI/SA":
   <https://accesoamercados.aladi.org:8443/PLGNJavaEnvironment/com.plgn.mainnaladisascorrelaciones>
 
-- Preferencias: consolidado de Paraguay (lo que recibe y lo que otorga) y archivos por acuerdo.
+- Preferencias: consolidado de Paraguay (lo que recibe y lo que otorga), de Bolivia (lo que recibe) y archivos por acuerdo:
+  <https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/>
 
 El zip `ALADI_nomenclaturas_correlaciones_y_preferencias.zip` ya trae los archivos renombrados y ordenados. Se descomprime en `originales/`:
 
@@ -66,7 +67,7 @@ originales/ALADI/
 ├── 1_nomenclaturas/                    8 archivos, NALADI 1983 a NALADISA 2022
 ├── 2_correlaciones_entre_versiones/    8 archivos, 1983 a 2022 (con 1991 y 1992, que no se usan)
 ├── 3_sicona_paises/                    2012, 2017 y 2022: Paraguay, MERCOSUR (NCM), CAN (NANDINA) y, en 2022, NALADISA
-└── 4_preferencias_de_acuerdos/         consolidado de Paraguay (recibe y otorga) y archivos por acuerdo
+└── 4_preferencias_de_acuerdos/         consolidado de Paraguay (recibe y otorga), de Bolivia (recibe) y archivos por acuerdo
 ```
 
 En SICONA 2022 falta el archivo de Paraguay de los capítulos 91 a 97, porque no se pudo bajar del sitio: esos vínculos salen del

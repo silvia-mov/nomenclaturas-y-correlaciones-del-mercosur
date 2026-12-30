@@ -79,7 +79,7 @@ python python/preferencias_aladi.py originales/ALADI/4_preferencias_de_acuerdos 
 
 ### Preferencias de los acuerdos
 
-Las preferencias que Paraguay recibe y otorga en 17 acuerdos de la ALADI (consolidado de la ALADI, 303.460 registros), con cada
+Las preferencias que Paraguay recibe y otorga en 17 acuerdos de la ALADI (consolidado de la ALADI, 304.168 registros), con cada
 código llevado a la NCM de noviembre 2026: una tabla por acuerdo y dos tablas con una fila por código de la NCM.
 En CSV y Excel: [`datos/preferencias_aladi/`](datos/LEEME.md#preferencias-de-los-acuerdos-datospreferencias_aladi).
 

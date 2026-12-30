@@ -20,8 +20,9 @@ CORTO = {'AAP.CE N°13 A': 'ACE_13_A', 'AAP.AG N° 2': 'AAP_AG_2', 'AAP.R N° 38
          'AR.AM N° 3': 'AR_AM_3', 'AR.CEYC N° 7': 'AR_CEYC_7', 'AR.PAR N° 4': 'AR_PAR_4'}
 CRONOGRAMA = re.compile(r'\d+([.,]\d+)?\s*-?\s*Vigente\s+(hasta\s+el|a\s+partir\s+del|desde(\s+el)?)\s*[\d/]+(\s*al\s*[\d/]+)?', re.I)
 SIN_PERU = 'PREFERENCIA NO APLICABLE A PERU'
-# el archivo de los capítulos 31 a 40 de lo que Paraguay otorga no trae el ACE 36 (su hoja repite otros acuerdos)
-SIN_DATO = {('ACE_36', 'otorga'): {f'{c}' for c in range(31, 41)}}
+# el archivo de los capítulos 31 a 40 de lo que Paraguay otorga no trae el ACE 36 (su hoja repite otros acuerdos).
+# Se toma de lo que Bolivia recibe del MERCOSUR, que en los demás capítulos es idéntico a lo que Paraguay otorga.
+BOLIVIA = 'consolidado_Bolivia_recibe/Preferencias_que_Bolivia_recibe_capitulos_31_a_40.xls'
 
 
 def corto(ac):
@@ -89,6 +90,8 @@ for r in csv.DictReader(open(os.path.join(naladisa, 'naladisa_a_ncm_2026.csv'), 
 REG, vistos, repetidos, raros = [], set(), Counter(), Counter()
 for sentido, carpeta in SENTIDO.items():
     todos = [x for f in sorted(glob.glob(os.path.join(orig, carpeta, '*.xls'))) for x in leer(sentido, f)]
+    if sentido == 'otorga':
+        todos += [dict(x, socio='Bolivia') for x in leer(sentido, os.path.join(orig, BOLIVIA)) if x['acuerdo'] == 'AAP.CE N° 36']
     en_1996 = {(x['acuerdo'], x['socio'], x['codigo_naladisa']) for x in todos if x['version_naladisa'] == '1996' and x['hoja'] != 'Mercosur'}
     for x in todos:
         if x['hoja'] == 'Mercosur' and (x['acuerdo'], x['socio'], x['codigo_naladisa']) in en_1996:
@@ -155,9 +158,6 @@ for sentido in SENTIDO:
         for k in cols:
             o = ORIGEN[k[3], c]
             regs = [x for cn in o for x in idx[k].get(cn, ())]
-            if any(cn[:2] in SIN_DATO.get(k[:2], ()) for cn in o):
-                fila.append('sin dato')
-                continue
             fila.append(celda(regs, any(cn not in idx[k] for cn in o)) if regs else '')
         filas.append(fila)
     escribir(f'preferencias_{sentido}_por_ncm.csv', ['codigo_ncm'] + [f'{k[0]} {k[2]}' + (f' ({k[3]})' if sum(q[0] == k[0] and q[2] == k[2] for q in cols) > 1 else '')

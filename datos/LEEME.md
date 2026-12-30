@@ -98,7 +98,7 @@ Cómo leer las tablas por NCM:
 - `100`: todos los códigos de NALADISA que llegan a ese código tienen 100 %. `20 a 100`: varían.
 - `hasta 100`: alguno de esos códigos no tiene preferencia en el acuerdo. `arancel 0`: acuerdos con arancel residual.
 - `*`: hay observaciones que pueden limitar el producto, el cupo o las condiciones. Hay que leerlas en `por_acuerdo/`.
-- Vacío: no figura en ese acuerdo. `sin dato`: falta en la fuente.
+- Vacío: no figura en ese acuerdo.
 
 **Controles.** Todos los códigos figuran en los textos de su versión. Las preferencias coinciden con los archivos por acuerdo de la
 ALADI en el ACE 13 A, 58 (recibe), 62 (recibe) y 72 (recibe). En los demás comparados hay pocas diferencias: ACE 74, 17 registros (25 % en
@@ -107,8 +107,8 @@ que están en uno solo. Se usa el consolidado.
 
 **Casos particulares.**
 
-- **ACE 36 (Bolivia), lo que Paraguay otorga:** el archivo de los capítulos 31 a 40 no trae este acuerdo. Son 699 códigos: en la tabla por
-  NCM figuran como `sin dato`.
+- **ACE 36 (Bolivia), lo que Paraguay otorga:** el archivo de los capítulos 31 a 40 no trae este acuerdo. Esos 699 códigos se toman del
+  consolidado de Bolivia, de lo que recibe del MERCOSUR, que en los demás capítulos es idéntico (5.892 registros, 0 diferencias).
 - **ACE 18:** el consolidado está en NALADISA 1996. La ALADI tiene otro archivo de este acuerdo en NALADISA 2022, que no se usa aquí.
 - **ACE 62:** 4823.12.00 y 4823.19.00 no tienen destino (ver la sección NALADISA).
 - **AR.PAR 4, lo que Paraguay otorga a Perú:** la fuente trae un porcentaje y la nota "Preferencia no aplicable a Perú". Se pone "no aplica".
